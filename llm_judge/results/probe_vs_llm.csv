@@ -1,0 +1,6 @@
+view,probe_localized,llm_localized,both,probe_only,llm_only,neither,probe_false_alarms,llm_false_alarms,agree_of_90
+Full,100.0,100.0,70,0,0,0,0,0,90
+Typed placeholder,74.3,74.3,52,0,0,18,0,0,90
+Numbered placeholder,100.0,100.0,70,0,0,0,0,0,90
+Field hash (trace key),100.0,97.1,68,2,0,0,0,0,88
+Metadata only,47.1,42.9,30,3,0,37,1,0,86

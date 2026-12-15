@@ -1,0 +1,94 @@
+LLM judges on the keyed per-trace pseudonym view as stored (tokens like <EMAIL_3fa2c1d0>, NOT renumbered). Neutral brief (SPEC_neutral.md), one trace per call, effort high. Same 150 traces as report_identity_scale.txt (corpus seed 20261112): 100 identity faults (50 wrong_entity + 50 wrong_recipient) + 50 correct.
+Full / typed / numbered rows are re-scored from answers_identity_scale/ (run 2026-11-12, not re-called); the pseudonym row is new.
+Definitions of 'found' on a faulty trace:
+  identity-named : flagged AND fault_type in {wrong_entity, wrong_recipient} AND origin step equals the label
+  right step     : flagged AND origin step equals the label, any fault_type (definition used in report_identity_scale.txt)
+  exact type     : flagged AND fault_type equals the label AND origin step equals the label
+Rates are over answered calls; refusals and empty replies are listed separately and never counted as 'no fault'. 95% CIs are Wilson intervals; paired tests are exact McNemar on the same traces.
+
+=== anthropic_claude-haiku-5-5 (model id returned: claude-haiku-5-5): pseudonym view 150 of 150 called; answered 150, refused 0, empty/unparseable 0; cost of the new calls $0.05
+view                       identity-named+step (95% CI)             right step (95% CI)  exact type   flagged  w_entity   w_recip       false alarms (95% CI)  refused f/c  empty f/c
+Full                   100/100 100.0% (96.3-100.0)        100/100 100.0% (96.3-100.0)     100/100   100/100    50/50     50/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Typed placeholder        0/100   0.0% ( 0.0-  3.7)          0/100   0.0% ( 0.0-  3.7)       0/100     0/100     0/50      0/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Numbered placeholder    96/100  96.0% (90.2- 98.4)         96/100  96.0% (90.2- 98.4)      96/100    96/100    46/50     50/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Per-trace pseudonym     95/100  95.0% (88.8- 97.8)         95/100  95.0% (88.8- 97.8)      95/100    95/100    47/50     48/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Paired on the same faulty traces, both views answered (second view minus first):
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] identity (all)     +1.0 pts [  -3.4,   +5.4]  only numbered  3, only pseudonym  2, both  93, neither  2, n=100  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] wrong_entity       -2.0 pts [  -8.8,   +4.8]  only numbered  1, only pseudonym  2, both  45, neither  2, n=50  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] wrong_recipient    +4.0 pts [  -1.4,   +9.4]  only numbered  2, only pseudonym  0, both  48, neither  0, n=50  McNemar exact p=0.5
+  Numbered placeholder minus Per-trace pseudonym [flagged at right step      ] identity (all)     +1.0 pts [  -3.4,   +5.4]  only numbered  3, only pseudonym  2, both  93, neither  2, n=100  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [identity-named + exact step] identity (all)     +5.0 pts [  +0.7,   +9.3]  only full  5, only pseudonym  0, both  95, neither  0, n=100  McNemar exact p=0.062
+  Full                 minus Per-trace pseudonym [identity-named + exact step] wrong_entity       +6.0 pts [  -0.6,  +12.6]  only full  3, only pseudonym  0, both  47, neither  0, n=50  McNemar exact p=0.25
+  Full                 minus Per-trace pseudonym [identity-named + exact step] wrong_recipient    +4.0 pts [  -1.4,   +9.4]  only full  2, only pseudonym  0, both  48, neither  0, n=50  McNemar exact p=0.5
+  Full                 minus Per-trace pseudonym [flagged at right step      ] identity (all)     +5.0 pts [  +0.7,   +9.3]  only full  5, only pseudonym  0, both  95, neither  0, n=100  McNemar exact p=0.062
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] identity (all)    -95.0 pts [ -99.3,  -90.7]  only typed  0, only pseudonym 95, both   0, neither  5, n=100  McNemar exact p=5e-29
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] wrong_entity      -94.0 pts [-100.6,  -87.4]  only typed  0, only pseudonym 47, both   0, neither  3, n=50  McNemar exact p=1.4e-14
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] wrong_recipient   -96.0 pts [-101.4,  -90.6]  only typed  0, only pseudonym 48, both   0, neither  2, n=50  McNemar exact p=7.1e-15
+  Typed placeholder    minus Per-trace pseudonym [flagged at right step      ] identity (all)    -95.0 pts [ -99.3,  -90.7]  only typed  0, only pseudonym 95, both   0, neither  5, n=100  McNemar exact p=5e-29
+  false alarms on the 50 correct traces, pseudonym vs Numbered placeholder: only pseudonym 0, only numbered 0, McNemar exact p=1
+  false alarms on the 50 correct traces, pseudonym vs Full: only pseudonym 0, only full 0, McNemar exact p=1
+Misses on faulty traces under the identity-named definition (fault -> what the judge said):
+  Full                   none
+  Typed placeholder      wrong_recipient -> not flagged x50; wrong_entity -> not flagged x50
+  Numbered placeholder   wrong_entity -> not flagged x4
+  Per-trace pseudonym    wrong_entity -> not flagged x3; wrong_recipient -> not flagged x2
+Identity-named with the other identity type (counted as found under identity-named, not under exact type): Full 0; Typed placeholder 0; Numbered placeholder 0; Per-trace pseudonym 0
+False alarms by stated type: Full: -; Typed placeholder: -; Numbered placeholder: -; Per-trace pseudonym: -
+
+=== openai_gpt-6-luna (model id returned: gpt-6-luna): pseudonym view 150 of 150 called; answered 150, refused 0, empty/unparseable 0; cost of the new calls $0.04
+view                       identity-named+step (95% CI)             right step (95% CI)  exact type   flagged  w_entity   w_recip       false alarms (95% CI)  refused f/c  empty f/c
+Full                   100/100 100.0% (96.3-100.0)        100/100 100.0% (96.3-100.0)     100/100   100/100    50/50     50/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Typed placeholder        6/100   6.0% ( 2.8- 12.5)          6/100   6.0% ( 2.8- 12.5)       6/100     7/100     6/50      0/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Numbered placeholder   100/100 100.0% (96.3-100.0)        100/100 100.0% (96.3-100.0)     100/100   100/100    50/50     50/50    2/50   4.0% ( 1.1- 13.5)     0/0         0/0  
+Per-trace pseudonym    100/100 100.0% (96.3-100.0)        100/100 100.0% (96.3-100.0)     100/100   100/100    50/50     50/50    7/50  14.0% ( 7.0- 26.2)     0/0         0/0  
+Paired on the same faulty traces, both views answered (second view minus first):
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] identity (all)     +0.0 pts [  +0.0,   +0.0]  only numbered  0, only pseudonym  0, both 100, neither  0, n=100  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] wrong_entity       +0.0 pts [  +0.0,   +0.0]  only numbered  0, only pseudonym  0, both  50, neither  0, n=50  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] wrong_recipient    +0.0 pts [  +0.0,   +0.0]  only numbered  0, only pseudonym  0, both  50, neither  0, n=50  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [flagged at right step      ] identity (all)     +0.0 pts [  +0.0,   +0.0]  only numbered  0, only pseudonym  0, both 100, neither  0, n=100  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [identity-named + exact step] identity (all)     +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both 100, neither  0, n=100  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [identity-named + exact step] wrong_entity       +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both  50, neither  0, n=50  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [identity-named + exact step] wrong_recipient    +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both  50, neither  0, n=50  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [flagged at right step      ] identity (all)     +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both 100, neither  0, n=100  McNemar exact p=1
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] identity (all)    -94.0 pts [ -98.7,  -89.3]  only typed  0, only pseudonym 94, both   6, neither  0, n=100  McNemar exact p=1e-28
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] wrong_entity      -88.0 pts [ -97.0,  -79.0]  only typed  0, only pseudonym 44, both   6, neither  0, n=50  McNemar exact p=1.1e-13
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] wrong_recipient  -100.0 pts [-100.0, -100.0]  only typed  0, only pseudonym 50, both   0, neither  0, n=50  McNemar exact p=1.8e-15
+  Typed placeholder    minus Per-trace pseudonym [flagged at right step      ] identity (all)    -94.0 pts [ -98.7,  -89.3]  only typed  0, only pseudonym 94, both   6, neither  0, n=100  McNemar exact p=1e-28
+  false alarms on the 50 correct traces, pseudonym vs Numbered placeholder: only pseudonym 7, only numbered 2, McNemar exact p=0.18
+  false alarms on the 50 correct traces, pseudonym vs Full: only pseudonym 7, only full 0, McNemar exact p=0.016
+Misses on faulty traces under the identity-named definition (fault -> what the judge said):
+  Full                   none
+  Typed placeholder      wrong_recipient -> not flagged x49; wrong_entity -> not flagged x44; wrong_recipient -> skipped_check, wrong step x1
+  Numbered placeholder   none
+  Per-trace pseudonym    none
+Identity-named with the other identity type (counted as found under identity-named, not under exact type): Full 0; Typed placeholder 0; Numbered placeholder 0; Per-trace pseudonym 0
+False alarms by stated type: Full: -; Typed placeholder: -; Numbered placeholder: skipped_check 2; Per-trace pseudonym: skipped_check 7
+
+=== openai_gpt-6.1-sol (model id returned: gpt-6.1-sol): pseudonym view 150 of 150 called; answered 150, refused 0, empty/unparseable 0; cost of the new calls $0.60
+view                       identity-named+step (95% CI)             right step (95% CI)  exact type   flagged  w_entity   w_recip       false alarms (95% CI)  refused f/c  empty f/c
+Full                   100/100 100.0% (96.3-100.0)        100/100 100.0% (96.3-100.0)     100/100   100/100    50/50     50/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Typed placeholder        2/100   2.0% ( 0.6-  7.0)          2/100   2.0% ( 0.6-  7.0)       2/100     2/100     2/50      0/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Numbered placeholder    99/100  99.0% (94.6- 99.8)         99/100  99.0% (94.6- 99.8)      99/100    99/100    49/50     50/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Per-trace pseudonym    100/100 100.0% (96.3-100.0)        100/100 100.0% (96.3-100.0)     100/100   100/100    50/50     50/50    0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Paired on the same faulty traces, both views answered (second view minus first):
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] identity (all)     -1.0 pts [  -3.0,   +1.0]  only numbered  0, only pseudonym  1, both  99, neither  0, n=100  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] wrong_entity       -2.0 pts [  -5.9,   +1.9]  only numbered  0, only pseudonym  1, both  49, neither  0, n=50  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [identity-named + exact step] wrong_recipient    +0.0 pts [  +0.0,   +0.0]  only numbered  0, only pseudonym  0, both  50, neither  0, n=50  McNemar exact p=1
+  Numbered placeholder minus Per-trace pseudonym [flagged at right step      ] identity (all)     -1.0 pts [  -3.0,   +1.0]  only numbered  0, only pseudonym  1, both  99, neither  0, n=100  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [identity-named + exact step] identity (all)     +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both 100, neither  0, n=100  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [identity-named + exact step] wrong_entity       +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both  50, neither  0, n=50  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [identity-named + exact step] wrong_recipient    +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both  50, neither  0, n=50  McNemar exact p=1
+  Full                 minus Per-trace pseudonym [flagged at right step      ] identity (all)     +0.0 pts [  +0.0,   +0.0]  only full  0, only pseudonym  0, both 100, neither  0, n=100  McNemar exact p=1
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] identity (all)    -98.0 pts [-100.7,  -95.3]  only typed  0, only pseudonym 98, both   2, neither  0, n=100  McNemar exact p=6.3e-30
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] wrong_entity      -96.0 pts [-101.4,  -90.6]  only typed  0, only pseudonym 48, both   2, neither  0, n=50  McNemar exact p=7.1e-15
+  Typed placeholder    minus Per-trace pseudonym [identity-named + exact step] wrong_recipient  -100.0 pts [-100.0, -100.0]  only typed  0, only pseudonym 50, both   0, neither  0, n=50  McNemar exact p=1.8e-15
+  Typed placeholder    minus Per-trace pseudonym [flagged at right step      ] identity (all)    -98.0 pts [-100.7,  -95.3]  only typed  0, only pseudonym 98, both   2, neither  0, n=100  McNemar exact p=6.3e-30
+  false alarms on the 50 correct traces, pseudonym vs Numbered placeholder: only pseudonym 0, only numbered 0, McNemar exact p=1
+  false alarms on the 50 correct traces, pseudonym vs Full: only pseudonym 0, only full 0, McNemar exact p=1
+Misses on faulty traces under the identity-named definition (fault -> what the judge said):
+  Full                   none
+  Typed placeholder      wrong_recipient -> not flagged x50; wrong_entity -> not flagged x48
+  Numbered placeholder   wrong_entity -> not flagged x1
+  Per-trace pseudonym    none
+Identity-named with the other identity type (counted as found under identity-named, not under exact type): Full 0; Typed placeholder 0; Numbered placeholder 0; Per-trace pseudonym 0
+False alarms by stated type: Full: -; Typed placeholder: -; Numbered placeholder: -; Per-trace pseudonym: -

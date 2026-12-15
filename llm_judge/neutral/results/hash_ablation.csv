@@ -1,0 +1,3 @@
+model,arm,localized,n_faulty,ito_localized,n_ito,false_alarms,n_correct
+openai_gpt-6.1-sol,neutral (control),60,70,0,10,0,20
+openai_gpt-6.1-sol,neutral + hash sentence,61,70,1,10,0,20

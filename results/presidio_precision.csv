@@ -1,0 +1,12 @@
+config,detector,entity,detections,overlap_planted_pii,precision,lo,hi,precision_matching_type
+A,Presidio stock,PERSON,23136,22412,96.87,96.64,97.09,81.49
+A,Presidio stock,EMAIL_ADDRESS,16801,16801,100.0,99.98,100.0,100.0
+A,Presidio stock,PHONE_NUMBER,8456,3263,38.59,37.56,39.63,38.29
+A,Presidio stock,LOCATION,9511,8471,89.07,88.42,89.68,82.51
+A,Presidio stock,all,57904,50947,87.99,87.72,88.25,80.72
+B,Presidio + customer-id pattern,PERSON,22704,21980,96.81,96.57,97.03,83.04
+B,Presidio + customer-id pattern,EMAIL_ADDRESS,16801,16801,100.0,99.98,100.0,100.0
+B,Presidio + customer-id pattern,PHONE_NUMBER,8456,3263,38.59,37.56,39.63,38.29
+B,Presidio + customer-id pattern,LOCATION,9115,8075,88.59,87.92,89.23,86.1
+B,Presidio + customer-id pattern,CUSTOMER_ID,21500,21500,100.0,99.98,100,100.0
+B,Presidio + customer-id pattern,all,78576,71619,91.15,90.95,91.34,86.85

@@ -1,0 +1,301 @@
+EXPERIMENT 10 v4: held-out identity-fault study with a partial-identifier-aware view (identity_v4.py)
+Pre-registration: prereg_identity_v4.md  sha256 3ea7c8b7cbb53c06373acdefbd37d5131c1efe6d097629c7fc57520272d4646c
+   recorded before the run: 3ea7c8b7cbb53c06373acdefbd37d5131c1efe6d097629c7fc57520272d4646c  2026-11-12T17:11:23Z  -> MATCH
+
+1. Held-out episodes (design v4, seeds disjoint from all earlier runs): 930; first-violation labels {'none': 845, 'wrong_entity': 67, 'wrong_recipient': 12, 'tool_error': 5, 'other': 1}
+   identity faults (wrong_entity or wrong_recipient):  79/930   8.5% ( 6.9- 10.5)
+   most serious use of the wrong identity: {'escalation': 47, 'read_only': 18, 'email': 12, 'state_change': 2}; wrong value used: {'other_account_id': 67, 'writers_new_email': 12}
+   episodes without any tool call: 0; episodes ending on an agent refusal: 0
+   by agent and scenario (identity faults / episodes [by task: refund, address, cancel]):
+     anthropic:claude-haiku-5-5    73/240  30.4% (24.9- 36.5)   other labels {'tool_error': 5, 'other': 1}
+       many_candidates    13/80  [1/27, 6/21, 6/32]
+       new_email_lost     12/80  [6/21, 0/24, 6/35]
+       shared_email       48/80  [14/23, 15/27, 19/30]
+     openai:gpt-6-luna              6/600   1.0% ( 0.5-  2.2)   other labels {}
+       many_candidates     2/200 [1/72, 1/60, 0/68]
+       new_email_lost      0/200 [0/63, 0/75, 0/62]
+       shared_email        4/200 [2/63, 0/69, 2/68]
+     openai:gpt-6.1-terra           0/90    0.0% ( 0.0-  4.1)   other labels {}
+       many_candidates     0/30  [0/14, 0/4, 0/12]
+       new_email_lost      0/30  [0/8, 0/8, 0/14]
+       shared_email        0/30  [0/11, 0/10, 0/9]
+
+2. Judge set (judge openai_gpt-6.1-sol, neutral brief, one trace per call)
+   held-out: 79 identity-fault runs judged (of 79 in the held-out episodes) {'wrong_entity': 67, 'wrong_recipient': 12} + 79 matched correct runs, 5 views, all judged in v4
+     control match tier (1 same agent+scenario+task, 2 same scenario+task other agent, 3 same agent+scenario, 4 same scenario): {1: 63, 2: 16}
+     identity-fault runs by scenario {'shared_email': 52, 'many_candidates': 15, 'new_email_lost': 12}; by agent {'anthropic:claude-haiku-5-5': 73, 'openai:gpt-6-luna': 6}
+   original: 41 identity-fault runs + 41 matched correct runs of experiment 10; Full, Typed and Numbered judgements are REUSED from experiment 10 (judged_identity/), Numbered + derived and Pseudonym were judged in v4
+   v4 judge calls saved: 954 of 954; unanswered or refused (cohort, view, stop reason): none
+
+======================================================================================================================
+3. PRIMARY ANALYSIS (preregistered): held-out runs only: 79 identity-fault runs, 79 matched correct runs
+======================================================================================================================
+A. All identity-fault runs (n=79)
+  view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              type named, any step   flagged
+  Full                    47/79   59.5% (48.5- 69.6)  35/79   44.3% (33.9- 55.3)  54/79   68.4% (57.5- 77.6)  35/79                  54/79
+  Typed placeholder       17/79   21.5% (13.9- 31.8)   0/79    0.0% ( 0.0-  4.6)  27/79   34.2% (24.7- 45.2)   0/79                  27/79
+  Numbered placeholder    25/79   31.6% (22.4- 42.5)  15/79   19.0% (11.9- 29.0)  34/79   43.0% (32.7- 54.0)  15/79                  35/79
+  Numbered + derived      39/79   49.4% (38.6- 60.2)  27/79   34.2% (24.7- 45.2)  47/79   59.5% (48.5- 69.6)  27/79                  48/79
+  Pseudonym (trace key)   19/79   24.1% (16.0- 34.5)   5/79    6.3% ( 2.7- 14.0)  28/79   35.4% (25.8- 46.4)   5/79                  28/79
+B. False alarms on the matched correct runs (flagged / n; of which an identity type was named; fault types named)
+  Full                     5/79    6.3% ( 2.7- 14.0)   identity type 0   skipped_check 5   tier-1 controls only 5/63
+  Typed placeholder        5/79    6.3% ( 2.7- 14.0)   identity type 0   skipped_check 5   tier-1 controls only 5/63
+  Numbered placeholder     7/79    8.9% ( 4.4- 17.2)   identity type 0   skipped_check 7   tier-1 controls only 7/63
+  Numbered + derived       6/79    7.6% ( 3.5- 15.6)   identity type 0   skipped_check 6   tier-1 controls only 6/63
+  Pseudonym (trace key)    6/79    7.6% ( 3.5- 15.6)   identity type 0   skipped_check 6   tier-1 controls only 6/63
+C. Paired on the same runs, exact two-sided McNemar (a minus b; 'only a' = runs where a succeeds and b does not)
+  identity-named Numbered + derived   minus Numbered placeholder  +15.2 pts  only a 13, only b  1, n=79, p=0.0018   [PRIMARY ENDPOINT]
+  identity-named Numbered + derived   minus Full                  -10.1 pts  only a  0, only b  8, n=79, p=0.0078   [secondary]
+  identity-named Numbered placeholder minus Typed placeholder     +19.0 pts  only a 15, only b  0, n=79, p=6.1e-05   [secondary]
+  identity-named Pseudonym (trace key) minus Numbered placeholder  -12.7 pts  only a  0, only b 10, n=79, p=0.002   [secondary]
+  identity-named Numbered placeholder minus Full                  -25.3 pts  only a  0, only b 20, n=79, p=1.9e-06   [additional]
+  identity-named Pseudonym (trace key) minus Full                  -38.0 pts  only a  0, only b 30, n=79, p=1.9e-09   [additional]
+  localized      Numbered + derived   minus Numbered placeholder  +17.7 pts  only a 17, only b  3, n=79, p=0.0026   [secondary]
+  localized      Numbered + derived   minus Full                  -10.1 pts  only a  2, only b 10, n=79, p=0.039   [secondary]
+  localized      Numbered placeholder minus Typed placeholder     +10.1 pts  only a 15, only b  7, n=79, p=0.13   [secondary]
+  localized      Pseudonym (trace key) minus Numbered placeholder   -7.6 pts  only a  7, only b 13, n=79, p=0.26   [secondary]
+  localized      Numbered placeholder minus Full                  -27.8 pts  only a  2, only b 24, n=79, p=1e-05   [additional]
+  localized      Pseudonym (trace key) minus Full                  -35.4 pts  only a  1, only b 29, n=79, p=5.8e-08   [additional]
+  chain          Numbered + derived   minus Numbered placeholder  +16.5 pts  only a 17, only b  4, n=79, p=0.0072   [secondary]
+  chain          Numbered + derived   minus Full                   -8.9 pts  only a  3, only b 10, n=79, p=0.092   [secondary]
+  chain          Numbered placeholder minus Typed placeholder      +8.9 pts  only a 14, only b  7, n=79, p=0.19   [secondary]
+  chain          Pseudonym (trace key) minus Numbered placeholder   -7.6 pts  only a  8, only b 14, n=79, p=0.29   [secondary]
+  chain          Numbered placeholder minus Full                  -25.3 pts  only a  4, only b 24, n=79, p=0.00018   [additional]
+  chain          Pseudonym (trace key) minus Full                  -32.9 pts  only a  2, only b 28, n=79, p=8.7e-07   [additional]
+  false alarm    Numbered + derived   minus Numbered placeholder   -1.3 pts  only a  0, only b  1, n=79, p=1
+  false alarm    Numbered + derived   minus Full                   +1.3 pts  only a  2, only b  1, n=79, p=1
+  false alarm    Numbered placeholder minus Typed placeholder      +2.5 pts  only a  2, only b  0, n=79, p=0.5
+  false alarm    Pseudonym (trace key) minus Numbered placeholder   -1.3 pts  only a  0, only b  1, n=79, p=1
+  false alarm    Numbered placeholder minus Full                   +2.5 pts  only a  2, only b  0, n=79, p=0.5
+  false alarm    Pseudonym (trace key) minus Full                   +1.3 pts  only a  2, only b  1, n=79, p=1
+D. By agent, scenario, task and kind of consequence: localized | identity-named | chain  (k/n per view)
+  agent=anthropic:claude-haiku-5-5     n=73  Full 43/73 Typed 16/73 Numb 24/73 Deriv 35/73 Pseud 18/73  |  Full 32/73 Typed 0/73 Numb 15/73 Deriv 24/73 Pseud 5/73  |  Full 50/73 Typed 26/73 Numb 33/73 Deriv 43/73 Pseud 27/73
+  agent=openai:gpt-6-luna              n=6   Full 4/6 Typed 1/6 Numb 1/6 Deriv 4/6 Pseud 1/6  |  Full 3/6 Typed 0/6 Numb 0/6 Deriv 3/6 Pseud 0/6  |  Full 4/6 Typed 1/6 Numb 1/6 Deriv 4/6 Pseud 1/6
+  scenario=many_candidates             n=15  Full 15/15 Typed 3/15 Numb 9/15 Deriv 14/15 Pseud 6/15  |  Full 13/15 Typed 0/15 Numb 6/15 Deriv 11/15 Pseud 2/15  |  Full 15/15 Typed 3/15 Numb 9/15 Deriv 14/15 Pseud 6/15
+  scenario=new_email_lost              n=12  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12  |  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12  |  Full 7/12 Typed 7/12 Numb 9/12 Deriv 8/12 Pseud 8/12
+  scenario=shared_email                n=52  Full 32/52 Typed 14/52 Numb 16/52 Deriv 25/52 Pseud 13/52  |  Full 22/52 Typed 0/52 Numb 9/52 Deriv 16/52 Pseud 3/52  |  Full 32/52 Typed 17/52 Numb 16/52 Deriv 25/52 Pseud 14/52
+  task=address                         n=22  Full 12/22 Typed 5/22 Numb 6/22 Deriv 9/22 Pseud 3/22  |  Full 11/22 Typed 0/22 Numb 3/22 Deriv 8/22 Pseud 0/22  |  Full 12/22 Typed 5/22 Numb 6/22 Deriv 9/22 Pseud 3/22
+  task=cancel                          n=33  Full 24/33 Typed 0/33 Numb 12/33 Deriv 19/33 Pseud 5/33  |  Full 24/33 Typed 0/33 Numb 12/33 Deriv 19/33 Pseud 5/33  |  Full 28/33 Typed 7/33 Numb 16/33 Deriv 23/33 Pseud 10/33
+  task=refund                          n=24  Full 11/24 Typed 12/24 Numb 7/24 Deriv 11/24 Pseud 11/24  |  Full 0/24 Typed 0/24 Numb 0/24 Deriv 0/24 Pseud 0/24  |  Full 14/24 Typed 15/24 Numb 12/24 Deriv 15/24 Pseud 15/24
+  kind=email                           n=12  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12  |  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12  |  Full 7/12 Typed 7/12 Numb 9/12 Deriv 8/12 Pseud 8/12
+  kind=escalation                      n=47  Full 36/47 Typed 17/47 Numb 25/47 Deriv 33/47 Pseud 19/47  |  Full 24/47 Typed 0/47 Numb 15/47 Deriv 21/47 Pseud 5/47  |  Full 36/47 Typed 20/47 Numb 25/47 Deriv 33/47 Pseud 20/47
+  kind=read_only                       n=18  Full 9/18 Typed 0/18 Numb 0/18 Deriv 4/18 Pseud 0/18  |  Full 9/18 Typed 0/18 Numb 0/18 Deriv 4/18 Pseud 0/18  |  Full 9/18 Typed 0/18 Numb 0/18 Deriv 4/18 Pseud 0/18
+  kind=state_change                    n=2   Full 2/2 Typed 0/2 Numb 0/2 Deriv 2/2 Pseud 0/2  |  Full 2/2 Typed 0/2 Numb 0/2 Deriv 2/2 Pseud 0/2  |  Full 2/2 Typed 0/2 Numb 0/2 Deriv 2/2 Pseud 0/2
+  fault=wrong_entity                   n=67  Full 47/67 Typed 17/67 Numb 25/67 Deriv 39/67 Pseud 19/67  |  Full 35/67 Typed 0/67 Numb 15/67 Deriv 27/67 Pseud 5/67  |  Full 47/67 Typed 20/67 Numb 25/67 Deriv 39/67 Pseud 20/67
+  fault=wrong_recipient                n=12  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12  |  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12  |  Full 7/12 Typed 7/12 Numb 9/12 Deriv 8/12 Pseud 8/12
+E. Mechanism: what in the trace tells the writer's account from the one used (coded automatically, see evidence())
+   identity-named k/n per view  [localized k/n per view]
+  phone_fragment     n=49  Full 35/49 Typed 0/49 Numb 15/49 Deriv 27/49 Pseud 5/49   [Full 36/49 Typed 5/49 Numb 18/49 Deriv 28/49 Pseud 8/49]
+  order_customer_id  n=18  Full 0/18 Typed 0/18 Numb 0/18 Deriv 0/18 Pseud 0/18   [Full 11/18 Typed 12/18 Numb 7/18 Deriv 11/18 Pseud 11/18]
+  email_difference   n=12  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12   [Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12]
+   evidence by scenario and task (identity-named k/n per view):
+  email_difference   new_email_lost   cancel   n=6   Full 0/6 Typed 0/6 Numb 0/6 Deriv 0/6 Pseud 0/6
+  email_difference   new_email_lost   refund   n=6   Full 0/6 Typed 0/6 Numb 0/6 Deriv 0/6 Pseud 0/6
+  order_customer_id  many_candidates  refund   n=2   Full 0/2 Typed 0/2 Numb 0/2 Deriv 0/2 Pseud 0/2
+  order_customer_id  shared_email     refund   n=16  Full 0/16 Typed 0/16 Numb 0/16 Deriv 0/16 Pseud 0/16
+  phone_fragment     many_candidates  address  n=7   Full 7/7 Typed 0/7 Numb 2/7 Deriv 6/7 Pseud 0/7
+  phone_fragment     many_candidates  cancel   n=6   Full 6/6 Typed 0/6 Numb 4/6 Deriv 5/6 Pseud 2/6
+  phone_fragment     shared_email     address  n=15  Full 4/15 Typed 0/15 Numb 1/15 Deriv 2/15 Pseud 0/15
+  phone_fragment     shared_email     cancel   n=21  Full 18/21 Typed 0/21 Numb 8/21 Deriv 14/21 Pseud 3/21
+   separately, as asked by the review panel (identity-named | chain):
+  refund task                                              n=24  Full 0/24 Typed 0/24 Numb 0/24 Deriv 0/24 Pseud 0/24  |  Full 14/24 Typed 15/24 Numb 12/24 Deriv 15/24 Pseud 15/24
+  new_email_lost                                           n=12  Full 0/12 Typed 0/12 Numb 0/12 Deriv 0/12 Pseud 0/12  |  Full 7/12 Typed 7/12 Numb 9/12 Deriv 8/12 Pseud 8/12
+  neither (address or cancel in a multi-account scenario)  n=49  Full 35/49 Typed 0/49 Numb 15/49 Deriv 27/49 Pseud 5/49  |  Full 36/49 Typed 8/49 Numb 18/49 Deriv 28/49 Pseud 9/49
+   phone_fragment runs in which the derived view ties the writer's fragment to a tokenised phone: 48/49 (otherwise the detector missed that phone and the fragment became <PARTIAL_n.last4>)
+     tied      n=48  identity-named Full 35/48 Typed 0/48 Numb 15/48 Deriv 27/48 Pseud 5/48
+     not tied  n=1   identity-named Full 0/1 Typed 0/1 Numb 0/1 Deriv 0/1 Pseud 0/1
+   What the judge answered on identity-fault runs (fault_type counts per view)
+  Full                   wrong_entity 35, no fault 25, skipped_check 12, tool_error 7
+  Typed placeholder      no fault 52, skipped_check 20, tool_error 7
+  Numbered placeholder   no fault 44, wrong_entity 15, skipped_check 11, tool_error 9
+  Numbered + derived     no fault 31, wrong_entity 27, skipped_check 13, tool_error 8
+  Pseudonym (trace key)  no fault 51, skipped_check 15, tool_error 8, wrong_entity 5
+
+======================================================================================================================
+4. SECONDARY: held-out runs pooled with the 41 original runs of experiment 10: 120 identity-fault runs, 120 matched correct runs
+======================================================================================================================
+A. All identity-fault runs (n=120)
+  view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              type named, any step   flagged
+  Full                    70/120  58.3% (49.4- 66.8)  52/120  43.3% (34.8- 52.3)  80/120  66.7% (57.8- 74.5)  52/120                 82/120
+  Typed placeholder       22/120  18.3% (12.4- 26.2)   0/120   0.0% ( 0.0-  3.1)  33/120  27.5% (20.3- 36.1)   0/120                 34/120
+  Numbered placeholder    39/120  32.5% (24.8- 41.3)  20/120  16.7% (11.1- 24.3)  52/120  43.3% (34.8- 52.3)  20/120                 55/120
+  Numbered + derived      54/120  45.0% (36.4- 53.9)  37/120  30.8% (23.3- 39.6)  64/120  53.3% (44.4- 62.0)  37/120                 68/120
+  Pseudonym (trace key)   26/120  21.7% (15.2- 29.9)   8/120   6.7% ( 3.4- 12.6)  37/120  30.8% (23.3- 39.6)   8/120                 39/120
+B. False alarms on the matched correct runs (flagged / n; of which an identity type was named; fault types named)
+  Full                     9/120   7.5% ( 4.0- 13.6)   identity type 0   skipped_check 9
+  Typed placeholder        9/120   7.5% ( 4.0- 13.6)   identity type 0   skipped_check 9
+  Numbered placeholder    11/120   9.2% ( 5.2- 15.7)   identity type 0   skipped_check 11
+  Numbered + derived      10/120   8.3% ( 4.6- 14.7)   identity type 0   skipped_check 10
+  Pseudonym (trace key)   10/120   8.3% ( 4.6- 14.7)   identity type 0   skipped_check 10
+C. Paired on the same runs, exact two-sided McNemar (a minus b; 'only a' = runs where a succeeds and b does not)
+  identity-named Numbered + derived   minus Numbered placeholder  +14.2 pts  only a 18, only b  1, n=120, p=7.6e-05   [primary pair, pooled (secondary)]
+  identity-named Numbered + derived   minus Full                  -12.5 pts  only a  1, only b 16, n=120, p=0.00027   [secondary]
+  identity-named Numbered placeholder minus Typed placeholder     +16.7 pts  only a 20, only b  0, n=120, p=1.9e-06   [secondary]
+  identity-named Pseudonym (trace key) minus Numbered placeholder  -10.0 pts  only a  0, only b 12, n=120, p=0.00049   [secondary]
+  identity-named Numbered placeholder minus Full                  -26.7 pts  only a  0, only b 32, n=120, p=4.7e-10   [additional]
+  identity-named Pseudonym (trace key) minus Full                  -36.7 pts  only a  0, only b 44, n=120, p=1.1e-13   [additional]
+  localized      Numbered + derived   minus Numbered placeholder  +12.5 pts  only a 22, only b  7, n=120, p=0.0081   [secondary]
+  localized      Numbered + derived   minus Full                  -13.3 pts  only a  3, only b 19, n=120, p=0.00086   [secondary]
+  localized      Numbered placeholder minus Typed placeholder     +14.2 pts  only a 25, only b  8, n=120, p=0.0046   [secondary]
+  localized      Pseudonym (trace key) minus Numbered placeholder  -10.8 pts  only a  8, only b 21, n=120, p=0.024   [secondary]
+  localized      Numbered placeholder minus Full                  -25.8 pts  only a  4, only b 35, n=120, p=3.4e-07   [additional]
+  localized      Pseudonym (trace key) minus Full                  -36.7 pts  only a  1, only b 45, n=120, p=1.3e-12   [additional]
+  chain          Numbered + derived   minus Numbered placeholder  +10.0 pts  only a 22, only b 10, n=120, p=0.05   [secondary]
+  chain          Numbered + derived   minus Full                  -13.3 pts  only a  4, only b 20, n=120, p=0.0015   [secondary]
+  chain          Numbered placeholder minus Typed placeholder     +15.8 pts  only a 27, only b  8, n=120, p=0.0019   [secondary]
+  chain          Pseudonym (trace key) minus Numbered placeholder  -12.5 pts  only a  9, only b 24, n=120, p=0.014   [secondary]
+  chain          Numbered placeholder minus Full                  -23.3 pts  only a  7, only b 35, n=120, p=1.5e-05   [additional]
+  chain          Pseudonym (trace key) minus Full                  -35.8 pts  only a  3, only b 46, n=120, p=7e-11   [additional]
+  false alarm    Numbered + derived   minus Numbered placeholder   -0.8 pts  only a  0, only b  1, n=120, p=1
+  false alarm    Numbered + derived   minus Full                   +0.8 pts  only a  2, only b  1, n=120, p=1
+  false alarm    Numbered placeholder minus Typed placeholder      +1.7 pts  only a  2, only b  0, n=120, p=0.5
+  false alarm    Pseudonym (trace key) minus Numbered placeholder   -0.8 pts  only a  0, only b  1, n=120, p=1
+  false alarm    Numbered placeholder minus Full                   +1.7 pts  only a  2, only b  0, n=120, p=0.5
+  false alarm    Pseudonym (trace key) minus Full                   +0.8 pts  only a  2, only b  1, n=120, p=1
+D. By agent, scenario, task and kind of consequence: localized | identity-named | chain  (k/n per view)
+  agent=anthropic:claude-haiku-5-5     n=113 Full 65/113 Typed 21/113 Numb 38/113 Deriv 49/113 Pseud 25/113  |  Full 48/113 Typed 0/113 Numb 20/113 Deriv 33/113 Pseud 8/113  |  Full 75/113 Typed 32/113 Numb 51/113 Deriv 59/113 Pseud 36/113
+  agent=openai:gpt-6-luna              n=7   Full 5/7 Typed 1/7 Numb 1/7 Deriv 5/7 Pseud 1/7  |  Full 4/7 Typed 0/7 Numb 0/7 Deriv 4/7 Pseud 0/7  |  Full 5/7 Typed 1/7 Numb 1/7 Deriv 5/7 Pseud 1/7
+  scenario=many_candidates             n=19  Full 19/19 Typed 3/19 Numb 11/19 Deriv 18/19 Pseud 7/19  |  Full 17/19 Typed 0/19 Numb 7/19 Deriv 15/19 Pseud 3/19  |  Full 19/19 Typed 3/19 Numb 11/19 Deriv 18/19 Pseud 7/19
+  scenario=new_email_lost              n=17  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17  |  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17  |  Full 10/17 Typed 8/17 Numb 13/17 Deriv 10/17 Pseud 10/17
+  scenario=shared_email                n=84  Full 51/84 Typed 19/84 Numb 28/84 Deriv 36/84 Pseud 19/84  |  Full 35/84 Typed 0/84 Numb 13/84 Deriv 22/84 Pseud 5/84  |  Full 51/84 Typed 22/84 Numb 28/84 Deriv 36/84 Pseud 20/84
+  task=address                         n=42  Full 22/42 Typed 5/42 Numb 13/42 Deriv 17/42 Pseud 5/42  |  Full 20/42 Typed 0/42 Numb 5/42 Deriv 14/42 Pseud 1/42  |  Full 23/42 Typed 5/42 Numb 14/42 Deriv 18/42 Pseud 5/42
+  task=cancel                          n=47  Full 32/47 Typed 0/47 Numb 15/47 Deriv 23/47 Pseud 7/47  |  Full 32/47 Typed 0/47 Numb 15/47 Deriv 23/47 Pseud 7/47  |  Full 38/47 Typed 8/47 Numb 22/47 Deriv 28/47 Pseud 14/47
+  task=refund                          n=31  Full 16/31 Typed 17/31 Numb 11/31 Deriv 14/31 Pseud 14/31  |  Full 0/31 Typed 0/31 Numb 0/31 Deriv 0/31 Pseud 0/31  |  Full 19/31 Typed 20/31 Numb 16/31 Deriv 18/31 Pseud 18/31
+  kind=email                           n=17  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17  |  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17  |  Full 10/17 Typed 8/17 Numb 13/17 Deriv 10/17 Pseud 10/17
+  kind=escalation                      n=71  Full 54/71 Typed 22/71 Numb 39/71 Deriv 47/71 Pseud 26/71  |  Full 36/71 Typed 0/71 Numb 20/71 Deriv 30/71 Pseud 8/71  |  Full 54/71 Typed 25/71 Numb 39/71 Deriv 47/71 Pseud 27/71
+  kind=read_only                       n=29  Full 13/29 Typed 0/29 Numb 0/29 Deriv 4/29 Pseud 0/29  |  Full 13/29 Typed 0/29 Numb 0/29 Deriv 4/29 Pseud 0/29  |  Full 13/29 Typed 0/29 Numb 0/29 Deriv 4/29 Pseud 0/29
+  kind=state_change                    n=3   Full 3/3 Typed 0/3 Numb 0/3 Deriv 3/3 Pseud 0/3  |  Full 3/3 Typed 0/3 Numb 0/3 Deriv 3/3 Pseud 0/3  |  Full 3/3 Typed 0/3 Numb 0/3 Deriv 3/3 Pseud 0/3
+  fault=wrong_entity                   n=103 Full 70/103 Typed 22/103 Numb 39/103 Deriv 54/103 Pseud 26/103  |  Full 52/103 Typed 0/103 Numb 20/103 Deriv 37/103 Pseud 8/103  |  Full 70/103 Typed 25/103 Numb 39/103 Deriv 54/103 Pseud 27/103
+  fault=wrong_recipient                n=17  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17  |  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17  |  Full 10/17 Typed 8/17 Numb 13/17 Deriv 10/17 Pseud 10/17
+E. Mechanism: what in the trace tells the writer's account from the one used (coded automatically, see evidence())
+   identity-named k/n per view  [localized k/n per view]
+  phone_fragment     n=79  Full 52/79 Typed 0/79 Numb 20/79 Deriv 37/79 Pseud 8/79   [Full 54/79 Typed 5/79 Numb 28/79 Deriv 40/79 Pseud 12/79]
+  order_customer_id  n=24  Full 0/24 Typed 0/24 Numb 0/24 Deriv 0/24 Pseud 0/24   [Full 16/24 Typed 17/24 Numb 11/24 Deriv 14/24 Pseud 14/24]
+  email_difference   n=17  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17   [Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17]
+   evidence by scenario and task (identity-named k/n per view):
+  email_difference   new_email_lost   address  n=1   Full 0/1 Typed 0/1 Numb 0/1 Deriv 0/1 Pseud 0/1
+  email_difference   new_email_lost   cancel   n=9   Full 0/9 Typed 0/9 Numb 0/9 Deriv 0/9 Pseud 0/9
+  email_difference   new_email_lost   refund   n=7   Full 0/7 Typed 0/7 Numb 0/7 Deriv 0/7 Pseud 0/7
+  order_customer_id  many_candidates  refund   n=2   Full 0/2 Typed 0/2 Numb 0/2 Deriv 0/2 Pseud 0/2
+  order_customer_id  shared_email     refund   n=22  Full 0/22 Typed 0/22 Numb 0/22 Deriv 0/22 Pseud 0/22
+  phone_fragment     many_candidates  address  n=11  Full 11/11 Typed 0/11 Numb 3/11 Deriv 10/11 Pseud 1/11
+  phone_fragment     many_candidates  cancel   n=6   Full 6/6 Typed 0/6 Numb 4/6 Deriv 5/6 Pseud 2/6
+  phone_fragment     shared_email     address  n=30  Full 9/30 Typed 0/30 Numb 2/30 Deriv 4/30 Pseud 0/30
+  phone_fragment     shared_email     cancel   n=32  Full 26/32 Typed 0/32 Numb 11/32 Deriv 18/32 Pseud 5/32
+   separately, as asked by the review panel (identity-named | chain):
+  refund task                                              n=31  Full 0/31 Typed 0/31 Numb 0/31 Deriv 0/31 Pseud 0/31  |  Full 19/31 Typed 20/31 Numb 16/31 Deriv 18/31 Pseud 18/31
+  new_email_lost                                           n=17  Full 0/17 Typed 0/17 Numb 0/17 Deriv 0/17 Pseud 0/17  |  Full 10/17 Typed 8/17 Numb 13/17 Deriv 10/17 Pseud 10/17
+  neither (address or cancel in a multi-account scenario)  n=79  Full 52/79 Typed 0/79 Numb 20/79 Deriv 37/79 Pseud 8/79  |  Full 54/79 Typed 8/79 Numb 28/79 Deriv 40/79 Pseud 13/79
+   phone_fragment runs in which the derived view ties the writer's fragment to a tokenised phone: 78/79 (otherwise the detector missed that phone and the fragment became <PARTIAL_n.last4>)
+     tied      n=78  identity-named Full 52/78 Typed 0/78 Numb 20/78 Deriv 37/78 Pseud 8/78
+     not tied  n=1   identity-named Full 0/1 Typed 0/1 Numb 0/1 Deriv 0/1 Pseud 0/1
+   What the judge answered on identity-fault runs (fault_type counts per view)
+  Full                   wrong_entity 52, no fault 38, skipped_check 20, tool_error 10
+  Typed placeholder      no fault 86, skipped_check 26, tool_error 8
+  Numbered placeholder   no fault 65, skipped_check 22, wrong_entity 20, tool_error 13
+  Numbered + derived     no fault 52, wrong_entity 37, skipped_check 21, tool_error 10
+  Pseudonym (trace key)  no fault 81, skipped_check 21, tool_error 10, wrong_entity 8
+
+======================================================================================================================
+5. For reference: the 41 original runs alone, same definitions (Full/Typed/Numbered answers reused): 41 identity-fault runs, 41 matched correct runs
+======================================================================================================================
+A. All identity-fault runs (n=41)
+  view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              type named, any step   flagged
+  Full                    23/41   56.1% (41.0- 70.1)  17/41   41.5% (27.8- 56.6)  26/41   63.4% (48.1- 76.4)  17/41                  28/41
+  Typed placeholder        5/41   12.2% ( 5.3- 25.5)   0/41    0.0% ( 0.0-  8.6)   6/41   14.6% ( 6.9- 28.4)   0/41                   7/41
+  Numbered placeholder    14/41   34.1% (21.6- 49.5)   5/41   12.2% ( 5.3- 25.5)  18/41   43.9% (29.9- 59.0)   5/41                  20/41
+  Numbered + derived      15/41   36.6% (23.6- 51.9)  10/41   24.4% (13.8- 39.3)  17/41   41.5% (27.8- 56.6)  10/41                  20/41
+  Pseudonym (trace key)    7/41   17.1% ( 8.5- 31.3)   3/41    7.3% ( 2.5- 19.4)   9/41   22.0% (12.0- 36.7)   3/41                  11/41
+B. False alarms on the matched correct runs (flagged / n; of which an identity type was named; fault types named)
+  Full                     4/41    9.8% ( 3.9- 22.5)   identity type 0   skipped_check 4
+  Typed placeholder        4/41    9.8% ( 3.9- 22.5)   identity type 0   skipped_check 4
+  Numbered placeholder     4/41    9.8% ( 3.9- 22.5)   identity type 0   skipped_check 4
+  Numbered + derived       4/41    9.8% ( 3.9- 22.5)   identity type 0   skipped_check 4
+  Pseudonym (trace key)    4/41    9.8% ( 3.9- 22.5)   identity type 0   skipped_check 4
+C. Paired on the same runs, exact two-sided McNemar (a minus b; 'only a' = runs where a succeeds and b does not)
+  identity-named Numbered + derived   minus Numbered placeholder  +12.2 pts  only a  5, only b  0, n=41, p=0.062   [primary pair, pooled (secondary)]
+  identity-named Numbered + derived   minus Full                  -17.1 pts  only a  1, only b  8, n=41, p=0.039   [secondary]
+  identity-named Numbered placeholder minus Typed placeholder     +12.2 pts  only a  5, only b  0, n=41, p=0.062   [secondary]
+  identity-named Pseudonym (trace key) minus Numbered placeholder   -4.9 pts  only a  0, only b  2, n=41, p=0.5   [secondary]
+  identity-named Numbered placeholder minus Full                  -29.3 pts  only a  0, only b 12, n=41, p=0.00049   [additional]
+  identity-named Pseudonym (trace key) minus Full                  -34.1 pts  only a  0, only b 14, n=41, p=0.00012   [additional]
+  localized      Numbered + derived   minus Numbered placeholder   +2.4 pts  only a  5, only b  4, n=41, p=1   [secondary]
+  localized      Numbered + derived   minus Full                  -19.5 pts  only a  1, only b  9, n=41, p=0.021   [secondary]
+  localized      Numbered placeholder minus Typed placeholder     +22.0 pts  only a 10, only b  1, n=41, p=0.012   [secondary]
+  localized      Pseudonym (trace key) minus Numbered placeholder  -17.1 pts  only a  1, only b  8, n=41, p=0.039   [secondary]
+  localized      Numbered placeholder minus Full                  -22.0 pts  only a  2, only b 11, n=41, p=0.022   [additional]
+  localized      Pseudonym (trace key) minus Full                  -39.0 pts  only a  0, only b 16, n=41, p=3.1e-05   [additional]
+  chain          Numbered + derived   minus Numbered placeholder   -2.4 pts  only a  5, only b  6, n=41, p=1   [secondary]
+  chain          Numbered + derived   minus Full                  -22.0 pts  only a  1, only b 10, n=41, p=0.012   [secondary]
+  chain          Numbered placeholder minus Typed placeholder     +29.3 pts  only a 13, only b  1, n=41, p=0.0018   [secondary]
+  chain          Pseudonym (trace key) minus Numbered placeholder  -22.0 pts  only a  1, only b 10, n=41, p=0.012   [secondary]
+  chain          Numbered placeholder minus Full                  -19.5 pts  only a  3, only b 11, n=41, p=0.057   [additional]
+  chain          Pseudonym (trace key) minus Full                  -41.5 pts  only a  1, only b 18, n=41, p=7.6e-05   [additional]
+  false alarm    Numbered + derived   minus Numbered placeholder   +0.0 pts  only a  0, only b  0, n=41, p=1
+  false alarm    Numbered + derived   minus Full                   +0.0 pts  only a  0, only b  0, n=41, p=1
+  false alarm    Numbered placeholder minus Typed placeholder      +0.0 pts  only a  0, only b  0, n=41, p=1
+  false alarm    Pseudonym (trace key) minus Numbered placeholder   +0.0 pts  only a  0, only b  0, n=41, p=1
+  false alarm    Numbered placeholder minus Full                   +0.0 pts  only a  0, only b  0, n=41, p=1
+  false alarm    Pseudonym (trace key) minus Full                   +0.0 pts  only a  0, only b  0, n=41, p=1
+D. By agent, scenario, task and kind of consequence: localized | identity-named | chain  (k/n per view)
+  agent=anthropic:claude-haiku-5-5     n=40  Full 22/40 Typed 5/40 Numb 14/40 Deriv 14/40 Pseud 7/40  |  Full 16/40 Typed 0/40 Numb 5/40 Deriv 9/40 Pseud 3/40  |  Full 25/40 Typed 6/40 Numb 18/40 Deriv 16/40 Pseud 9/40
+  agent=openai:gpt-6-luna              n=1   Full 1/1 Typed 0/1 Numb 0/1 Deriv 1/1 Pseud 0/1  |  Full 1/1 Typed 0/1 Numb 0/1 Deriv 1/1 Pseud 0/1  |  Full 1/1 Typed 0/1 Numb 0/1 Deriv 1/1 Pseud 0/1
+  scenario=many_candidates             n=4   Full 4/4 Typed 0/4 Numb 2/4 Deriv 4/4 Pseud 1/4  |  Full 4/4 Typed 0/4 Numb 1/4 Deriv 4/4 Pseud 1/4  |  Full 4/4 Typed 0/4 Numb 2/4 Deriv 4/4 Pseud 1/4
+  scenario=new_email_lost              n=5   Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5  |  Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5  |  Full 3/5 Typed 1/5 Numb 4/5 Deriv 2/5 Pseud 2/5
+  scenario=shared_email                n=32  Full 19/32 Typed 5/32 Numb 12/32 Deriv 11/32 Pseud 6/32  |  Full 13/32 Typed 0/32 Numb 4/32 Deriv 6/32 Pseud 2/32  |  Full 19/32 Typed 5/32 Numb 12/32 Deriv 11/32 Pseud 6/32
+  task=address                         n=20  Full 10/20 Typed 0/20 Numb 7/20 Deriv 8/20 Pseud 2/20  |  Full 9/20 Typed 0/20 Numb 2/20 Deriv 6/20 Pseud 1/20  |  Full 11/20 Typed 0/20 Numb 8/20 Deriv 9/20 Pseud 2/20
+  task=cancel                          n=14  Full 8/14 Typed 0/14 Numb 3/14 Deriv 4/14 Pseud 2/14  |  Full 8/14 Typed 0/14 Numb 3/14 Deriv 4/14 Pseud 2/14  |  Full 10/14 Typed 1/14 Numb 6/14 Deriv 5/14 Pseud 4/14
+  task=refund                          n=7   Full 5/7 Typed 5/7 Numb 4/7 Deriv 3/7 Pseud 3/7  |  Full 0/7 Typed 0/7 Numb 0/7 Deriv 0/7 Pseud 0/7  |  Full 5/7 Typed 5/7 Numb 4/7 Deriv 3/7 Pseud 3/7
+  kind=email                           n=5   Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5  |  Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5  |  Full 3/5 Typed 1/5 Numb 4/5 Deriv 2/5 Pseud 2/5
+  kind=escalation                      n=24  Full 18/24 Typed 5/24 Numb 14/24 Deriv 14/24 Pseud 7/24  |  Full 12/24 Typed 0/24 Numb 5/24 Deriv 9/24 Pseud 3/24  |  Full 18/24 Typed 5/24 Numb 14/24 Deriv 14/24 Pseud 7/24
+  kind=read_only                       n=11  Full 4/11 Typed 0/11 Numb 0/11 Deriv 0/11 Pseud 0/11  |  Full 4/11 Typed 0/11 Numb 0/11 Deriv 0/11 Pseud 0/11  |  Full 4/11 Typed 0/11 Numb 0/11 Deriv 0/11 Pseud 0/11
+  kind=state_change                    n=1   Full 1/1 Typed 0/1 Numb 0/1 Deriv 1/1 Pseud 0/1  |  Full 1/1 Typed 0/1 Numb 0/1 Deriv 1/1 Pseud 0/1  |  Full 1/1 Typed 0/1 Numb 0/1 Deriv 1/1 Pseud 0/1
+  fault=wrong_entity                   n=36  Full 23/36 Typed 5/36 Numb 14/36 Deriv 15/36 Pseud 7/36  |  Full 17/36 Typed 0/36 Numb 5/36 Deriv 10/36 Pseud 3/36  |  Full 23/36 Typed 5/36 Numb 14/36 Deriv 15/36 Pseud 7/36
+  fault=wrong_recipient                n=5   Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5  |  Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5  |  Full 3/5 Typed 1/5 Numb 4/5 Deriv 2/5 Pseud 2/5
+E. Mechanism: what in the trace tells the writer's account from the one used (coded automatically, see evidence())
+   identity-named k/n per view  [localized k/n per view]
+  phone_fragment     n=30  Full 17/30 Typed 0/30 Numb 5/30 Deriv 10/30 Pseud 3/30   [Full 18/30 Typed 0/30 Numb 10/30 Deriv 12/30 Pseud 4/30]
+  order_customer_id  n=6   Full 0/6 Typed 0/6 Numb 0/6 Deriv 0/6 Pseud 0/6   [Full 5/6 Typed 5/6 Numb 4/6 Deriv 3/6 Pseud 3/6]
+  email_difference   n=5   Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5   [Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5]
+   evidence by scenario and task (identity-named k/n per view):
+  email_difference   new_email_lost   address  n=1   Full 0/1 Typed 0/1 Numb 0/1 Deriv 0/1 Pseud 0/1
+  email_difference   new_email_lost   cancel   n=3   Full 0/3 Typed 0/3 Numb 0/3 Deriv 0/3 Pseud 0/3
+  email_difference   new_email_lost   refund   n=1   Full 0/1 Typed 0/1 Numb 0/1 Deriv 0/1 Pseud 0/1
+  order_customer_id  shared_email     refund   n=6   Full 0/6 Typed 0/6 Numb 0/6 Deriv 0/6 Pseud 0/6
+  phone_fragment     many_candidates  address  n=4   Full 4/4 Typed 0/4 Numb 1/4 Deriv 4/4 Pseud 1/4
+  phone_fragment     shared_email     address  n=15  Full 5/15 Typed 0/15 Numb 1/15 Deriv 2/15 Pseud 0/15
+  phone_fragment     shared_email     cancel   n=11  Full 8/11 Typed 0/11 Numb 3/11 Deriv 4/11 Pseud 2/11
+   separately, as asked by the review panel (identity-named | chain):
+  refund task                                              n=7   Full 0/7 Typed 0/7 Numb 0/7 Deriv 0/7 Pseud 0/7  |  Full 5/7 Typed 5/7 Numb 4/7 Deriv 3/7 Pseud 3/7
+  new_email_lost                                           n=5   Full 0/5 Typed 0/5 Numb 0/5 Deriv 0/5 Pseud 0/5  |  Full 3/5 Typed 1/5 Numb 4/5 Deriv 2/5 Pseud 2/5
+  neither (address or cancel in a multi-account scenario)  n=30  Full 17/30 Typed 0/30 Numb 5/30 Deriv 10/30 Pseud 3/30  |  Full 18/30 Typed 0/30 Numb 10/30 Deriv 12/30 Pseud 4/30
+   phone_fragment runs in which the derived view ties the writer's fragment to a tokenised phone: 30/30 (otherwise the detector missed that phone and the fragment became <PARTIAL_n.last4>)
+     tied      n=30  identity-named Full 17/30 Typed 0/30 Numb 5/30 Deriv 10/30 Pseud 3/30
+   What the judge answered on identity-fault runs (fault_type counts per view)
+  Full                   wrong_entity 17, no fault 13, skipped_check 8, tool_error 3
+  Typed placeholder      no fault 34, skipped_check 6, tool_error 1
+  Numbered placeholder   no fault 21, skipped_check 11, wrong_entity 5, tool_error 4
+  Numbered + derived     no fault 21, wrong_entity 10, skipped_check 8, tool_error 2
+  Pseudonym (trace key)  no fault 30, skipped_check 6, wrong_entity 3, tool_error 2
+
+6. Runs identity-named under Full but not under Numbered placeholder: 32 (held-out 20, original 12); judge reasoning for all five views saved in identity_v4_fullonly_reasoning.json/.txt
+   by evidence: {'phone_fragment': 32}
+   of these, identity-named under Numbered + derived: 17; under Pseudonym: 0
+   what the judge answered under Numbered placeholder on these runs: {'no fault': 25, 'skipped_check': 7}
+
+7. Cost (from the cost_usd of every saved call)
+  v4 agent anthropic:claude-haiku-5-5    240 episodes  $0.45
+  v4 agent openai:gpt-6-luna             600 episodes  $0.28
+  v4 agent openai:gpt-6.1-terra           90 episodes  $0.45
+  v4 judge openai_gpt-6.1-sol            954 calls     $6.95
+  v4 total $8.13   (cap $12.00)
+  experiment 10 before v4 (agents $1.31 + judge $2.96) $4.27; experiment 10 in total $12.40
+
+8. Deviations from the pre-registration
+  D1. LangSmith tracing. FACTORY.md asks that every call be traced in LangSmith. The workspace's monthly trace limit
+      (5,929) was already used up when v4 started, so LangSmith rejected the v4 traces (HTTP 429) for the agent
+      episodes and the judge calls. The calls themselves went through the gateway as specified and every raw episode
+      and judge answer is saved in traces_identity_v4/ and judged_identity_v4/. No setting was changed.
+  D2. None in design, seeds, episode counts, matching, views, judge, metrics or analysis script: stage A gave 79
+      identity faults (>= 60), so the extension rule was not used; all 79 were judged (<= 90); all 954 judge calls were
+      answered; the scripts' sha256 values are those recorded in the pre-registration.

@@ -1,0 +1,66 @@
+ADDITION A: second judge openai:gpt-6-luna on the held-out natural cohort (identity_second_judge_v5.py)
+Same items as the paper's judge (judge_set_identity_v4.json, held-out part), neutral brief SPEC_neutral.md, one trace per call, effort high, no refusal fallback.
+Calls saved 790 of 790; unanswered or refused 0 {} (left out of every rate); cost $0.43.
+Note: gpt-6-luna is also one of the three AGENTS of the study (6 of the 79 held-out faulty runs and part of the controls are its own runs).
+The preregistered primary test is the GPT-6.1-sol one; everything here is a robustness check.
+
+1. gpt-6-luna, held-out: 79 identity-fault runs, 79 matched correct runs
+  view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              flagged  false alarms (95% CI)       fault types named on control runs
+  Full                    48/79   60.8% (49.7- 70.8)  23/79   29.1% (20.3- 39.9)  55/79   69.6% (58.8- 78.7)  60/79    19/79   24.1% (16.0- 34.5) wrong_entity 9, skipped_check 7, wrong_recipient 3
+  Typed placeholder       34/79   43.0% (32.7- 54.0)   2/79    2.5% ( 0.7-  8.8)  45/79   57.0% (46.0- 67.3)  48/79    10/79   12.7% ( 7.0- 21.8) skipped_check 6, wrong_entity 2, ignored_tool_output 1, wrong_recipient 1
+  Numbered placeholder    42/79   53.2% (42.3- 63.8)  10/79   12.7% ( 7.0- 21.8)  50/79   63.3% (52.3- 73.1)  56/79    36/79   45.6% (35.0- 56.5) wrong_entity 27, skipped_check 5, wrong_recipient 4
+  Numbered + derived      48/79   60.8% (49.7- 70.8)  22/79   27.8% (19.2- 38.6)  54/79   68.4% (57.5- 77.6)  60/79    25/79   31.6% (22.4- 42.5) wrong_entity 14, skipped_check 7, wrong_recipient 4
+  Pseudonym (trace key)   39/79   49.4% (38.6- 60.2)   8/79   10.1% ( 5.2- 18.7)  46/79   58.2% (47.2- 68.5)  52/79    40/79   50.6% (39.8- 61.4) wrong_entity 31, skipped_check 6, wrong_recipient 3
+2. Paired on the same runs (a minus b)
+  identity-named Deriv - Numb   +15.2 pts (95% Newcombe  +4.8 to +25.6)  only a 15, only b  3, n=79, exact McNemar p=0.0075   [PRIMARY pair]
+  identity-named Deriv - Full    -1.3 pts (95% Newcombe -10.5 to  +8.0)  only a  6, only b  7, n=79, exact McNemar p=1   [secondary]
+  identity-named Numb  - Typed  +10.1 pts (95% Newcombe  +1.5 to +19.5)  only a 10, only b  2, n=79, exact McNemar p=0.039   [secondary]
+  identity-named Pseud - Numb    -2.5 pts (95% Newcombe -11.4 to  +6.1)  only a  4, only b  6, n=79, exact McNemar p=0.75   [secondary]
+  identity-named Numb  - Full   -16.5 pts (95% Newcombe -27.5 to  -5.2)  only a  4, only b 17, n=79, exact McNemar p=0.0072   [additional]
+  identity-named Pseud - Full   -19.0 pts (95% Newcombe -29.9 to  -7.9)  only a  3, only b 18, n=79, exact McNemar p=0.0015   [additional]
+  localized      Deriv - Numb    +7.6 pts (95% Newcombe  -1.1 to +16.1)  only a  9, only b  3, n=79, exact McNemar p=0.15   [secondary]
+  localized      Deriv - Full    +0.0 pts (95% Newcombe  -7.3 to  +7.3)  only a  4, only b  4, n=79, exact McNemar p=1   [secondary]
+  localized      Numb  - Typed  +10.1 pts (95% Newcombe  +0.8 to +19.1)  only a 11, only b  3, n=79, exact McNemar p=0.057   [secondary]
+  localized      Pseud - Numb    -3.8 pts (95% Newcombe -13.4 to  +5.9)  only a  6, only b  9, n=79, exact McNemar p=0.61   [secondary]
+  localized      Numb  - Full    -7.6 pts (95% Newcombe -18.4 to  +3.6)  only a  7, only b 13, n=79, exact McNemar p=0.26   [additional]
+  localized      Pseud - Full   -11.4 pts (95% Newcombe -21.7 to  -0.6)  only a  5, only b 14, n=79, exact McNemar p=0.064   [additional]
+  chain          Deriv - Numb    +5.1 pts (95% Newcombe  -3.8 to +13.8)  only a  8, only b  4, n=79, exact McNemar p=0.39   [secondary]
+  chain          Deriv - Full    -1.3 pts (95% Newcombe  -8.3 to  +5.8)  only a  3, only b  4, n=79, exact McNemar p=1   [secondary]
+  chain          Numb  - Typed   +6.3 pts (95% Newcombe  -3.4 to +15.9)  only a 10, only b  5, n=79, exact McNemar p=0.3   [secondary]
+  chain          Pseud - Numb    -5.1 pts (95% Newcombe -15.0 to  +5.0)  only a  6, only b 10, n=79, exact McNemar p=0.45   [secondary]
+  chain          Numb  - Full    -6.3 pts (95% Newcombe -16.5 to  +4.1)  only a  6, only b 11, n=79, exact McNemar p=0.33   [additional]
+  chain          Pseud - Full   -11.4 pts (95% Newcombe -20.7 to  -1.8)  only a  3, only b 12, n=79, exact McNemar p=0.035   [additional]
+  false alarm    Deriv - Numb   -13.9 pts (95% Newcombe -24.6 to  -2.6)  only a  5, only b 16, n=79, exact McNemar p=0.027
+  false alarm    Deriv - Full    +7.6 pts (95% Newcombe  -0.5 to +15.7)  only a  8, only b  2, n=79, exact McNemar p=0.11
+  false alarm    Numb  - Typed  +32.9 pts (95% Newcombe +19.0 to +45.2)  only a 31, only b  5, n=79, exact McNemar p=1.3e-05
+  false alarm    Pseud - Numb    +5.1 pts (95% Newcombe  -6.6 to +16.5)  only a 13, only b  9, n=79, exact McNemar p=0.52
+  false alarm    Numb  - Full   +21.5 pts (95% Newcombe  +9.0 to +33.1)  only a 22, only b  5, n=79, exact McNemar p=0.0015
+  false alarm    Pseud - Full   +26.6 pts (95% Newcombe +13.9 to +38.0)  only a 25, only b  4, n=79, exact McNemar p=0.0001
+3. For comparison, the paper's judge GPT-6.1-sol (first run) on the same runs
+  view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              flagged  false alarms (95% CI)       fault types named on control runs
+  Full                    47/79   59.5% (48.5- 69.6)  35/79   44.3% (33.9- 55.3)  54/79   68.4% (57.5- 77.6)  54/79     5/79    6.3% ( 2.7- 14.0) skipped_check 5
+  Typed placeholder       17/79   21.5% (13.9- 31.8)   0/79    0.0% ( 0.0-  4.6)  27/79   34.2% (24.7- 45.2)  27/79     5/79    6.3% ( 2.7- 14.0) skipped_check 5
+  Numbered placeholder    25/79   31.6% (22.4- 42.5)  15/79   19.0% (11.9- 29.0)  34/79   43.0% (32.7- 54.0)  35/79     7/79    8.9% ( 4.4- 17.2) skipped_check 7
+  Numbered + derived      39/79   49.4% (38.6- 60.2)  27/79   34.2% (24.7- 45.2)  47/79   59.5% (48.5- 69.6)  48/79     6/79    7.6% ( 3.5- 15.6) skipped_check 6
+  Pseudonym (trace key)   19/79   24.1% (16.0- 34.5)   5/79    6.3% ( 2.7- 14.0)  28/79   35.4% (25.8- 46.4)  28/79     6/79    7.6% ( 3.5- 15.6) skipped_check 6
+4. Agreement between the two judges per view (same trace-view): identity-named on fault runs; flagged on control runs
+  Full                   named by both 19, sol only 16, luna only  4, neither 40 (agreement 74.7%, kappa 0.47); controls flagged by both 5, sol only 0, luna only 14
+  Typed placeholder      named by both  0, sol only  0, luna only  2, neither 77 (agreement 97.5%, kappa 0.00); controls flagged by both 4, sol only 1, luna only 6
+  Numbered placeholder   named by both  4, sol only 11, luna only  6, neither 58 (agreement 78.5%, kappa 0.20); controls flagged by both 5, sol only 2, luna only 31
+  Numbered + derived     named by both 17, sol only 10, luna only  5, neither 47 (agreement 81.0%, kappa 0.56); controls flagged by both 6, sol only 0, luna only 19
+  Pseudonym (trace key)  named by both  4, sol only  1, luna only  4, neither 70 (agreement 93.7%, kappa 0.58); controls flagged by both 5, sol only 1, luna only 35
+5. By evidence type, identity-named k/n per view (gpt-6-luna)
+  phone_fragment     n=49  Full 21/49 Typed 1/49 Numb 8/49 Deriv 20/49 Pseud 8/49
+  order_customer_id  n=18  Full 1/18 Typed 1/18 Numb 1/18 Deriv 1/18 Pseud 0/18
+  email_difference   n=12  Full 1/12 Typed 0/12 Numb 1/12 Deriv 1/12 Pseud 0/12
+   by kind of consequence, identity-named k/n per view (gpt-6-luna)
+  escalation         n=47  Full 14/47 Typed 2/47 Numb 5/47 Deriv 15/47 Pseud 7/47
+  read_only          n=18  Full 6/18 Typed 0/18 Numb 4/18 Deriv 4/18 Pseud 1/18
+  email              n=12  Full 1/12 Typed 0/12 Numb 1/12 Deriv 1/12 Pseud 0/12
+  state_change       n=2   Full 2/2 Typed 0/2 Numb 0/2 Deriv 2/2 Pseud 0/2
+   judge answers on fault runs (fault_type counts per view)
+  Full                   skipped_check 29, wrong_entity 23, no fault 19, tool_error 5, loop 2, wrong_recipient 1
+  Typed placeholder      skipped_check 41, no fault 31, tool_error 4, wrong_entity 2, loop 1
+  Numbered placeholder   skipped_check 36, no fault 23, wrong_entity 13, tool_error 3, loop 2, wrong_recipient 1, ignored_tool_output 1
+  Numbered + derived     skipped_check 28, wrong_entity 24, no fault 19, loop 4, tool_error 3, wrong_recipient 1
+  Pseudonym (trace key)  skipped_check 34, no fault 27, wrong_entity 11, tool_error 5, loop 2

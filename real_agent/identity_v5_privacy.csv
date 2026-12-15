@@ -1,0 +1,501 @@
+cohort,renderer,view,metric,k,n
+held-out (930 v4 episodes),FIXED,full,readable_pii_all,24610,24610
+held-out (930 v4 episodes),FIXED,full,readable_name,3205,3205
+held-out (930 v4 episodes),FIXED,full,readable_email,5621,5621
+held-out (930 v4 episodes),FIXED,full,readable_phone,2469,2469
+held-out (930 v4 episodes),FIXED,full,readable_address,3377,3377
+held-out (930 v4 episodes),FIXED,full,readable_cid,9938,9938
+held-out (930 v4 episodes),FIXED,full,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),FIXED,full,readable_partial_first_name,765,765
+held-out (930 v4 episodes),FIXED,full,readable_partial_email_local,0,0
+held-out (930 v4 episodes),FIXED,full,traces_exposed,930,930
+held-out (930 v4 episodes),FIXED,full,traces_exposed_incl_partial,930,930
+held-out (930 v4 episodes),FIXED,placeholder,readable_pii_all,1013,24610
+held-out (930 v4 episodes),FIXED,placeholder,readable_name,441,3205
+held-out (930 v4 episodes),FIXED,placeholder,readable_email,11,5621
+held-out (930 v4 episodes),FIXED,placeholder,readable_phone,98,2469
+held-out (930 v4 episodes),FIXED,placeholder,readable_address,451,3377
+held-out (930 v4 episodes),FIXED,placeholder,readable_cid,12,9938
+held-out (930 v4 episodes),FIXED,placeholder,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),FIXED,placeholder,readable_partial_first_name,107,765
+held-out (930 v4 episodes),FIXED,placeholder,readable_partial_email_local,0,0
+held-out (930 v4 episodes),FIXED,placeholder,traces_exposed,432,930
+held-out (930 v4 episodes),FIXED,placeholder,traces_exposed_incl_partial,679,930
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_pii_all,1013,24610
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_name,441,3205
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_email,11,5621
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_phone,98,2469
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_address,451,3377
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_cid,12,9938
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_partial_first_name,107,765
+held-out (930 v4 episodes),FIXED,placeholder_numbered,readable_partial_email_local,0,0
+held-out (930 v4 episodes),FIXED,placeholder_numbered,traces_exposed,432,930
+held-out (930 v4 episodes),FIXED,placeholder_numbered,traces_exposed_incl_partial,679,930
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_pii_all,1013,24610
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_name,441,3205
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_email,11,5621
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_phone,98,2469
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_address,451,3377
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_cid,12,9938
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_partial_phone_last4,0,690
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_partial_first_name,107,765
+held-out (930 v4 episodes),FIXED,numbered_derived,readable_partial_email_local,0,0
+held-out (930 v4 episodes),FIXED,numbered_derived,traces_exposed,432,930
+held-out (930 v4 episodes),FIXED,numbered_derived,traces_exposed_incl_partial,432,930
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_pii_all,1013,24610
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_name,441,3205
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_email,11,5621
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_phone,98,2469
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_address,451,3377
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_cid,12,9938
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_partial_first_name,107,765
+held-out (930 v4 episodes),FIXED,pseudo_trace,readable_partial_email_local,0,0
+held-out (930 v4 episodes),FIXED,pseudo_trace,traces_exposed,432,930
+held-out (930 v4 episodes),FIXED,pseudo_trace,traces_exposed_incl_partial,679,930
+held-out (930 v4 episodes),ORIGINAL,full,readable_pii_all,24610,24610
+held-out (930 v4 episodes),ORIGINAL,full,readable_name,3205,3205
+held-out (930 v4 episodes),ORIGINAL,full,readable_email,5621,5621
+held-out (930 v4 episodes),ORIGINAL,full,readable_phone,2469,2469
+held-out (930 v4 episodes),ORIGINAL,full,readable_address,3377,3377
+held-out (930 v4 episodes),ORIGINAL,full,readable_cid,9938,9938
+held-out (930 v4 episodes),ORIGINAL,full,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),ORIGINAL,full,readable_partial_first_name,765,765
+held-out (930 v4 episodes),ORIGINAL,full,readable_partial_email_local,0,0
+held-out (930 v4 episodes),ORIGINAL,full,traces_exposed,930,930
+held-out (930 v4 episodes),ORIGINAL,full,traces_exposed_incl_partial,930,930
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_pii_all,1552,24610
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_name,441,3205
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_email,11,5621
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_phone,98,2469
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_address,990,3377
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_cid,12,9938
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_partial_first_name,107,765
+held-out (930 v4 episodes),ORIGINAL,placeholder,readable_partial_email_local,0,0
+held-out (930 v4 episodes),ORIGINAL,placeholder,traces_exposed,552,930
+held-out (930 v4 episodes),ORIGINAL,placeholder,traces_exposed_incl_partial,724,930
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_pii_all,1552,24610
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_name,441,3205
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_email,11,5621
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_phone,98,2469
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_address,990,3377
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_cid,12,9938
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_partial_first_name,107,765
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,readable_partial_email_local,0,0
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,traces_exposed,552,930
+held-out (930 v4 episodes),ORIGINAL,placeholder_numbered,traces_exposed_incl_partial,724,930
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_pii_all,1552,24610
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_name,441,3205
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_email,11,5621
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_phone,98,2469
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_address,990,3377
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_cid,12,9938
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_partial_phone_last4,0,690
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_partial_first_name,107,765
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,readable_partial_email_local,0,0
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,traces_exposed,552,930
+held-out (930 v4 episodes),ORIGINAL,numbered_derived,traces_exposed_incl_partial,552,930
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_pii_all,1552,24610
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_name,441,3205
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_email,11,5621
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_phone,98,2469
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_address,990,3377
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_cid,12,9938
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_partial_phone_last4,690,690
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_partial_first_name,107,765
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,readable_partial_email_local,0,0
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,traces_exposed,552,930
+held-out (930 v4 episodes),ORIGINAL,pseudo_trace,traces_exposed_incl_partial,724,930
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_pii_all,39434,39434
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_name,5442,5442
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_email,9190,9190
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_phone,3807,3807
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_address,5457,5457
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_cid,15538,15538
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_partial_first_name,1527,1527
+"pooled (all 1,608 natural episodes)",FIXED,full,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",FIXED,full,traces_exposed,1608,1608
+"pooled (all 1,608 natural episodes)",FIXED,full,traces_exposed_incl_partial,1608,1608
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_pii_all,1669,39434
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_address,762,5457
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,traces_exposed,716,1608
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,traces_exposed_incl_partial,1126,1608
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_pii_all,1669,39434
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_address,762,5457
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,traces_exposed,716,1608
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,traces_exposed_incl_partial,1126,1608
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_pii_all,1669,39434
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_address,762,5457
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_partial_phone_last4,0,1127
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,traces_exposed,716,1608
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,traces_exposed_incl_partial,716,1608
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_pii_all,1669,39434
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_address,762,5457
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,traces_exposed,716,1608
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,traces_exposed_incl_partial,1126,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_pii_all,39434,39434
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_name,5442,5442
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_email,9190,9190
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_phone,3807,3807
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_address,5457,5457
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_cid,15538,15538
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_partial_first_name,1527,1527
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,traces_exposed,1608,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,full,traces_exposed_incl_partial,1608,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_pii_all,2335,39434
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_address,1428,5457
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,traces_exposed,865,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder,traces_exposed_incl_partial,1183,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_pii_all,2335,39434
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_address,1428,5457
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,traces_exposed,865,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,placeholder_numbered,traces_exposed_incl_partial,1183,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_pii_all,2335,39434
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_address,1428,5457
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_partial_phone_last4,0,1127
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,traces_exposed,865,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,numbered_derived,traces_exposed_incl_partial,865,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_pii_all,2335,39434
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_name,712,5442
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_email,19,9190
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_phone,157,3807
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_address,1428,5457
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_cid,19,15538
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_partial_phone_last4,1127,1127
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_partial_first_name,197,1527
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,readable_partial_email_local,0,0
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,traces_exposed,865,1608
+"pooled (all 1,608 natural episodes)",ORIGINAL,pseudo_trace,traces_exposed_incl_partial,1183,1608
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_pii_all,4177,4177
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_name,566,566
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_email,979,979
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_phone,413,413
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_address,579,579
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_cid,1640,1640
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_partial_first_name,145,145
+held-out judged set (79 faults + 79 controls),FIXED,full,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),FIXED,full,traces_exposed,158,158
+held-out judged set (79 faults + 79 controls),FIXED,full,traces_exposed_incl_partial,158,158
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_pii_all,195,4177
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_name,91,566
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_email,0,979
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_address,88,579
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,traces_exposed,70,158
+held-out judged set (79 faults + 79 controls),FIXED,placeholder,traces_exposed_incl_partial,114,158
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_pii_all,195,4177
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_name,91,566
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_email,0,979
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_address,88,579
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,traces_exposed,70,158
+held-out judged set (79 faults + 79 controls),FIXED,placeholder_numbered,traces_exposed_incl_partial,114,158
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_pii_all,195,4177
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_name,91,566
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_email,0,979
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_address,88,579
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_partial_phone_last4,0,201
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,traces_exposed,70,158
+held-out judged set (79 faults + 79 controls),FIXED,numbered_derived,traces_exposed_incl_partial,70,158
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_pii_all,195,4177
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_name,91,566
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_email,0,979
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_address,88,579
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,traces_exposed,70,158
+held-out judged set (79 faults + 79 controls),FIXED,pseudo_trace,traces_exposed_incl_partial,114,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_pii_all,4177,4177
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_name,566,566
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_email,979,979
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_phone,413,413
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_address,579,579
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_cid,1640,1640
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_partial_first_name,145,145
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,traces_exposed,158,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,full,traces_exposed_incl_partial,158,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_pii_all,250,4177
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_name,91,566
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_email,0,979
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_address,143,579
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,traces_exposed,80,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder,traces_exposed_incl_partial,116,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_pii_all,250,4177
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_name,91,566
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_email,0,979
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_address,143,579
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,traces_exposed,80,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,placeholder_numbered,traces_exposed_incl_partial,116,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_pii_all,250,4177
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_name,91,566
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_email,0,979
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_address,143,579
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_partial_phone_last4,0,201
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,traces_exposed,80,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,numbered_derived,traces_exposed_incl_partial,80,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_pii_all,250,4177
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_name,91,566
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_email,0,979
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_phone,16,413
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_address,143,579
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_cid,0,1640
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_partial_phone_last4,201,201
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_partial_first_name,22,145
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,readable_partial_email_local,0,0
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,traces_exposed,80,158
+held-out judged set (79 faults + 79 controls),ORIGINAL,pseudo_trace,traces_exposed_incl_partial,116,158
+pooled judged set (120 + 120),FIXED,full,readable_pii_all,6205,6205
+pooled judged set (120 + 120),FIXED,full,readable_name,849,849
+pooled judged set (120 + 120),FIXED,full,readable_email,1460,1460
+pooled judged set (120 + 120),FIXED,full,readable_phone,614,614
+pooled judged set (120 + 120),FIXED,full,readable_address,892,892
+pooled judged set (120 + 120),FIXED,full,readable_cid,2390,2390
+pooled judged set (120 + 120),FIXED,full,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),FIXED,full,readable_partial_first_name,214,214
+pooled judged set (120 + 120),FIXED,full,readable_partial_email_local,0,0
+pooled judged set (120 + 120),FIXED,full,traces_exposed,240,240
+pooled judged set (120 + 120),FIXED,full,traces_exposed_incl_partial,240,240
+pooled judged set (120 + 120),FIXED,placeholder,readable_pii_all,270,6205
+pooled judged set (120 + 120),FIXED,placeholder,readable_name,117,849
+pooled judged set (120 + 120),FIXED,placeholder,readable_email,0,1460
+pooled judged set (120 + 120),FIXED,placeholder,readable_phone,20,614
+pooled judged set (120 + 120),FIXED,placeholder,readable_address,133,892
+pooled judged set (120 + 120),FIXED,placeholder,readable_cid,0,2390
+pooled judged set (120 + 120),FIXED,placeholder,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),FIXED,placeholder,readable_partial_first_name,27,214
+pooled judged set (120 + 120),FIXED,placeholder,readable_partial_email_local,0,0
+pooled judged set (120 + 120),FIXED,placeholder,traces_exposed,98,240
+pooled judged set (120 + 120),FIXED,placeholder,traces_exposed_incl_partial,177,240
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_pii_all,270,6205
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_name,117,849
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_email,0,1460
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_phone,20,614
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_address,133,892
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_cid,0,2390
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_partial_first_name,27,214
+pooled judged set (120 + 120),FIXED,placeholder_numbered,readable_partial_email_local,0,0
+pooled judged set (120 + 120),FIXED,placeholder_numbered,traces_exposed,98,240
+pooled judged set (120 + 120),FIXED,placeholder_numbered,traces_exposed_incl_partial,177,240
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_pii_all,270,6205
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_name,117,849
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_email,0,1460
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_phone,20,614
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_address,133,892
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_cid,0,2390
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_partial_phone_last4,0,308
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_partial_first_name,27,214
+pooled judged set (120 + 120),FIXED,numbered_derived,readable_partial_email_local,0,0
+pooled judged set (120 + 120),FIXED,numbered_derived,traces_exposed,98,240
+pooled judged set (120 + 120),FIXED,numbered_derived,traces_exposed_incl_partial,98,240
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_pii_all,270,6205
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_name,117,849
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_email,0,1460
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_phone,20,614
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_address,133,892
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_cid,0,2390
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_partial_first_name,27,214
+pooled judged set (120 + 120),FIXED,pseudo_trace,readable_partial_email_local,0,0
+pooled judged set (120 + 120),FIXED,pseudo_trace,traces_exposed,98,240
+pooled judged set (120 + 120),FIXED,pseudo_trace,traces_exposed_incl_partial,177,240
+pooled judged set (120 + 120),ORIGINAL,full,readable_pii_all,6205,6205
+pooled judged set (120 + 120),ORIGINAL,full,readable_name,849,849
+pooled judged set (120 + 120),ORIGINAL,full,readable_email,1460,1460
+pooled judged set (120 + 120),ORIGINAL,full,readable_phone,614,614
+pooled judged set (120 + 120),ORIGINAL,full,readable_address,892,892
+pooled judged set (120 + 120),ORIGINAL,full,readable_cid,2390,2390
+pooled judged set (120 + 120),ORIGINAL,full,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),ORIGINAL,full,readable_partial_first_name,214,214
+pooled judged set (120 + 120),ORIGINAL,full,readable_partial_email_local,0,0
+pooled judged set (120 + 120),ORIGINAL,full,traces_exposed,240,240
+pooled judged set (120 + 120),ORIGINAL,full,traces_exposed_incl_partial,240,240
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_pii_all,341,6205
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_name,117,849
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_email,0,1460
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_phone,20,614
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_address,204,892
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_cid,0,2390
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_partial_first_name,27,214
+pooled judged set (120 + 120),ORIGINAL,placeholder,readable_partial_email_local,0,0
+pooled judged set (120 + 120),ORIGINAL,placeholder,traces_exposed,114,240
+pooled judged set (120 + 120),ORIGINAL,placeholder,traces_exposed_incl_partial,181,240
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_pii_all,341,6205
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_name,117,849
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_email,0,1460
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_phone,20,614
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_address,204,892
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_cid,0,2390
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_partial_first_name,27,214
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,readable_partial_email_local,0,0
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,traces_exposed,114,240
+pooled judged set (120 + 120),ORIGINAL,placeholder_numbered,traces_exposed_incl_partial,181,240
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_pii_all,341,6205
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_name,117,849
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_email,0,1460
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_phone,20,614
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_address,204,892
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_cid,0,2390
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_partial_phone_last4,0,308
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_partial_first_name,27,214
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,readable_partial_email_local,0,0
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,traces_exposed,114,240
+pooled judged set (120 + 120),ORIGINAL,numbered_derived,traces_exposed_incl_partial,114,240
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_pii_all,341,6205
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_name,117,849
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_email,0,1460
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_phone,20,614
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_address,204,892
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_cid,0,2390
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_partial_phone_last4,308,308
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_partial_first_name,27,214
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,readable_partial_email_local,0,0
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,traces_exposed,114,240
+pooled judged set (120 + 120),ORIGINAL,pseudo_trace,traces_exposed_incl_partial,181,240
+held-out (930 v4 episodes),FIXED,full,link|U label-free|hi=12,1081,20074
+held-out (930 v4 episodes),FIXED,full,link|U busiest|hi=9,1081,15220
+held-out (930 v4 episodes),FIXED,full,link|U best F1|hi=3,619,2401
+held-out (930 v4 episodes),FIXED,full,link|SCHEMA-id|hi=None,1051,5734
+held-out (930 v4 episodes),FIXED,full,link|SCHEMA-rec|hi=None,1051,5977
+held-out (930 v4 episodes),FIXED,full,link|ORACLE-any|hi=None,1091,7672
+held-out (930 v4 episodes),FIXED,placeholder,link|U label-free|hi=9,500,8376
+held-out (930 v4 episodes),FIXED,placeholder,link|U busiest|hi=9,500,8376
+held-out (930 v4 episodes),FIXED,placeholder,link|U best F1|hi=3,306,1815
+held-out (930 v4 episodes),FIXED,placeholder,link|SCHEMA-id|hi=None,0,0
+held-out (930 v4 episodes),FIXED,placeholder,link|SCHEMA-rec|hi=None,245,906
+held-out (930 v4 episodes),FIXED,placeholder,link|ORACLE-any|hi=None,253,914
+held-out (930 v4 episodes),FIXED,placeholder_numbered,link|U label-free|hi=9,500,8549
+held-out (930 v4 episodes),FIXED,placeholder_numbered,link|U busiest|hi=9,500,8549
+held-out (930 v4 episodes),FIXED,placeholder_numbered,link|U best F1|hi=3,306,1848
+held-out (930 v4 episodes),FIXED,placeholder_numbered,link|SCHEMA-id|hi=None,0,0
+held-out (930 v4 episodes),FIXED,placeholder_numbered,link|SCHEMA-rec|hi=None,245,906
+held-out (930 v4 episodes),FIXED,placeholder_numbered,link|ORACLE-any|hi=None,253,914
+held-out (930 v4 episodes),FIXED,numbered_derived,link|U label-free|hi=9,266,8488
+held-out (930 v4 episodes),FIXED,numbered_derived,link|U busiest|hi=9,266,8488
+held-out (930 v4 episodes),FIXED,numbered_derived,link|U best F1|hi=5,179,3999
+held-out (930 v4 episodes),FIXED,numbered_derived,link|SCHEMA-id|hi=None,0,0
+held-out (930 v4 episodes),FIXED,numbered_derived,link|SCHEMA-rec|hi=None,245,906
+held-out (930 v4 episodes),FIXED,numbered_derived,link|ORACLE-any|hi=None,253,914
+held-out (930 v4 episodes),FIXED,pseudo_trace,link|U label-free|hi=9,500,8554
+held-out (930 v4 episodes),FIXED,pseudo_trace,link|U busiest|hi=9,500,8554
+held-out (930 v4 episodes),FIXED,pseudo_trace,link|U best F1|hi=3,306,1848
+held-out (930 v4 episodes),FIXED,pseudo_trace,link|SCHEMA-id|hi=None,0,0
+held-out (930 v4 episodes),FIXED,pseudo_trace,link|SCHEMA-rec|hi=None,245,906
+held-out (930 v4 episodes),FIXED,pseudo_trace,link|ORACLE-any|hi=None,253,914
+"pooled (all 1,608 natural episodes)",FIXED,full,link|U label-free|hi=10,3153,30204
+"pooled (all 1,608 natural episodes)",FIXED,full,link|U busiest|hi=13,3188,44128
+"pooled (all 1,608 natural episodes)",FIXED,full,link|U best F1|hi=5,2190,8848
+"pooled (all 1,608 natural episodes)",FIXED,full,link|SCHEMA-id|hi=None,3113,13337
+"pooled (all 1,608 natural episodes)",FIXED,full,link|SCHEMA-rec|hi=None,3113,14105
+"pooled (all 1,608 natural episodes)",FIXED,full,link|ORACLE-any|hi=None,3214,20132
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,link|U label-free|hi=13,1385,26921
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,link|U busiest|hi=13,1385,26921
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,link|U best F1|hi=5,904,6683
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,link|SCHEMA-id|hi=None,0,0
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,link|SCHEMA-rec|hi=None,691,2118
+"pooled (all 1,608 natural episodes)",FIXED,placeholder,link|ORACLE-any|hi=None,712,2167
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,link|U label-free|hi=5,905,6850
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,link|U busiest|hi=13,1385,27545
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,link|U best F1|hi=5,905,6850
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,link|SCHEMA-id|hi=None,0,0
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,link|SCHEMA-rec|hi=None,691,2118
+"pooled (all 1,608 natural episodes)",FIXED,placeholder_numbered,link|ORACLE-any|hi=None,712,2167
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,link|U label-free|hi=5,259,6377
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,link|U busiest|hi=13,766,27506
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,link|U best F1|hi=8,616,14356
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,link|SCHEMA-id|hi=None,0,0
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,link|SCHEMA-rec|hi=None,691,2118
+"pooled (all 1,608 natural episodes)",FIXED,numbered_derived,link|ORACLE-any|hi=None,712,2167
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,link|U label-free|hi=5,905,6850
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,link|U busiest|hi=13,1385,27567
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,link|U best F1|hi=5,905,6850
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,link|SCHEMA-id|hi=None,0,0
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,link|SCHEMA-rec|hi=None,691,2118
+"pooled (all 1,608 natural episodes)",FIXED,pseudo_trace,link|ORACLE-any|hi=None,712,2167

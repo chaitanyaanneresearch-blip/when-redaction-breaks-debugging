@@ -1,0 +1,14 @@
+detector,view,view_key,n_splits,localized,localized_sd,flagged,false_alarm,false_alarm_sd,loc_structural,loc_content,loc_identity,loc_wrong_entity,loc_wrong_recipient,pii_strings_readable,readable_name,readable_email,readable_phone,readable_address,readable_cid,readable_phone_last4,readable_email_spelled_out,readable_address_street,traces_with_readable_identifier,same_user_pairs_linkable,link_precision,predicted_pairs,true_pairs
+Simulated detector (sim.py),typed,placeholder,5.0,62.56,1.14,62.91,4.16,1.21,99.64,100.0,7.04,4.48,9.39,7.8,12.36,0.17,2.37,15.68,1.0,100.0,100.0,15.68,40.17,36.01,38.97,4934.0,5340.0
+Simulated detector (sim.py),numbered,placeholder_numbered,5.0,99.8,0.2,99.8,0.0,0.0,99.69,100.0,99.88,100.0,99.74,7.8,12.36,0.17,2.37,15.68,1.0,100.0,100.0,15.68,40.17,36.01,38.97,4934.0,5340.0
+Simulated detector (sim.py),pseudonym,pseudo_trace,5.0,99.8,0.2,99.8,0.0,0.0,99.69,100.0,99.88,100.0,99.74,7.8,12.36,0.17,2.37,15.68,1.0,100.0,100.0,15.68,40.17,36.01,41.92,4587.0,5340.0
+Presidio stock,typed,pres|A|prop|typed,5.0,80.57,1.77,80.6,4.42,1.22,99.59,100.0,52.08,100.0,6.81,34.67,1.36,0.0,43.41,12.68,95.95,99.78,14.87,60.21,100.0,99.98,24.44,21848.0,5340.0
+Presidio stock,numbered,pres|A|prop|numbered,5.0,99.7,0.2,99.75,0.0,0.0,99.49,100.0,99.88,100.0,99.74,34.67,1.36,0.0,43.41,12.68,95.95,99.78,14.87,60.21,100.0,98.95,23.31,22667.0,5340.0
+Presidio stock,pseudonym,pres|A|prop|pseudo,5.0,99.7,0.2,99.75,0.0,0.0,99.49,100.0,99.88,100.0,99.74,34.67,1.36,0.0,43.41,12.68,95.95,99.78,14.87,60.21,100.0,97.4,25.17,20666.0,5340.0
+"Presidio stock, no propagation",typed,pres|A|noprop|typed,5.0,80.27,1.55,80.34,4.16,1.14,99.49,100.0,51.44,99.75,5.75,35.73,4.08,0.0,43.5,13.43,96.15,99.78,85.64,63.7,100.0,100.0,24.13,22132.0,5340.0
+"Presidio stock, no propagation",numbered,pres|A|noprop|numbered,5.0,99.52,0.33,99.52,0.3,0.12,99.6,100.0,99.3,98.8,99.74,35.73,4.08,0.0,43.5,13.43,96.15,99.78,85.64,63.7,100.0,99.03,22.92,23075.0,5340.0
+Presidio + customer-id pattern,typed,pres|B|prop|typed,5.0,60.64,1.09,61.16,4.27,1.47,99.59,100.0,2.3,0.15,4.3,7.1,1.36,0.0,43.41,12.68,0.0,99.78,14.87,60.21,55.88,98.78,76.11,6931.0,5340.0
+Presidio + customer-id pattern,numbered,pres|B|prop|numbered,5.0,99.77,0.17,99.77,0.0,0.0,99.64,100.0,99.88,100.0,99.74,7.1,1.36,0.0,43.41,12.68,0.0,99.78,14.87,60.21,55.88,93.07,67.52,7361.0,5340.0
+Presidio + customer-id pattern,pseudonym,pres|B|prop|pseudo,5.0,99.77,0.17,99.77,0.0,0.0,99.64,100.0,99.88,100.0,99.74,7.1,1.36,0.0,43.41,12.68,0.0,99.78,14.87,60.21,55.88,81.33,87.65,4955.0,5340.0
+"Presidio + customer-id pattern, no propagation",typed,pres|B|noprop|typed,5.0,60.81,1.25,61.36,4.28,1.01,99.54,100.0,2.81,0.69,4.76,8.1,4.08,0.0,43.5,13.43,0.0,99.78,85.64,63.7,60.88,99.4,73.24,7247.0,5340.0
+"Presidio + customer-id pattern, no propagation",numbered,pres|B|noprop|numbered,5.0,99.75,0.16,99.75,0.0,0.0,99.6,100.0,99.88,100.0,99.74,8.1,4.08,0.0,43.5,13.43,0.0,99.78,85.64,63.7,60.88,94.66,62.97,8027.0,5340.0

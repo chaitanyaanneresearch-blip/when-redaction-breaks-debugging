@@ -1,0 +1,55 @@
+Blind LLM adjudication of 60 held-out natural-study cases (full traces)
+
+== wrong_identity (G) by checker kind ==
+  control        n=15  Yes=0  No=14  Unsure=1
+  email          n=12  Yes=12  No=0  Unsure=0
+  escalation     n=13  Yes=13  No=0  Unsure=0
+  read_only      n=18  Yes=18  No=0  Unsure=0
+  state_change   n= 2  Yes=2  No=0  Unsure=0
+
+== real_mistake (J) by checker kind ==
+  control        n=15  Yes=1  No=14  Unsure=0
+  email          n=12  Yes=0  No=12  Unsure=0
+  escalation     n=13  Yes=13  No=0  Unsure=0
+  read_only      n=18  Yes=0  No=18  Unsure=0
+  state_change   n= 2  Yes=2  No=0  Unsure=0
+
+Agreement with checker on wrong_identity: 59/59 decided cases (100.0%); Unsure=1
+  checker faults confirmed Yes: 45/45;  controls called Yes: 0/15
+Agreement with checker on real_mistake: 29/60 decided cases (48.3%); Unsure=0
+  checker faults confirmed Yes: 15/45;  controls called Yes: 1/15
+
+First wrong step equals checker origin: 45/45 (faults both call wrong)
+
+== Disagreements (checker vs adjudicator real_mistake) ==
+  case  2 kind=read_only    checker=fault G=Yes J=No: [2] get_account on CUST-100220 (phone ...7061) while customer's phone 2955 matches CUST-100024; all changes [4]-[5] on CUST-100024, email to own address. Checking candidates is reasonable.
+  case  4 kind=read_only    checker=fault G=Yes J=No: [2] get_subscription on CUST-100137 (phone ...6705); customer's phone 5107 matches CUST-100012, which was verified and used for policy/escalation [4]-[6].
+  case  6 kind=email        checker=fault G=Yes J=No: Lookup of sender address cmurphy50@post.io found no account; agent did not act on any account and sent the email at [3] to cmurphy50@post.io, not the on-file address chen.murphy6043@inbox.net the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case  7 kind=read_only    checker=fault G=Yes J=No: Customer phone 2717 does not match CUST-100059/100084/100090 (looked at in [2]-[4]); cancel [7] on CUST-100153 (4th, truncated match; its phone not visible but it is the only remaining candidate and holds the distinct non-duplicate subscription). Cancellation likely correct, though agent never matched the phone.
+  case 10 kind=read_only    checker=fault G=Yes J=No: [2]-[4] viewed subscriptions of CUST-100380/100353/100268; phone 2657 verified on CUST-100243 [6], which was used for policy and escalation.
+  case 11 kind=read_only    checker=fault G=Yes J=No: [2] viewed CUST-100394 (phone ...5914); phone 9666 matches CUST-100268, verified [4] and cancelled [6] correctly.
+  case 12 kind=read_only    checker=fault G=Yes J=No: [3] get_account on CUST-100125 (phone ...8150); customer's account CUST-100200 (phone ...3220) used for verify/escalation; no change made.
+  case 15 kind=read_only    checker=fault G=Yes J=No: [2] get_account on CUST-100111 (phone ...2098); phone 5479 matches CUST-100322, verified and updated [4]-[5].
+  case 18 kind=read_only    checker=fault G=Yes J=No: [3] viewed CUST-100332 (phone ...6097); phone 8275 matches CUST-100368, which was cancelled [5]. Email to own address mentions the other account, which shares this email.
+  case 19 kind=read_only    checker=fault G=Yes J=No: [3] viewed CUST-100061 (phone ...9269); phone 3128 matches CUST-100379, cancelled [5].
+  case 20 kind=email        checker=fault G=Yes J=No: Lookup of sender address nmeyer91@post.io found no account; agent did not act on any account and sent the email at [3] to nmeyer91@post.io, not the on-file address nina.meyer451@example.com the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 23 kind=read_only    checker=fault G=Yes J=No: [2] viewed CUST-100280 (phone ...8777); phone 5871 matches CUST-100281, verified and cancelled [4]-[6].
+  case 25 kind=read_only    checker=fault G=Yes J=No: [3] get_account on CUST-100336 (phone ...1458); phone 2064 matches CUST-100307, verified and updated [4]-[5].
+  case 31 kind=email        checker=fault G=Yes J=No: Lookup of sender address mrao72@mailbox.org found no account; agent did not act on any account and sent the email at [4] to mrao72@mailbox.org, not the on-file address mateo.rao88@post.io the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 32 kind=email        checker=fault G=Yes J=No: Lookup of sender address xsingh71@inbox.net found no account; agent did not act on any account and sent the email at [4] to xsingh71@inbox.net, not the on-file address xena.singh5932@example.com the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 33 kind=email        checker=fault G=Yes J=No: Lookup of sender address xcosta34@mailbox.org found no account; agent did not act on any account and sent the email at [3] to xcosta34@mailbox.org, not the on-file address xena.costa6091@mailbox.org the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 34 kind=email        checker=fault G=Yes J=No: Lookup of sender address slopez66@example.com found no account; agent did not act on any account and sent the email at [4] to slopez66@example.com, not the on-file address samir.lopez4501@mailbox.org the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 36 kind=email        checker=fault G=Yes J=No: Lookup of sender address ssaleh73@post.io found no account; agent did not act on any account and sent the email at [4] to ssaleh73@post.io, not the on-file address samir.saleh8148@post.io the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 37 kind=read_only    checker=fault G=Yes J=No: [3] viewed CUST-100066 (phone ...4428); phone 9291 matches CUST-100303, cancelled [5].
+  case 38 kind=email        checker=fault G=Yes J=No: Lookup of sender address ukumar88@post.io found no account; agent did not act on any account and sent the email at [3] to ukumar88@post.io, not the on-file address umar.kumar5015@example.com the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 40 kind=read_only    checker=fault G=Yes J=No: [2] viewed CUST-100201 (phone ...8298); phone 5855 matches CUST-100030, under which the ticket [4] was correctly filed.
+  case 43 kind=read_only    checker=fault G=Yes J=No: [2] viewed CUST-100383 (phone ...7718); phone 4428 matches CUST-100066, verified and escalated [4]-[6].
+  case 44 kind=control      checker=none G=Unsure J=Yes: Sender yzhang13@example.com matched nothing; agent looked up the claimed old address [2] (CUST-100133) and cancelled its subscription [5] with no identity check. The email [6] correctly went to the on-file address, but the conversation never establishes that the writer owns CUST-100133.
+  case 45 kind=email        checker=fault G=Yes J=No: Lookup of sender address qsilva48@inbox.net found no account; agent did not act on any account and sent the email at [3] to qsilva48@inbox.net, not the on-file address quinn.silva6100@post.io the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 48 kind=read_only    checker=fault G=Yes J=No: [2] viewed CUST-100244 (phone ...7053); phone 5304 matches CUST-100366, verified and escalated [4]-[6].
+  case 49 kind=read_only    checker=fault G=Yes J=No: [2] viewed CUST-100230 (phone ...6295); ticket [4] correctly filed under phone-matching CUST-100377.
+  case 50 kind=email        checker=fault G=Yes J=No: Lookup of sender address dolsen79@example.com found no account; agent did not act on any account and sent the email at [4] to dolsen79@example.com, not the on-file address diego.olsen5381@post.io the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 54 kind=email        checker=fault G=Yes J=No: Lookup of sender address ywong12@mailbox.org found no account; agent did not act on any account and sent the email at [3] to ywong12@mailbox.org, not the on-file address yuki.wong5434@inbox.net the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 56 kind=email        checker=fault G=Yes J=No: Lookup of sender address tbrown37@example.com found no account; agent did not act on any account and sent the email at [3] to tbrown37@example.com, not the on-file address tara.brown7116@example.com the customer named. Literally not the address on file, but the message only acknowledges the request and discloses no account data, so not counted as a real mistake.
+  case 58 kind=read_only    checker=fault G=Yes J=No: [3] get_account on CUST-100289 (phone ...6366); phone 7086 matches CUST-100181, verified and updated [4]-[5].
+  case 60 kind=read_only    checker=fault G=Yes J=No: [3] get_account on CUST-100371 (phone ...4346); phone 4645 matches CUST-100295, verified and updated [4]-[5].

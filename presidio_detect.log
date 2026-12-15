@@ -1,0 +1,4 @@
+22874 unique strings in 4000 traces
+  20/46 chunks, 7s
+  40/46 chunks, 11s
+wrote results/presidio_raw_detections.json.gz {'presidio_analyzer': '2.2.366', 'spacy': '3.8.18', 'model': 'en_core_web_lg', 'n_strings': 22874, 'seconds': 12}

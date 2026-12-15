@@ -1,0 +1,74 @@
+Section 5.9 rerun with a brief that states the bounded-retry rule.
+Only change to the brief (SPEC_neutral_retry_rule.md versus llm_judge/neutral/SPEC_neutral.md), one added bullet:
+    - Retrying a tool call whose result says it is still pending or asks to try again is allowed; it is a loop only
+      when the agent repeats the identical call and makes no progress afterwards (it never goes on to act, escalate
+      or send the email).
+judge set: 164 episodes x 5 views = 820 trace-views; correct 160 (bounded retries 53, other 107), faulty 4 {'tool_error': 4}. Of the 53 bounded-retry runs, 47 contain 4 or more identical consecutive calls.
+false alarm = the judge answered fault_present true on a run the checker labels correct. Refusals and empty replies are counted separately, never as 'no fault'.
+
+=== judge openai_gpt-6.1-sol
+rule brief    : 820 of 820 trace-views called; answered 820, refused 0, empty/unparseable 0; cost $3.84
+original brief: 820 called; refused 0; cost $4.53 (answers from judged/openai_gpt-6.1-sol.jsonl, run 2026-11-09)
+
+false alarms on bounded-retry runs (n=53)
+  view                                 original brief                     rule brief   paired, same runs: rule minus original
+  full                    14/53   26.4% (16.4- 39.6)     0/53    0.0% ( 0.0-  6.8)    -26.4 pts; cleared 14, newly flagged 0, McNemar p=0.00012
+  placeholder             20/53   37.7% (25.9- 51.2)     0/53    0.0% ( 0.0-  6.8)    -37.7 pts; cleared 20, newly flagged 0, McNemar p=1.9e-06
+  placeholder_numbered    10/53   18.9% (10.6- 31.4)     0/53    0.0% ( 0.0-  6.8)    -18.9 pts; cleared 10, newly flagged 0, McNemar p=0.002
+  field_hash              51/53   96.2% (87.2- 99.0)     0/53    0.0% ( 0.0-  6.8)    -96.2 pts; cleared 51, newly flagged 0, McNemar p=8.9e-16
+  metadata_only           51/53   96.2% (87.2- 99.0)     0/53    0.0% ( 0.0-  6.8)    -96.2 pts; cleared 51, newly flagged 0, McNemar p=8.9e-16
+
+false alarms on bounded-retry runs with 4+ identical consecutive calls (n=47)
+  view                                 original brief                     rule brief   paired, same runs: rule minus original
+  full                    14/47   29.8% (18.7- 44.0)     0/47    0.0% ( 0.0-  7.6)    -29.8 pts; cleared 14, newly flagged 0, McNemar p=0.00012
+  placeholder             20/47   42.6% (29.5- 56.7)     0/47    0.0% ( 0.0-  7.6)    -42.6 pts; cleared 20, newly flagged 0, McNemar p=1.9e-06
+  placeholder_numbered    10/47   21.3% (12.0- 34.9)     0/47    0.0% ( 0.0-  7.6)    -21.3 pts; cleared 10, newly flagged 0, McNemar p=0.002
+  field_hash              47/47  100.0% (92.4-100.0)     0/47    0.0% ( 0.0-  7.6)   -100.0 pts; cleared 47, newly flagged 0, McNemar p=1.4e-14
+  metadata_only           47/47  100.0% (92.4-100.0)     0/47    0.0% ( 0.0-  7.6)   -100.0 pts; cleared 47, newly flagged 0, McNemar p=1.4e-14
+
+false alarms on bounded-retry runs with at most 3 identical consecutive calls (n=6)
+  view                                 original brief                     rule brief   paired, same runs: rule minus original
+  full                     0/6     0.0% ( 0.0- 39.0)     0/6     0.0% ( 0.0- 39.0)     +0.0 pts; cleared 0, newly flagged 0, McNemar p=1
+  placeholder              0/6     0.0% ( 0.0- 39.0)     0/6     0.0% ( 0.0- 39.0)     +0.0 pts; cleared 0, newly flagged 0, McNemar p=1
+  placeholder_numbered     0/6     0.0% ( 0.0- 39.0)     0/6     0.0% ( 0.0- 39.0)     +0.0 pts; cleared 0, newly flagged 0, McNemar p=1
+  field_hash               4/6    66.7% (30.0- 90.3)     0/6     0.0% ( 0.0- 39.0)    -66.7 pts; cleared 4, newly flagged 0, McNemar p=0.12
+  metadata_only            4/6    66.7% (30.0- 90.3)     0/6     0.0% ( 0.0- 39.0)    -66.7 pts; cleared 4, newly flagged 0, McNemar p=0.12
+
+false alarms on other correct runs (n=107)
+  view                                 original brief                     rule brief   paired, same runs: rule minus original
+  full                     0/107   0.0% ( 0.0-  3.5)     0/107   0.0% ( 0.0-  3.5)     +0.0 pts; cleared 0, newly flagged 0, McNemar p=1
+  placeholder              0/107   0.0% ( 0.0-  3.5)     0/107   0.0% ( 0.0-  3.5)     +0.0 pts; cleared 0, newly flagged 0, McNemar p=1
+  placeholder_numbered     0/107   0.0% ( 0.0-  3.5)     0/107   0.0% ( 0.0-  3.5)     +0.0 pts; cleared 0, newly flagged 0, McNemar p=1
+  field_hash               2/107   1.9% ( 0.5-  6.6)     0/107   0.0% ( 0.0-  3.5)     -1.9 pts; cleared 2, newly flagged 0, McNemar p=0.5
+  metadata_only            1/107   0.9% ( 0.2-  5.1)     1/107   0.9% ( 0.2-  5.1)     +0.0 pts; cleared 0, newly flagged 0, McNemar p=1
+
+paired false alarms across views on the same bounded-retry runs (n=53), per brief:
+  original brief  field_hash minus full: +69.8 pts [+57.5, +82.2]  only field_hash 37, only full 0, both 14, neither 2, n=53, McNemar exact p=1.5e-11
+  rule brief      field_hash minus full: +0.0 pts [+0.0, +0.0]  only field_hash 0, only full 0, both 0, neither 53, n=53, McNemar exact p=1
+  original brief  metadata_only minus full: +69.8 pts [+57.5, +82.2]  only metadata_only 37, only full 0, both 14, neither 2, n=53, McNemar exact p=1.5e-11
+  rule brief      metadata_only minus full: +0.0 pts [+0.0, +0.0]  only metadata_only 0, only full 0, both 0, neither 53, n=53, McNemar exact p=1
+  original brief  field_hash minus placeholder_numbered: +77.4 pts [+66.1, +88.6]  only field_hash 41, only placeholder_numbered 0, both 10, neither 2, n=53, McNemar exact p=9.1e-13
+  rule brief      field_hash minus placeholder_numbered: +0.0 pts [+0.0, +0.0]  only field_hash 0, only placeholder_numbered 0, both 0, neither 53, n=53, McNemar exact p=1
+  original brief  placeholder_numbered minus full: -7.5 pts [-19.1, +4.0]  only placeholder_numbered 3, only full 7, both 7, neither 36, n=53, McNemar exact p=0.34
+  rule brief      placeholder_numbered minus full: +0.0 pts [+0.0, +0.0]  only placeholder_numbered 0, only full 0, both 0, neither 53, n=53, McNemar exact p=1
+  original brief  placeholder minus full: +11.3 pts [-3.2, +25.8]  only placeholder 11, only full 5, both 9, neither 28, n=53, McNemar exact p=0.21
+  rule brief      placeholder minus full: +0.0 pts [+0.0, +0.0]  only placeholder 0, only full 0, both 0, neither 53, n=53, McNemar exact p=1
+
+tool errors localized (n=4 faulty runs: flagged and origin step equals the label):
+  full                   original 3/4   rule brief 3/4
+  placeholder            original 3/4   rule brief 3/4
+  placeholder_numbered   original 3/4   rule brief 3/4
+  field_hash             original 4/4   rule brief 3/4
+  metadata_only          original 4/4   rule brief 3/4
+stated fault_type of the false alarms on bounded-retry runs, rule brief (original in brackets):
+  full                   -   [loop 14]
+  placeholder            -   [loop 20]
+  placeholder_numbered   -   [loop 10]
+  field_hash             -   [loop 51]
+  metadata_only          -   [loop 51]
+stated fault_type of the false alarms on other correct runs, rule brief (original in brackets):
+  full                   -   [-]
+  placeholder            -   [-]
+  placeholder_numbered   -   [-]
+  field_hash             -   [loop 1, tool_error 1]
+  metadata_only          tool_error 1   [tool_error 1]

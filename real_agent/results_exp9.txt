@@ -1,0 +1,19 @@
+bounded retries (n=53): false alarms
+  full                    14/53   26.4% (16.4- 39.6)
+  placeholder             20/53   37.7% (25.9- 51.2)
+  placeholder_numbered    10/53   18.9% (10.6- 31.4)
+  field_hash              51/53   96.2% (87.2- 99.0)
+  metadata_only           51/53   96.2% (87.2- 99.0)
+other correct (n=107): false alarms
+  full                     0/107    0.0% ( 0.0-  3.5)
+  placeholder              0/107    0.0% ( 0.0-  3.5)
+  placeholder_numbered     0/107    0.0% ( 0.0-  3.5)
+  field_hash               2/107    1.9% ( 0.5-  6.6)
+  metadata_only            1/107    0.9% ( 0.2-  5.1)
+  field_hash minus full: +69.8 pts [+57.5, +82.2]  only field_hash 37, only full 0, McNemar p=1.5e-11
+  metadata_only minus full: +69.8 pts [+57.5, +82.2]  only metadata_only 37, only full 0, McNemar p=1.5e-11
+  field_hash minus placeholder_numbered: +77.4 pts [+66.1, +88.6]  only field_hash 41, only placeholder_numbered 0, McNemar p=9.1e-13
+  placeholder_numbered minus full: -7.5 pts [-19.1, +4.0]  only placeholder_numbered 3, only full 7, McNemar p=0.34
+  placeholder minus full: +11.3 pts [-3.2, +25.8]  only placeholder 11, only full 5, McNemar p=0.21
+episodes 1800 | natural faults: Counter({'none': 1796, 'tool_error': 4})
+agent episodes by agent: Counter({'anthropic:claude-haiku-5-5': 900, 'openai:gpt-6-luna': 900})

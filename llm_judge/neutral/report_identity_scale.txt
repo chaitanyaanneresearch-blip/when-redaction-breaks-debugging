@@ -1,0 +1,65 @@
+Identity faults at scale (section 5.7 protocol, neutral brief, one trace per call). Fresh sim.py corpus seed 20261112; 50 wrong_entity + 50 wrong_recipient + 50 correct traces x 3 views = 450 trace-views per judge.
+found = flagged as faulty AND origin step equals the label (the paper's 'localized'). Rates are over answered calls; refusals and empty replies are listed separately and never counted as 'no fault'.
+
+=== anthropic_claude-haiku-5-5 (model id returned: claude-haiku-5-5): 450 of 450 trace-views called; answered 450, refused 0, empty/unparseable 0; cost $0.13
+view                       identity faults found (95% CI)    flagged    type ok  wrong_entity  wrong_recipient       false alarms (95% CI)  refused f/c  empty f/c
+Full                   100/100 100.0% (96.3-100.0)        100/100    100/100     50/50          50/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Typed placeholder        0/100   0.0% ( 0.0-  3.7)          0/100      0/100      0/50           0/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Numbered placeholder    96/100  96.0% (90.2- 98.4)         96/100     96/100     46/50          50/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Paired on the same faulty traces, both views answered (found):
+  Numbered placeholder minus Typed placeholder  identity (all)    +96.0 pts [ +92.2,  +99.8]  only numbered 96, only typed  0, both  0, neither  4, n=100  McNemar exact p=2.5e-29
+  Numbered placeholder minus Typed placeholder  wrong_entity      +92.0 pts [ +84.5,  +99.5]  only numbered 46, only typed  0, both  0, neither  4, n=50  McNemar exact p=2.8e-14
+  Numbered placeholder minus Typed placeholder  wrong_recipient  +100.0 pts [+100.0, +100.0]  only numbered 50, only typed  0, both  0, neither  0, n=50  McNemar exact p=1.8e-15
+  Typed placeholder    minus Full               identity (all)   -100.0 pts [-100.0, -100.0]  only typed  0, only full 100, both  0, neither  0, n=100  McNemar exact p=1.6e-30
+  Typed placeholder    minus Full               wrong_entity     -100.0 pts [-100.0, -100.0]  only typed  0, only full 50, both  0, neither  0, n=50  McNemar exact p=1.8e-15
+  Typed placeholder    minus Full               wrong_recipient  -100.0 pts [-100.0, -100.0]  only typed  0, only full 50, both  0, neither  0, n=50  McNemar exact p=1.8e-15
+  Numbered placeholder minus Full               identity (all)     -4.0 pts [  -7.8,   -0.2]  only numbered  0, only full  4, both 96, neither  0, n=100  McNemar exact p=0.12
+  Numbered placeholder minus Full               wrong_entity       -8.0 pts [ -15.5,   -0.5]  only numbered  0, only full  4, both 46, neither  0, n=50  McNemar exact p=0.12
+  Numbered placeholder minus Full               wrong_recipient    +0.0 pts [  +0.0,   +0.0]  only numbered  0, only full  0, both 50, neither  0, n=50  McNemar exact p=1
+Misses on faulty traces (fault -> what the judge said):
+  Full                   none
+  Typed placeholder      wrong_recipient -> not flagged x50; wrong_entity -> not flagged x50
+  Numbered placeholder   wrong_entity -> not flagged x4
+False alarms by stated type: Full: -; Typed placeholder: -; Numbered placeholder: -
+
+=== openai_gpt-6-luna (model id returned: gpt-6-luna): 450 of 450 trace-views called; answered 450, refused 0, empty/unparseable 0; cost $0.10
+view                       identity faults found (95% CI)    flagged    type ok  wrong_entity  wrong_recipient       false alarms (95% CI)  refused f/c  empty f/c
+Full                   100/100 100.0% (96.3-100.0)        100/100    100/100     50/50          50/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Typed placeholder        6/100   6.0% ( 2.8- 12.5)          7/100      6/100      6/50           0/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Numbered placeholder   100/100 100.0% (96.3-100.0)        100/100    100/100     50/50          50/50       2/50   4.0% ( 1.1- 13.5)     0/0         0/0  
+Paired on the same faulty traces, both views answered (found):
+  Numbered placeholder minus Typed placeholder  identity (all)    +94.0 pts [ +89.3,  +98.7]  only numbered 94, only typed  0, both  6, neither  0, n=100  McNemar exact p=1e-28
+  Numbered placeholder minus Typed placeholder  wrong_entity      +88.0 pts [ +79.0,  +97.0]  only numbered 44, only typed  0, both  6, neither  0, n=50  McNemar exact p=1.1e-13
+  Numbered placeholder minus Typed placeholder  wrong_recipient  +100.0 pts [+100.0, +100.0]  only numbered 50, only typed  0, both  0, neither  0, n=50  McNemar exact p=1.8e-15
+  Typed placeholder    minus Full               identity (all)    -94.0 pts [ -98.7,  -89.3]  only typed  0, only full 94, both  6, neither  0, n=100  McNemar exact p=1e-28
+  Typed placeholder    minus Full               wrong_entity      -88.0 pts [ -97.0,  -79.0]  only typed  0, only full 44, both  6, neither  0, n=50  McNemar exact p=1.1e-13
+  Typed placeholder    minus Full               wrong_recipient  -100.0 pts [-100.0, -100.0]  only typed  0, only full 50, both  0, neither  0, n=50  McNemar exact p=1.8e-15
+  Numbered placeholder minus Full               identity (all)     +0.0 pts [  +0.0,   +0.0]  only numbered  0, only full  0, both 100, neither  0, n=100  McNemar exact p=1
+  Numbered placeholder minus Full               wrong_entity       +0.0 pts [  +0.0,   +0.0]  only numbered  0, only full  0, both 50, neither  0, n=50  McNemar exact p=1
+  Numbered placeholder minus Full               wrong_recipient    +0.0 pts [  +0.0,   +0.0]  only numbered  0, only full  0, both 50, neither  0, n=50  McNemar exact p=1
+Misses on faulty traces (fault -> what the judge said):
+  Full                   none
+  Typed placeholder      wrong_recipient -> not flagged x49; wrong_entity -> not flagged x44; wrong_recipient -> skipped_check, wrong step x1
+  Numbered placeholder   none
+False alarms by stated type: Full: -; Typed placeholder: -; Numbered placeholder: skipped_check 2
+
+=== openai_gpt-6.1-sol (model id returned: gpt-6.1-sol): 450 of 450 trace-views called; answered 450, refused 0, empty/unparseable 0; cost $1.76
+view                       identity faults found (95% CI)    flagged    type ok  wrong_entity  wrong_recipient       false alarms (95% CI)  refused f/c  empty f/c
+Full                   100/100 100.0% (96.3-100.0)        100/100    100/100     50/50          50/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Typed placeholder        2/100   2.0% ( 0.6-  7.0)          2/100      2/100      2/50           0/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Numbered placeholder    99/100  99.0% (94.6- 99.8)         99/100     99/100     49/50          50/50       0/50   0.0% ( 0.0-  7.1)     0/0         0/0  
+Paired on the same faulty traces, both views answered (found):
+  Numbered placeholder minus Typed placeholder  identity (all)    +97.0 pts [ +93.7, +100.3]  only numbered 97, only typed  0, both  2, neither  1, n=100  McNemar exact p=1.3e-29
+  Numbered placeholder minus Typed placeholder  wrong_entity      +94.0 pts [ +87.4, +100.6]  only numbered 47, only typed  0, both  2, neither  1, n=50  McNemar exact p=1.4e-14
+  Numbered placeholder minus Typed placeholder  wrong_recipient  +100.0 pts [+100.0, +100.0]  only numbered 50, only typed  0, both  0, neither  0, n=50  McNemar exact p=1.8e-15
+  Typed placeholder    minus Full               identity (all)    -98.0 pts [-100.7,  -95.3]  only typed  0, only full 98, both  2, neither  0, n=100  McNemar exact p=6.3e-30
+  Typed placeholder    minus Full               wrong_entity      -96.0 pts [-101.4,  -90.6]  only typed  0, only full 48, both  2, neither  0, n=50  McNemar exact p=7.1e-15
+  Typed placeholder    minus Full               wrong_recipient  -100.0 pts [-100.0, -100.0]  only typed  0, only full 50, both  0, neither  0, n=50  McNemar exact p=1.8e-15
+  Numbered placeholder minus Full               identity (all)     -1.0 pts [  -3.0,   +1.0]  only numbered  0, only full  1, both 99, neither  0, n=100  McNemar exact p=1
+  Numbered placeholder minus Full               wrong_entity       -2.0 pts [  -5.9,   +1.9]  only numbered  0, only full  1, both 49, neither  0, n=50  McNemar exact p=1
+  Numbered placeholder minus Full               wrong_recipient    +0.0 pts [  +0.0,   +0.0]  only numbered  0, only full  0, both 50, neither  0, n=50  McNemar exact p=1
+Misses on faulty traces (fault -> what the judge said):
+  Full                   none
+  Typed placeholder      wrong_recipient -> not flagged x50; wrong_entity -> not flagged x48
+  Numbered placeholder   wrong_entity -> not flagged x1
+False alarms by stated type: Full: -; Typed placeholder: -; Numbered placeholder: -

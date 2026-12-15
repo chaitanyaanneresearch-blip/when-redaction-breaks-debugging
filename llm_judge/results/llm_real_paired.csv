@@ -1,0 +1,7 @@
+metric,comparison,diff_points,ci_lo,ci_hi,first_only,second_only,mcnemar_p
+agent,Typed placeholder minus Full,1.7,-8.3,11.7,4,5,1.0
+agent,Numbered placeholder minus Full,0.0,-5.0,5.0,1,1,1.0
+agent,Numbered placeholder minus Typed placeholder,-1.7,-10.0,6.7,4,3,1.0
+step,Typed placeholder minus Full,-3.3,-13.3,6.7,6,4,0.754
+step,Numbered placeholder minus Full,1.7,-5.0,8.3,2,3,1.0
+step,Numbered placeholder minus Typed placeholder,5.0,-6.7,15.0,4,7,0.549

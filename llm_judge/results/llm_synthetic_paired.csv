@@ -1,0 +1,7 @@
+comparison,diff_points,ci_lo,ci_hi,first_only,second_only,mcnemar_p
+Typed placeholder minus Full,-25.7,-35.7,-15.7,18,0,7.629e-06
+Numbered placeholder minus Full,0.0,0.0,0.0,0,0,1.0
+Field hash (trace key) minus Full,-2.9,-7.1,0.0,2,0,0.5
+Metadata only minus Full,-57.1,-68.6,-45.7,40,0,1.819e-12
+Numbered minus Typed placeholder,25.7,15.7,35.7,0,18,7.629e-06
+Field hash minus Numbered placeholder,-2.9,-7.1,0.0,2,0,0.5

@@ -1,0 +1,11 @@
+# Tested with Python 3.13 on Linux; any 3.11+ should work.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+jupyter
+nbformat==5.11.1
+nbclient==0.11.0
+# only for llm_judge/build_inputs.py (real-trace entity detection)
+spacy==3.8.18
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

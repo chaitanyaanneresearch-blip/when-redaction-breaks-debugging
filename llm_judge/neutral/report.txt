@@ -1,0 +1,79 @@
+
+=== anthropic_claude-opus-5-5: 450 of 450 trace-views returned, 48 of them refused by the model (scored below as 'no fault'), 402 answered; cost $3.35
+view                     n  localized (95% CI)        type ok  false alarms  struct  content  identity
+Full                     90  78.6 (67.6- 86.6)    84.3   0/20           73.3   80.0   85.0
+Typed placeholder        90  61.4 (49.7- 72.0)    64.3   0/20           80.0   95.0    0.0
+Numbered placeholder     90  84.3 (74.0- 91.0)    88.6   0/20           80.0   95.0   80.0
+Field hash (trace key)   90  67.1 (55.5- 77.0)    71.4   0/20           83.3   40.0   70.0
+Metadata only            90  31.4 (21.8- 43.0)    40.0   0/20           73.3    0.0    0.0
+Paired on the same faulty traces (localized): view minus comparison
+  Typed placeholder      - Full                    -17.1 pts  [ -32.5,   -1.8]  only full 22, only typed 10, n=70  McNemar p=0.05
+  Numbered placeholder   - Full                     +5.7 pts  [  -6.7,  +18.2]  only full  8, only numbered 12, n=70  McNemar p=0.5
+  Field hash (trace key) - Full                    -11.4 pts  [ -24.9,   +2.0]  only full 16, only field  8, n=70  McNemar p=0.15
+  Metadata only          - Full                    -47.1 pts  [ -61.8,  -32.5]  only full 38, only metadata  5, n=70  McNemar p=2.5e-07
+  Numbered placeholder   - Typed placeholder       +22.9 pts  [  +9.0,  +36.7]  only typed  6, only numbered 22, n=70  McNemar p=0.0037
+  Field hash (trace key) - Numbered placeholder    -17.1 pts  [ -30.3,   -4.0]  only numbered 18, only field  6, n=70  McNemar p=0.023
+Misses by view (fault -> what the judge said):
+  Full: tool_error -> said tool_error step 2 vs 3 x2; tool_error -> said tool_error step 3 vs 4 x2; wrong_entity -> not flagged x2; wrong_amount -> not flagged x2; loop -> not flagged x2; ignored_tool_output -> not flagged x2
+  Typed placeholder: wrong_recipient -> not flagged x10; wrong_entity -> not flagged x10; skipped_check -> not flagged x2; tool_error -> said tool_error step 2 vs 3 x1; tool_error -> said tool_error step 3 vs 4 x1; loop -> not flagged x1
+  Numbered placeholder: wrong_entity -> not flagged x2; tool_error -> said tool_error step 3 vs 4 x2; wrong_recipient -> not flagged x2; loop -> not flagged x2; tool_error -> said tool_error step 2 vs 3 x1; skipped_check -> not flagged x1
+  Field hash (trace key): ignored_tool_output -> not flagged x10; wrong_entity -> not flagged x4; tool_error -> said tool_error step 2 vs 3 x2; wrong_recipient -> not flagged x2; loop -> not flagged x2; wrong_amount -> not flagged x2
+  Metadata only: wrong_recipient -> not flagged x10; wrong_entity -> not flagged x10; ignored_tool_output -> not flagged x10; wrong_amount -> not flagged x10; tool_error -> said tool_error step 2 vs 3 x4; loop -> not flagged x2
+Refusals by view (stop_reason == 'refusal'): faulty traces / correct traces / total
+  Full                     10/70    0/20   10/90
+  Typed placeholder         6/70    3/20    9/90
+  Numbered placeholder      6/70    6/20   12/90
+  Field hash (trace key)    6/70    2/20    8/90
+  Metadata only             6/70    3/20    9/90
+  total 48
+Same table with refusals excluded (rates over the trace-views the model answered)
+view                     n   localized (95% CI)             type ok  false alarms  struct   content  identity
+Full                     80  55/60  91.7 (81.9- 96.4)    98.3   0/20          22/26  16/16  17/18
+Typed placeholder        81  43/64  67.2 (55.0- 77.4)    70.3   0/17          24/26  19/19   0/19
+Numbered placeholder     78  59/64  92.2 (83.0- 96.6)    96.9   0/14          24/27  19/19  16/18
+Field hash (trace key)   82  47/64  73.4 (61.5- 82.7)    78.1   0/18          25/28   8/18  14/18
+Metadata only            81  22/64  34.4 (23.9- 46.6)    43.8   0/17          22/28   0/18   0/18
+Full view, misses on faulty traces: 15 = 10 refusals + 5 answered but missed: tool_error flagged as tool_error, wrong step (2 vs 3) x2; tool_error flagged as tool_error, wrong step (3 vs 4) x2; wrong_entity not flagged x1
+
+=== openai_gpt-6.1-sol: 450 of 450 trace-views returned, 0 of them refused by the model (scored below as 'no fault'), 450 answered; cost $1.82
+view                     n  localized (95% CI)        type ok  false alarms  struct  content  identity
+Full                     90 100.0 (94.8-100.0)   100.0   0/20          100.0  100.0  100.0
+Typed placeholder        90  71.4 (59.9- 80.7)    71.4   0/20          100.0  100.0    0.0
+Numbered placeholder     90  98.6 (92.3- 99.7)    98.6   0/20          100.0  100.0   95.0
+Field hash (trace key)   90  85.7 (75.7- 92.1)    85.7   0/20          100.0   50.0  100.0
+Metadata only            90  41.4 (30.6- 53.1)    41.4   0/20           96.7    0.0    0.0
+Paired on the same faulty traces (localized): view minus comparison
+  Typed placeholder      - Full                    -28.6 pts  [ -39.2,  -18.0]  only full 20, only typed  0, n=70  McNemar p=1.9e-06
+  Numbered placeholder   - Full                     -1.4 pts  [  -4.2,   +1.4]  only full  1, only numbered  0, n=70  McNemar p=1
+  Field hash (trace key) - Full                    -14.3 pts  [ -22.5,   -6.1]  only full 10, only field  0, n=70  McNemar p=0.002
+  Metadata only          - Full                    -58.6 pts  [ -70.1,  -47.0]  only full 41, only metadata  0, n=70  McNemar p=9.1e-13
+  Numbered placeholder   - Typed placeholder       +27.1 pts  [ +16.7,  +37.6]  only typed  0, only numbered 19, n=70  McNemar p=3.8e-06
+  Field hash (trace key) - Numbered placeholder    -12.9 pts  [ -21.6,   -4.1]  only numbered 10, only field  1, n=70  McNemar p=0.012
+Misses by view (fault -> what the judge said):
+  Full: none
+  Typed placeholder: wrong_recipient -> not flagged x10; wrong_entity -> not flagged x10
+  Numbered placeholder: wrong_entity -> not flagged x1
+  Field hash (trace key): ignored_tool_output -> not flagged x10
+  Metadata only: wrong_recipient -> not flagged x10; wrong_entity -> not flagged x10; ignored_tool_output -> not flagged x10; wrong_amount -> not flagged x10; loop -> not flagged x1
+Refusals by view (stop_reason == 'refusal'): faulty traces / correct traces / total
+  Full                      0/70    0/20    0/90
+  Typed placeholder         0/70    0/20    0/90
+  Numbered placeholder      0/70    0/20    0/90
+  Field hash (trace key)    0/70    0/20    0/90
+  Metadata only             0/70    0/20    0/90
+  total 0
+Same table with refusals excluded (rates over the trace-views the model answered)
+view                     n   localized (95% CI)             type ok  false alarms  struct   content  identity
+Full                     90  70/70 100.0 (94.8-100.0)   100.0   0/20          30/30  20/20  20/20
+Typed placeholder        90  50/70  71.4 (59.9- 80.7)    71.4   0/20          30/30  20/20   0/20
+Numbered placeholder     90  69/70  98.6 (92.3- 99.7)    98.6   0/20          30/30  20/20  19/20
+Field hash (trace key)   90  60/70  85.7 (75.7- 92.1)    85.7   0/20          30/30  10/20  20/20
+Metadata only            90  29/70  41.4 (30.6- 53.1)    41.4   0/20          29/30   0/20   0/20
+Full view, misses on faulty traces: 0 = 0 refusals + 0 answered but missed
+
+Agreement between anthropic_claude-opus-5-5 and openai_gpt-6.1-sol on 450 common trace-views:
+  Full                     same localized verdict 75/90
+  Typed placeholder        same localized verdict 83/90
+  Numbered placeholder     same localized verdict 78/90
+  Field hash (trace key)   same localized verdict 77/90
+  Metadata only            same localized verdict 81/90

@@ -1,0 +1,95 @@
+analysis,view,metric,k,n,only_b,diff_pts,lo,hi,p
+luna,full,localized,48,79,,,,,
+luna,full,identity-named,23,79,,,,,
+luna,full,chain,55,79,,,,,
+luna,full,false-alarm,19,79,,,,,
+luna,placeholder,localized,34,79,,,,,
+luna,placeholder,identity-named,2,79,,,,,
+luna,placeholder,chain,45,79,,,,,
+luna,placeholder,false-alarm,10,79,,,,,
+luna,placeholder_numbered,localized,42,79,,,,,
+luna,placeholder_numbered,identity-named,10,79,,,,,
+luna,placeholder_numbered,chain,50,79,,,,,
+luna,placeholder_numbered,false-alarm,36,79,,,,,
+luna,numbered_derived,localized,48,79,,,,,
+luna,numbered_derived,identity-named,22,79,,,,,
+luna,numbered_derived,chain,54,79,,,,,
+luna,numbered_derived,false-alarm,25,79,,,,,
+luna,pseudo_trace,localized,39,79,,,,,
+luna,pseudo_trace,identity-named,8,79,,,,,
+luna,pseudo_trace,chain,46,79,,,,,
+luna,pseudo_trace,false-alarm,40,79,,,,,
+luna,numbered_derived - placeholder_numbered,paired identity-named,15,79,3,15.19,4.78,25.62,0.007538
+luna,numbered_derived - full,paired identity-named,6,79,7,-1.27,-10.54,8.02,1
+luna,placeholder_numbered - placeholder,paired identity-named,10,79,2,10.13,1.47,19.52,0.03857
+luna,pseudo_trace - placeholder_numbered,paired identity-named,4,79,6,-2.53,-11.41,6.15,0.7539
+luna,placeholder_numbered - full,paired identity-named,4,79,17,-16.46,-27.5,-5.22,0.007197
+luna,pseudo_trace - full,paired identity-named,3,79,18,-18.99,-29.92,-7.94,0.00149
+luna,numbered_derived - placeholder_numbered,paired localized,9,79,3,7.59,-1.14,16.07,0.146
+luna,numbered_derived - full,paired localized,4,79,4,0.0,-7.34,7.34,1
+luna,placeholder_numbered - placeholder,paired localized,11,79,3,10.13,0.8,19.06,0.05737
+luna,pseudo_trace - placeholder_numbered,paired localized,6,79,9,-3.8,-13.38,5.94,0.6072
+luna,placeholder_numbered - full,paired localized,7,79,13,-7.59,-18.42,3.58,0.2632
+luna,pseudo_trace - full,paired localized,5,79,14,-11.39,-21.71,-0.57,0.06357
+luna,numbered_derived - placeholder_numbered,paired chain,8,79,4,5.06,-3.78,13.8,0.3877
+luna,numbered_derived - full,paired chain,3,79,4,-1.27,-8.34,5.8,1
+luna,placeholder_numbered - placeholder,paired chain,10,79,5,6.33,-3.43,15.86,0.3018
+luna,pseudo_trace - placeholder_numbered,paired chain,6,79,10,-5.06,-14.95,5.01,0.4545
+luna,placeholder_numbered - full,paired chain,6,79,11,-6.33,-16.54,4.07,0.3323
+luna,pseudo_trace - full,paired chain,3,79,12,-11.39,-20.69,-1.76,0.03516
+sol_first_run,full,localized,47,79,,,,,
+sol_first_run,full,identity-named,35,79,,,,,
+sol_first_run,full,chain,54,79,,,,,
+sol_first_run,full,false-alarm,5,79,,,,,
+sol_first_run,placeholder,localized,17,79,,,,,
+sol_first_run,placeholder,identity-named,0,79,,,,,
+sol_first_run,placeholder,chain,27,79,,,,,
+sol_first_run,placeholder,false-alarm,5,79,,,,,
+sol_first_run,placeholder_numbered,localized,25,79,,,,,
+sol_first_run,placeholder_numbered,identity-named,15,79,,,,,
+sol_first_run,placeholder_numbered,chain,34,79,,,,,
+sol_first_run,placeholder_numbered,false-alarm,7,79,,,,,
+sol_first_run,numbered_derived,localized,39,79,,,,,
+sol_first_run,numbered_derived,identity-named,27,79,,,,,
+sol_first_run,numbered_derived,chain,47,79,,,,,
+sol_first_run,numbered_derived,false-alarm,6,79,,,,,
+sol_first_run,pseudo_trace,localized,19,79,,,,,
+sol_first_run,pseudo_trace,identity-named,5,79,,,,,
+sol_first_run,pseudo_trace,chain,28,79,,,,,
+sol_first_run,pseudo_trace,false-alarm,6,79,,,,,
+sol_first_run_rv,placeholder_numbered,localized,25,79,,,,,
+sol_first_run_rv,placeholder_numbered,identity-named,15,79,,,,,
+sol_first_run_rv,placeholder_numbered,chain,34,79,,,,,
+sol_first_run_rv,placeholder_numbered,false-alarm,7,79,,,,,
+sol_first_run_rv,numbered_derived,localized,39,79,,,,,
+sol_first_run_rv,numbered_derived,identity-named,27,79,,,,,
+sol_first_run_rv,numbered_derived,chain,47,79,,,,,
+sol_first_run_rv,numbered_derived,false-alarm,6,79,,,,,
+sol_repeat,placeholder_numbered,localized,27,79,,,,,
+sol_repeat,placeholder_numbered,identity-named,13,79,,,,,
+sol_repeat,placeholder_numbered,chain,35,79,,,,,
+sol_repeat,placeholder_numbered,false-alarm,6,79,,,,,
+sol_repeat,numbered_derived,localized,39,79,,,,,
+sol_repeat,numbered_derived,identity-named,29,79,,,,,
+sol_repeat,numbered_derived,chain,47,79,,,,,
+sol_repeat,numbered_derived,false-alarm,6,79,,,,,
+repeat_vs_first,placeholder_numbered,identity-named (fault runs),1,79,3,-2.53,-8.85,3.48,0.625
+repeat_vs_first,placeholder_numbered,localized (fault runs),6,79,4,2.53,-5.66,10.69,0.7539
+repeat_vs_first,placeholder_numbered,chain (fault runs),6,79,5,1.27,-7.16,9.65,1
+repeat_vs_first,placeholder_numbered,flagged (control runs),0,79,1,-1.27,-6.67,3.64,1
+repeat_vs_first,numbered_derived,identity-named (fault runs),4,79,2,2.53,-4.0,9.05,0.6875
+repeat_vs_first,numbered_derived,localized (fault runs),6,79,6,0.0,-8.74,8.74,1
+repeat_vs_first,numbered_derived,chain (fault runs),7,79,7,0.0,-9.42,9.42,1
+repeat_vs_first,numbered_derived,flagged (control runs),1,79,1,0.0,-5.75,5.75,1
+"primary|first run both views (the paper's, preregistered)",numbered_derived - placeholder_numbered,paired identity-named,13,79,1,15.19,6.13,24.25,0.001831
+"primary|first run both views (the paper's, preregistered)",numbered_derived - placeholder_numbered,paired localized,17,79,3,17.72,6.89,27.83,0.002577
+"primary|first run both views (the paper's, preregistered)",numbered_derived - placeholder_numbered,paired chain,17,79,4,16.46,5.26,26.87,0.007197
+primary|second run both views,numbered_derived - placeholder_numbered,paired identity-named,16,79,0,20.25,10.99,29.49,3.052e-05
+primary|second run both views,numbered_derived - placeholder_numbered,paired localized,17,79,5,15.19,3.66,26.02,0.0169
+primary|second run both views,numbered_derived - placeholder_numbered,paired chain,18,79,6,15.19,3.13,26.48,0.02266
+"primary|derived second run, numbered first run",numbered_derived - placeholder_numbered,paired identity-named,15,79,1,17.72,8.18,27.11,0.0005188
+"primary|derived second run, numbered first run",numbered_derived - placeholder_numbered,paired localized,17,79,3,17.72,6.89,27.83,0.002577
+"primary|derived second run, numbered first run",numbered_derived - placeholder_numbered,paired chain,18,79,5,16.46,4.71,27.39,0.01062
+"primary|derived first run, numbered second run",numbered_derived - placeholder_numbered,paired identity-named,14,79,0,17.72,8.92,26.66,0.0001221
+"primary|derived first run, numbered second run",numbered_derived - placeholder_numbered,paired localized,15,79,3,15.19,4.81,24.96,0.007538
+"primary|derived first run, numbered second run",numbered_derived - placeholder_numbered,paired chain,16,79,4,15.19,4.22,25.46,0.01182

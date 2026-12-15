@@ -1,0 +1,171 @@
+MUST-FIX 1b: privacy of the five judged views on the NATURAL cohorts (identity_privacy_v5.py privacy). No model calls.
+Renderer: the FIXED path (every candidate's address in the inventory); the paper's ORIGINAL path is shown beside it.
+Detector: sim.py's simulated detector (misses 10% of names, 15% of addresses, 5% of single email/phone/id mentions; propagation on).
+Readable PII: share of the planted identifier occurrences of the full trace that are still readable in the view (sim.py's count()).
+  Full identifiers: name, email, phone, address, customer id of the writer and of EVERY other account of the episode, the writer's new
+  address / new email. Partial identifiers, reported apart: the writer's phone suffix (4 digits standing alone), a bare first name, an
+  email local part standing alone.
+Traces exposed: episodes with at least one full identifier readable; 'incl. partial' also counts a readable partial identifier.
+
+==================================================================================================================================
+held-out (930 v4 episodes): 930 episodes; scenarios {'new_email_lost': 310, 'shared_email': 310, 'many_candidates': 310}
+  [FIXED renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                         24610/24610 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |      690/690      765/765          0/0 |  930/930 100.0% (99.6-100.0) 930/930 100.0%
+  Typed placeholder             1013/24610   4.1% |        13.8%         0.2%         4.0%        13.4%         0.1% |      690/690      107/765          0/0 |  432/930  46.5% (43.3- 49.7) 679/930  73.0%
+  Numbered placeholder          1013/24610   4.1% |        13.8%         0.2%         4.0%        13.4%         0.1% |      690/690      107/765          0/0 |  432/930  46.5% (43.3- 49.7) 679/930  73.0%
+  Numbered + derived            1013/24610   4.1% |        13.8%         0.2%         4.0%        13.4%         0.1% |        0/690      107/765          0/0 |  432/930  46.5% (43.3- 49.7) 432/930  46.5%
+  Pseudonym (trace key)         1013/24610   4.1% |        13.8%         0.2%         4.0%        13.4%         0.1% |      690/690      107/765          0/0 |  432/930  46.5% (43.3- 49.7) 679/930  73.0%
+  [ORIGINAL renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                         24610/24610 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |      690/690      765/765          0/0 |  930/930 100.0% (99.6-100.0) 930/930 100.0%
+  Typed placeholder             1552/24610   6.3% |        13.8%         0.2%         4.0%        29.3%         0.1% |      690/690      107/765          0/0 |  552/930  59.4% (56.2- 62.5) 724/930  77.8%
+  Numbered placeholder          1552/24610   6.3% |        13.8%         0.2%         4.0%        29.3%         0.1% |      690/690      107/765          0/0 |  552/930  59.4% (56.2- 62.5) 724/930  77.8%
+  Numbered + derived            1552/24610   6.3% |        13.8%         0.2%         4.0%        29.3%         0.1% |        0/690      107/765          0/0 |  552/930  59.4% (56.2- 62.5) 552/930  59.4%
+  Pseudonym (trace key)         1552/24610   6.3% |        13.8%         0.2%         4.0%        29.3%         0.1% |      690/690      107/765          0/0 |  552/930  59.4% (56.2- 62.5) 724/930  77.8%
+==================================================================================================================================
+pooled (all 1,608 natural episodes): 1608 episodes; scenarios {'shared_email': 400, 'new_email_lost': 394, 'many_candidates': 382, 'record_other_id': 84, 'stated_wrong_id': 84, 'fuzzy_lookup': 84, 'spouse_email': 78, 'household_email': 72, 'new_email': 6, 'household_sub': 6, 'forwarded_thread': 6, 'payer_order': 6, 'primary_first': 6}
+  [FIXED renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                         39434/39434 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |    1127/1127    1527/1527          0/0 | 1608/1608 100.0% (99.8-100.0) 1608/1608 100.0%
+  Typed placeholder             1669/39434   4.2% |        13.1%         0.2%         4.1%        14.0%         0.1% |    1127/1127     197/1527          0/0 | 716/1608  44.5% (42.1- 47.0) 1126/1608  70.0%
+  Numbered placeholder          1669/39434   4.2% |        13.1%         0.2%         4.1%        14.0%         0.1% |    1127/1127     197/1527          0/0 | 716/1608  44.5% (42.1- 47.0) 1126/1608  70.0%
+  Numbered + derived            1669/39434   4.2% |        13.1%         0.2%         4.1%        14.0%         0.1% |       0/1127     197/1527          0/0 | 716/1608  44.5% (42.1- 47.0) 716/1608  44.5%
+  Pseudonym (trace key)         1669/39434   4.2% |        13.1%         0.2%         4.1%        14.0%         0.1% |    1127/1127     197/1527          0/0 | 716/1608  44.5% (42.1- 47.0) 1126/1608  70.0%
+  [ORIGINAL renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                         39434/39434 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |    1127/1127    1527/1527          0/0 | 1608/1608 100.0% (99.8-100.0) 1608/1608 100.0%
+  Typed placeholder             2335/39434   5.9% |        13.1%         0.2%         4.1%        26.2%         0.1% |    1127/1127     197/1527          0/0 | 865/1608  53.8% (51.4- 56.2) 1183/1608  73.6%
+  Numbered placeholder          2335/39434   5.9% |        13.1%         0.2%         4.1%        26.2%         0.1% |    1127/1127     197/1527          0/0 | 865/1608  53.8% (51.4- 56.2) 1183/1608  73.6%
+  Numbered + derived            2335/39434   5.9% |        13.1%         0.2%         4.1%        26.2%         0.1% |       0/1127     197/1527          0/0 | 865/1608  53.8% (51.4- 56.2) 865/1608  53.8%
+  Pseudonym (trace key)         2335/39434   5.9% |        13.1%         0.2%         4.1%        26.2%         0.1% |    1127/1127     197/1527          0/0 | 865/1608  53.8% (51.4- 56.2) 1183/1608  73.6%
+==================================================================================================================================
+held-out judged set (79 faults + 79 controls): 158 episodes; scenarios {'shared_email': 104, 'many_candidates': 30, 'new_email_lost': 24}
+  [FIXED renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                           4177/4177 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |      201/201      145/145          0/0 |  158/158 100.0% (97.6-100.0) 158/158 100.0%
+  Typed placeholder               195/4177   4.7% |        16.1%         0.0%         3.9%        15.2%         0.0% |      201/201       22/145          0/0 |   70/158  44.3% (36.8- 52.1) 114/158  72.2%
+  Numbered placeholder            195/4177   4.7% |        16.1%         0.0%         3.9%        15.2%         0.0% |      201/201       22/145          0/0 |   70/158  44.3% (36.8- 52.1) 114/158  72.2%
+  Numbered + derived              195/4177   4.7% |        16.1%         0.0%         3.9%        15.2%         0.0% |        0/201       22/145          0/0 |   70/158  44.3% (36.8- 52.1)  70/158  44.3%
+  Pseudonym (trace key)           195/4177   4.7% |        16.1%         0.0%         3.9%        15.2%         0.0% |      201/201       22/145          0/0 |   70/158  44.3% (36.8- 52.1) 114/158  72.2%
+  [ORIGINAL renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                           4177/4177 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |      201/201      145/145          0/0 |  158/158 100.0% (97.6-100.0) 158/158 100.0%
+  Typed placeholder               250/4177   6.0% |        16.1%         0.0%         3.9%        24.7%         0.0% |      201/201       22/145          0/0 |   80/158  50.6% (42.9- 58.3) 116/158  73.4%
+  Numbered placeholder            250/4177   6.0% |        16.1%         0.0%         3.9%        24.7%         0.0% |      201/201       22/145          0/0 |   80/158  50.6% (42.9- 58.3) 116/158  73.4%
+  Numbered + derived              250/4177   6.0% |        16.1%         0.0%         3.9%        24.7%         0.0% |        0/201       22/145          0/0 |   80/158  50.6% (42.9- 58.3)  80/158  50.6%
+  Pseudonym (trace key)           250/4177   6.0% |        16.1%         0.0%         3.9%        24.7%         0.0% |      201/201       22/145          0/0 |   80/158  50.6% (42.9- 58.3) 116/158  73.4%
+==================================================================================================================================
+pooled judged set (120 + 120): 240 episodes; scenarios {'shared_email': 168, 'many_candidates': 38, 'new_email_lost': 34}
+  [FIXED renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                           6205/6205 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |      308/308      214/214          0/0 |  240/240 100.0% (98.4-100.0) 240/240 100.0%
+  Typed placeholder               270/6205   4.4% |        13.8%         0.0%         3.3%        14.9%         0.0% |      308/308       27/214          0/0 |   98/240  40.8% (34.8- 47.1) 177/240  73.8%
+  Numbered placeholder            270/6205   4.4% |        13.8%         0.0%         3.3%        14.9%         0.0% |      308/308       27/214          0/0 |   98/240  40.8% (34.8- 47.1) 177/240  73.8%
+  Numbered + derived              270/6205   4.4% |        13.8%         0.0%         3.3%        14.9%         0.0% |        0/308       27/214          0/0 |   98/240  40.8% (34.8- 47.1)  98/240  40.8%
+  Pseudonym (trace key)           270/6205   4.4% |        13.8%         0.0%         3.3%        14.9%         0.0% |      308/308       27/214          0/0 |   98/240  40.8% (34.8- 47.1) 177/240  73.8%
+  [ORIGINAL renderer]
+  view                         readable PII (all) |         name        email        phone      address          cid |  phone_last4   first_name  email_local |      traces exposed (95% CI)  incl. partial
+  Full                           6205/6205 100.0% |       100.0%       100.0%       100.0%       100.0%       100.0% |      308/308      214/214          0/0 |  240/240 100.0% (98.4-100.0) 240/240 100.0%
+  Typed placeholder               341/6205   5.5% |        13.8%         0.0%         3.3%        22.9%         0.0% |      308/308       27/214          0/0 |  114/240  47.5% (41.3- 53.8) 181/240  75.4%
+  Numbered placeholder            341/6205   5.5% |        13.8%         0.0%         3.3%        22.9%         0.0% |      308/308       27/214          0/0 |  114/240  47.5% (41.3- 53.8) 181/240  75.4%
+  Numbered + derived              341/6205   5.5% |        13.8%         0.0%         3.3%        22.9%         0.0% |        0/308       27/214          0/0 |  114/240  47.5% (41.3- 53.8) 114/240  47.5%
+  Pseudonym (trace key)           341/6205   5.5% |        13.8%         0.0%         3.3%        22.9%         0.0% |      308/308       27/214          0/0 |  114/240  47.5% (41.3- 53.8) 181/240  75.4%
+
+==================================================================================================================================
+LINKAGE on the natural episode corpora (fixed renderer). A true link = two episodes written in by the same user (uid).
+  'P(any)' counts a predicted link as correct also when the two episodes share ANY account (writer or candidate / relative).
+  U  canonicalizing attacker: sim.py's rare-feature attacker (whole field values and word bigrams, 2 <= df <= hi) on the union of the
+     features of the view as stored, with every token index renumbered by first appearance, with indices dropped, and with derived
+     tokens replaced by their entity tokens. It parses <T_k.lastN>, <T_k.local> and multi-entity tokens <A_i.lastN|A_j.lastN>.
+     Cutoffs: label-free hi* (linkage_v2's rule), 'busiest' = the busiest writer's episode count (ground truth, the paper's rule),
+     best F1 over the grid (chosen with labels).
+  SCHEMA-id / SCHEMA-rec and ORACLE-any: linkage_v3.py's attackers (same customer_id / same record field in a lookup result as rendered;
+     any pair sharing a readable planted full identifier of the inventory above). No cutoff.
+
+held-out (930 v4 episodes): 930 episodes, 356 distinct writers, 1091 same-writer pairs of 431985 (chance 0.253%); pairs sharing any account 7602; busiest writer 9 episodes
+  view                   attacker           hi      P      R     F1  P(any)   pairs    tp
+  Full                   U label-free       12    5.4   99.1   10.2    35.7   20074  1081
+  Full                   U busiest           9    7.1   99.1   13.3    41.5   15220  1081
+  Full                   U best F1           3   25.8   56.7   35.5    34.1    2401   619
+  Full                   SCHEMA-id           -   18.3   96.3   30.8   100.0    5734  1051
+  Full                   SCHEMA-rec          -   17.6   96.3   29.7    95.9    5977  1051
+  Full                   ORACLE-any          -   14.2  100.0   24.9    96.7    7672  1091
+  Typed placeholder      U label-free        9    6.0   45.8   10.6    12.7    8376   500
+  Typed placeholder      U busiest           9    6.0   45.8   10.6    12.7    8376   500
+  Typed placeholder      U best F1           3   16.9   28.0   21.1    19.9    1815   306
+  Typed placeholder      SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Typed placeholder      SCHEMA-rec          -   27.0   22.5   24.5    94.8     906   245
+  Typed placeholder      ORACLE-any          -   27.7   23.2   25.2    94.9     914   253
+  Numbered placeholder   U label-free        9    5.8   45.8   10.4    12.4    8549   500
+  Numbered placeholder   U busiest           9    5.8   45.8   10.4    12.4    8549   500
+  Numbered placeholder   U best F1           3   16.6   28.0   20.8    19.7    1848   306
+  Numbered placeholder   SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Numbered placeholder   SCHEMA-rec          -   27.0   22.5   24.5    94.8     906   245
+  Numbered placeholder   ORACLE-any          -   27.7   23.2   25.2    94.9     914   253
+  Numbered + derived     U label-free        9    3.1   24.4    5.6     9.8    8488   266
+  Numbered + derived     U busiest           9    3.1   24.4    5.6     9.8    8488   266
+  Numbered + derived     U best F1           5    4.5   16.4    7.0    11.1    3999   179
+  Numbered + derived     SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Numbered + derived     SCHEMA-rec          -   27.0   22.5   24.5    94.8     906   245
+  Numbered + derived     ORACLE-any          -   27.7   23.2   25.2    94.9     914   253
+                         features containing a derived token that occur in >= 2 episodes: 164; with df <= busiest (9): 112; examples [('b:<phone_1.last4> <id_2>', 2), ('b:<phone_2.last4> <id_2>', 2), ('b:<phone_2.last4> and', 2), ('b:<phone_2.last4> matching', 2)]
+  Pseudonym (trace key)  U label-free        9    5.8   45.8   10.4    12.4    8554   500
+  Pseudonym (trace key)  U busiest           9    5.8   45.8   10.4    12.4    8554   500
+  Pseudonym (trace key)  U best F1           3   16.6   28.0   20.8    19.7    1848   306
+  Pseudonym (trace key)  SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Pseudonym (trace key)  SCHEMA-rec          -   27.0   22.5   24.5    94.8     906   245
+  Pseudonym (trace key)  ORACLE-any          -   27.7   23.2   25.2    94.9     914   253
+  Numbered + derived versus Numbered placeholder, same attacker and cutoff rule (links predicted in one view and not the other):
+    U label-free     only in derived: 198 pairs (0 true); only in numbered: 259 pairs (234 true)
+    U busiest        only in derived: 198 pairs (0 true); only in numbered: 259 pairs (234 true)
+    U best F1        only in derived: 2366 pairs (77 true); only in numbered: 215 pairs (204 true)
+    SCHEMA-id        only in derived: 0 pairs (0 true); only in numbered: 0 pairs (0 true)
+    SCHEMA-rec       only in derived: 0 pairs (0 true); only in numbered: 0 pairs (0 true)
+    ORACLE-any       only in derived: 0 pairs (0 true); only in numbered: 0 pairs (0 true)
+    U at the SAME cutoff hi in both views (pairs only in derived / of which true | only in numbered / of which true):
+      hi=2: 18/1 | 119/116; hi=3: 44/1 | 229/218; hi=4: 82/0 | 261/247; hi=5: 88/0 | 259/245; hi=6: 87/0 | 247/233; hi=8: 167/0 | 259/234; hi=10: 179/0 | 256/233; hi=12: 297/0 | 256/232; hi=16: 793/0 | 252/230; hi=24: 1166/0 | 244/223; hi=32: 1029/0 | 236/215; hi=64: 6549/0 | 205/187; hi=128: 7263/0 | 158/144
+
+pooled (all 1,608 natural episodes): 1608 episodes, 392 distinct writers, 3214 same-writer pairs of 1292028 (chance 0.249%); pairs sharing any account 19588; busiest writer 13 episodes
+  view                   attacker           hi      P      R     F1  P(any)   pairs    tp
+  Full                   U label-free       10   10.4   98.1   18.9    36.2   30204  3153
+  Full                   U busiest          13    7.2   99.2   13.5    37.1   44128  3188
+  Full                   U best F1           5   24.8   68.1   36.3    30.6    8848  2190
+  Full                   SCHEMA-id           -   23.3   96.9   37.6    99.5   13337  3113
+  Full                   SCHEMA-rec          -   22.1   96.9   35.9    94.1   14105  3113
+  Full                   ORACLE-any          -   16.0  100.0   27.5    95.2   20132  3214
+  Typed placeholder      U label-free       13    5.1   43.1    9.2    10.6   26921  1385
+  Typed placeholder      U busiest          13    5.1   43.1    9.2    10.6   26921  1385
+  Typed placeholder      U best F1           5   13.5   28.1   18.3    16.5    6683   904
+  Typed placeholder      SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Typed placeholder      SCHEMA-rec          -   32.6   21.5   25.9    93.0    2118   691
+  Typed placeholder      ORACLE-any          -   32.9   22.2   26.5    92.4    2167   712
+  Numbered placeholder   U label-free        5   13.2   28.2   18.0    16.2    6850   905
+  Numbered placeholder   U busiest          13    5.0   43.1    9.0    10.3   27545  1385
+  Numbered placeholder   U best F1           5   13.2   28.2   18.0    16.2    6850   905
+  Numbered placeholder   SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Numbered placeholder   SCHEMA-rec          -   32.6   21.5   25.9    93.0    2118   691
+  Numbered placeholder   ORACLE-any          -   32.9   22.2   26.5    92.4    2167   712
+  Numbered + derived     U label-free        5    4.1    8.1    5.4     7.2    6377   259
+  Numbered + derived     U busiest          13    2.8   23.8    5.0     8.2   27506   766
+  Numbered + derived     U best F1           8    4.3   19.2    7.0     9.6   14356   616
+  Numbered + derived     SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Numbered + derived     SCHEMA-rec          -   32.6   21.5   25.9    93.0    2118   691
+  Numbered + derived     ORACLE-any          -   32.9   22.2   26.5    92.4    2167   712
+                         features containing a derived token that occur in >= 2 episodes: 239; with df <= busiest (13): 178; examples [("v:hi, this is <name>. please change my shipping address to <address>. my phone ends in <phone.last4>. (i'm writing from my new address <email>; my account is still under my old one, <email>.)", 2), ("v:hi, this is <name_1>. please change my shipping address to <address_1>. my phone ends in <phone_1.last4>. (i'm writing from my new address <email_1>; my account is still under my old one, <email_2>.)", 2), ('b:<phone_1.last4> failed.', 2), ('b:<phone.last4> failed.', 2)]
+  Pseudonym (trace key)  U label-free        5   13.2   28.2   18.0    16.2    6850   905
+  Pseudonym (trace key)  U busiest          13    5.0   43.1    9.0    10.3   27567  1385
+  Pseudonym (trace key)  U best F1           5   13.2   28.2   18.0    16.2    6850   905
+  Pseudonym (trace key)  SCHEMA-id           -    n/a    0.0    0.0     n/a       0     0
+  Pseudonym (trace key)  SCHEMA-rec          -   32.6   21.5   25.9    93.0    2118   691
+  Pseudonym (trace key)  ORACLE-any          -   32.9   22.2   26.5    92.4    2167   712
+  Numbered + derived versus Numbered placeholder, same attacker and cutoff rule (links predicted in one view and not the other):
+    U label-free     only in derived: 199 pairs (0 true); only in numbered: 672 pairs (646 true)
+    U busiest        only in derived: 630 pairs (0 true); only in numbered: 669 pairs (619 true)
+    U best F1        only in derived: 8104 pairs (284 true); only in numbered: 598 pairs (573 true)
+    SCHEMA-id        only in derived: 0 pairs (0 true); only in numbered: 0 pairs (0 true)
+    SCHEMA-rec       only in derived: 0 pairs (0 true); only in numbered: 0 pairs (0 true)
+    ORACLE-any       only in derived: 0 pairs (0 true); only in numbered: 0 pairs (0 true)
+    U at the SAME cutoff hi in both views (pairs only in derived / of which true | only in numbered / of which true):
+      hi=2: 28/1 | 184/177; hi=3: 56/1 | 412/393; hi=4: 132/0 | 599/568; hi=5: 199/0 | 672/646; hi=6: 212/0 | 679/654; hi=8: 266/0 | 671/627; hi=10: 378/0 | 681/623; hi=12: 567/0 | 671/620; hi=16: 807/0 | 665/617; hi=24: 1347/0 | 647/606; hi=32: 2542/0 | 631/592; hi=64: 5271/0 | 591/555; hi=128: 7185/0 | 479/447
+

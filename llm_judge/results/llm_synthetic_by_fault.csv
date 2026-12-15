@@ -1,0 +1,8 @@
+fault,Full,Typed placeholder,Numbered placeholder,Field hash (trace key),Metadata only,n
+tool_error,10,10,10,10,10,10
+loop,10,10,10,10,10,10
+skipped_check,10,10,10,10,10,10
+wrong_amount,10,10,10,10,0,10
+ignored_tool_output,10,10,10,10,0,10
+wrong_entity,10,1,10,10,0,10
+wrong_recipient,10,1,10,8,0,10

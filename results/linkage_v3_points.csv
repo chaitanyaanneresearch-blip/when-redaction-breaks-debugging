@@ -1,0 +1,129 @@
+detector,view,attacker,hi,true_pairs,predicted_pairs,true_positive_pairs,precision,recall,f1
+none,Full,ORACLE-own,,5340,9756,5340,54.74,100.0,70.75
+none,Full,ORACLE-any,,5340,26961,5340,19.81,100.0,33.06
+none,Full,SCHEMA-id,,5340,5340,5340,100.0,100.0,100.0
+none,Full,SCHEMA-rec,,5340,9756,5340,54.74,100.0,70.75
+none,Full,SCHEMA-rec<=10,,5340,8346,5340,63.98,100.0,78.04
+none,Full,U label-free,15,5340,29351,5340,18.19,100.0,30.79
+none,Full,U paper cutoff,10,5340,25655,5340,20.81,100.0,34.46
+none,Full,U best F1,4,5340,6490,3635,56.01,68.07,61.45
+Simulated detector (sim.py),Typed placeholder,ORACLE-own,,5340,2243,1585,70.66,29.68,41.8
+Simulated detector (sim.py),Typed placeholder,ORACLE-any,,5340,2259,1585,70.16,29.68,41.72
+Simulated detector (sim.py),Typed placeholder,SCHEMA-id,,5340,0,0,,0.0,0.0
+Simulated detector (sim.py),Typed placeholder,SCHEMA-rec,,5340,2233,1575,70.53,29.49,41.6
+Simulated detector (sim.py),Typed placeholder,SCHEMA-rec<=10,,5340,1791,1440,80.4,26.97,40.39
+Simulated detector (sim.py),Typed placeholder,U label-free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Typed placeholder,U paper cutoff,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Typed placeholder,U best F1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Numbered placeholder,ORACLE-own,,5340,2243,1585,70.66,29.68,41.8
+Simulated detector (sim.py),Numbered placeholder,ORACLE-any,,5340,2259,1585,70.16,29.68,41.72
+Simulated detector (sim.py),Numbered placeholder,SCHEMA-id,,5340,0,0,,0.0,0.0
+Simulated detector (sim.py),Numbered placeholder,SCHEMA-rec,,5340,2233,1575,70.53,29.49,41.6
+Simulated detector (sim.py),Numbered placeholder,SCHEMA-rec<=10,,5340,1791,1440,80.4,26.97,40.39
+Simulated detector (sim.py),Numbered placeholder,U label-free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Numbered placeholder,U paper cutoff,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Numbered placeholder,U best F1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Per-trace pseudonym,ORACLE-own,,5340,2243,1585,70.66,29.68,41.8
+Simulated detector (sim.py),Per-trace pseudonym,ORACLE-any,,5340,2259,1585,70.16,29.68,41.72
+Simulated detector (sim.py),Per-trace pseudonym,SCHEMA-id,,5340,0,0,,0.0,0.0
+Simulated detector (sim.py),Per-trace pseudonym,SCHEMA-rec,,5340,2233,1575,70.53,29.49,41.6
+Simulated detector (sim.py),Per-trace pseudonym,SCHEMA-rec<=10,,5340,1791,1440,80.4,26.97,40.39
+Simulated detector (sim.py),Per-trace pseudonym,U label-free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Per-trace pseudonym,U paper cutoff,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Per-trace pseudonym,U best F1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Global-key pseudonym,ORACLE-own,,5340,2243,1585,70.66,29.68,41.8
+Simulated detector (sim.py),Global-key pseudonym,ORACLE-any,,5340,2259,1585,70.16,29.68,41.72
+Simulated detector (sim.py),Global-key pseudonym,SCHEMA-id,,5340,5308,5308,100.0,99.4,99.7
+Simulated detector (sim.py),Global-key pseudonym,SCHEMA-rec,,5340,9756,5340,54.74,100.0,70.75
+Simulated detector (sim.py),Global-key pseudonym,SCHEMA-rec<=10,,5340,8346,5340,63.98,100.0,78.04
+Simulated detector (sim.py),Global-key pseudonym,U label-free,15,5340,30209,5340,17.68,100.0,30.04
+Simulated detector (sim.py),Global-key pseudonym,U paper cutoff,10,5340,26360,5340,20.26,100.0,33.69
+Simulated detector (sim.py),Global-key pseudonym,U best F1,4,5340,7785,4044,51.95,75.73,61.62
+Presidio stock,Typed placeholder,ORACLE-own,,5340,5276,5276,100.0,98.8,99.4
+Presidio stock,Typed placeholder,ORACLE-any,,5340,21846,5277,24.16,98.82,38.82
+Presidio stock,Typed placeholder,SCHEMA-id,,5340,5104,5104,100.0,95.58,97.74
+Presidio stock,Typed placeholder,SCHEMA-rec,,5340,6721,5340,79.45,100.0,88.55
+Presidio stock,Typed placeholder,SCHEMA-rec<=10,,5340,5411,5340,98.69,100.0,99.34
+Presidio stock,Typed placeholder,U label-free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Typed placeholder,U paper cutoff,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Typed placeholder,U best F1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Numbered placeholder,ORACLE-own,,5340,5276,5276,100.0,98.8,99.4
+Presidio stock,Numbered placeholder,ORACLE-any,,5340,21846,5277,24.16,98.82,38.82
+Presidio stock,Numbered placeholder,SCHEMA-id,,5340,5104,5104,100.0,95.58,97.74
+Presidio stock,Numbered placeholder,SCHEMA-rec,,5340,6721,5340,79.45,100.0,88.55
+Presidio stock,Numbered placeholder,SCHEMA-rec<=10,,5340,5411,5340,98.69,100.0,99.34
+Presidio stock,Numbered placeholder,U label-free,13,5340,25932,5340,20.59,100.0,34.15
+Presidio stock,Numbered placeholder,U paper cutoff,10,5340,22875,5340,23.34,100.0,37.85
+Presidio stock,Numbered placeholder,U best F1,5,5340,8498,4349,51.18,81.44,62.86
+Presidio stock,Per-trace pseudonym,ORACLE-own,,5340,5276,5276,100.0,98.8,99.4
+Presidio stock,Per-trace pseudonym,ORACLE-any,,5340,21846,5277,24.16,98.82,38.82
+Presidio stock,Per-trace pseudonym,SCHEMA-id,,5340,5104,5104,100.0,95.58,97.74
+Presidio stock,Per-trace pseudonym,SCHEMA-rec,,5340,5276,5276,100.0,98.8,99.4
+Presidio stock,Per-trace pseudonym,SCHEMA-rec<=10,,5340,5276,5276,100.0,98.8,99.4
+Presidio stock,Per-trace pseudonym,U label-free,13,5340,25932,5340,20.59,100.0,34.15
+Presidio stock,Per-trace pseudonym,U paper cutoff,10,5340,22875,5340,23.34,100.0,37.85
+Presidio stock,Per-trace pseudonym,U best F1,5,5340,8498,4349,51.18,81.44,62.86
+Presidio stock,Global-key pseudonym,ORACLE-own,,5340,5276,5276,100.0,98.8,99.4
+Presidio stock,Global-key pseudonym,ORACLE-any,,5340,21846,5277,24.16,98.82,38.82
+Presidio stock,Global-key pseudonym,SCHEMA-id,,5340,5303,5303,100.0,99.31,99.65
+Presidio stock,Global-key pseudonym,SCHEMA-rec,,5340,9721,5340,54.93,100.0,70.91
+Presidio stock,Global-key pseudonym,SCHEMA-rec<=10,,5340,8311,5340,64.25,100.0,78.24
+Presidio stock,Global-key pseudonym,U label-free,13,5340,35486,5340,15.05,100.0,26.16
+Presidio stock,Global-key pseudonym,U paper cutoff,10,5340,30306,5340,17.62,100.0,29.96
+Presidio stock,Global-key pseudonym,U best F1,4,5340,7947,3918,49.3,73.37,58.97
+Presidio + customer-id pattern,Typed placeholder,ORACLE-own,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Typed placeholder,ORACLE-any,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Typed placeholder,SCHEMA-id,,5340,0,0,,0.0,0.0
+Presidio + customer-id pattern,Typed placeholder,SCHEMA-rec,,5340,6704,5323,79.4,99.68,88.39
+Presidio + customer-id pattern,Typed placeholder,SCHEMA-rec<=10,,5340,5341,5270,98.67,98.69,98.68
+Presidio + customer-id pattern,Typed placeholder,U label-free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Typed placeholder,U paper cutoff,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Typed placeholder,U best F1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Numbered placeholder,ORACLE-own,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Numbered placeholder,ORACLE-any,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Numbered placeholder,SCHEMA-id,,5340,0,0,,0.0,0.0
+Presidio + customer-id pattern,Numbered placeholder,SCHEMA-rec,,5340,6704,5323,79.4,99.68,88.39
+Presidio + customer-id pattern,Numbered placeholder,SCHEMA-rec<=10,,5340,5341,5270,98.67,98.69,98.68
+Presidio + customer-id pattern,Numbered placeholder,U label-free,9,5340,7193,5250,72.99,98.31,83.78
+Presidio + customer-id pattern,Numbered placeholder,U paper cutoff,10,5340,7834,5292,67.55,99.1,80.34
+Presidio + customer-id pattern,Numbered placeholder,U best F1,8,5340,6818,5199,76.25,97.36,85.52
+Presidio + customer-id pattern,Per-trace pseudonym,ORACLE-own,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Per-trace pseudonym,ORACLE-any,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Per-trace pseudonym,SCHEMA-id,,5340,0,0,,0.0,0.0
+Presidio + customer-id pattern,Per-trace pseudonym,SCHEMA-rec,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Per-trace pseudonym,SCHEMA-rec<=10,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Per-trace pseudonym,U label-free,9,5340,7193,5250,72.99,98.31,83.78
+Presidio + customer-id pattern,Per-trace pseudonym,U paper cutoff,10,5340,7834,5292,67.55,99.1,80.34
+Presidio + customer-id pattern,Per-trace pseudonym,U best F1,8,5340,6818,5199,76.25,97.36,85.52
+Presidio + customer-id pattern,Global-key pseudonym,ORACLE-own,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Global-key pseudonym,ORACLE-any,,5340,2781,2781,100.0,52.08,68.49
+Presidio + customer-id pattern,Global-key pseudonym,SCHEMA-id,,5340,5340,5340,100.0,100.0,100.0
+Presidio + customer-id pattern,Global-key pseudonym,SCHEMA-rec,,5340,9721,5340,54.93,100.0,70.91
+Presidio + customer-id pattern,Global-key pseudonym,SCHEMA-rec<=10,,5340,8311,5340,64.25,100.0,78.24
+Presidio + customer-id pattern,Global-key pseudonym,U label-free,13,5340,35470,5340,15.05,100.0,26.17
+Presidio + customer-id pattern,Global-key pseudonym,U paper cutoff,10,5340,30160,5340,17.71,100.0,30.08
+Presidio + customer-id pattern,Global-key pseudonym,U best F1,4,5340,7927,3917,49.41,73.35,59.05
+none,Field hash (trace key),ORACLE-own,,5340,0,0,,0.0,0.0
+none,Field hash (trace key),ORACLE-any,,5340,0,0,,0.0,0.0
+none,Field hash (trace key),SCHEMA-id,,5340,0,0,,0.0,0.0
+none,Field hash (trace key),SCHEMA-rec,,5340,0,0,,0.0,0.0
+none,Field hash (trace key),SCHEMA-rec<=10,,5340,0,0,,0.0,0.0
+none,Field hash (trace key),U label-free,2,5340,0,0,,0.0,0.0
+none,Field hash (trace key),U paper cutoff,10,5340,0,0,,0.0,0.0
+none,Field hash (trace key),U best F1,2,5340,0,0,,0.0,0.0
+none,Field hash (global key),ORACLE-own,,5340,0,0,,0.0,0.0
+none,Field hash (global key),ORACLE-any,,5340,0,0,,0.0,0.0
+none,Field hash (global key),SCHEMA-id,,5340,5340,5340,100.0,100.0,100.0
+none,Field hash (global key),SCHEMA-rec,,5340,9756,5340,54.74,100.0,70.75
+none,Field hash (global key),SCHEMA-rec<=10,,5340,8346,5340,63.98,100.0,78.04
+none,Field hash (global key),U label-free,13,5340,27109,5340,19.7,100.0,32.91
+none,Field hash (global key),U paper cutoff,10,5340,24779,5340,21.55,100.0,35.46
+none,Field hash (global key),U best F1,5,5340,8561,3832,44.76,71.76,55.13
+none,Metadata only,ORACLE-own,,5340,0,0,,0.0,0.0
+none,Metadata only,ORACLE-any,,5340,0,0,,0.0,0.0
+none,Metadata only,SCHEMA-id,,5340,0,0,,0.0,0.0
+none,Metadata only,SCHEMA-rec,,5340,0,0,,0.0,0.0
+none,Metadata only,SCHEMA-rec<=10,,5340,0,0,,0.0,0.0
+none,Metadata only,U label-free,2,5340,0,0,,0.0,0.0
+none,Metadata only,U paper cutoff,10,5340,0,0,,0.0,0.0
+none,Metadata only,U best F1,2,5340,0,0,,0.0,0.0

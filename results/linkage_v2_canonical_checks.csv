@@ -1,0 +1,4 @@
+detector,c1_pseudo_eq_numbered,c1_global_eq_numbered,c1_numbered_unchanged,c2_numbered_eq_typed,c2_pseudo_eq_typed,c2_global_eq_typed
+Simulated detector (sim.py),4000,4000,4000,4000,4000,4000
+Presidio stock,4000,4000,4000,4000,4000,4000
+Presidio + customer-id pattern,4000,4000,4000,4000,4000,4000

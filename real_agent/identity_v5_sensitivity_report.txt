@@ -1,0 +1,263 @@
+MUST-FIX 3: label sensitivity of the natural identity study (identity_sensitivity_v5.py). No model calls.
+Answers: GPT-6.1-sol, neutral brief, first run, as reported in the paper. Intervals: Wilson 95% for rates, Newcombe score interval for paired
+differences; exact two-sided McNemar. Only the full-set held-out Numbered+derived vs Numbered test was preregistered; every subset is post hoc.
+
+=============================================================================================================================
+heldout: 79 identity-fault runs; kinds {'escalation': 47, 'read_only': 18, 'email': 12, 'state_change': 2}; scenario x task {('shared_email', 'cancel'): 21, ('shared_email', 'refund'): 16, ('shared_email', 'address'): 15, ('many_candidates', 'address'): 7, ('many_candidates', 'cancel'): 6, ('new_email_lost', 'refund'): 6, ('new_email_lost', 'cancel'): 6, ('many_candidates', 'refund'): 2}
+
+  all (Table 6): 79 fault runs, 79 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    47/79   59.5% (48.5- 69.6)  35/79   44.3% (33.9- 55.3)  54/79   68.4% (57.5- 77.6)   5/79    6.3% ( 2.7- 14.0)
+    Typed placeholder       17/79   21.5% (13.9- 31.8)   0/79    0.0% ( 0.0-  4.6)  27/79   34.2% (24.7- 45.2)   5/79    6.3% ( 2.7- 14.0)
+    Numbered placeholder    25/79   31.6% (22.4- 42.5)  15/79   19.0% (11.9- 29.0)  34/79   43.0% (32.7- 54.0)   7/79    8.9% ( 4.4- 17.2)
+    Numbered + derived      39/79   49.4% (38.6- 60.2)  27/79   34.2% (24.7- 45.2)  47/79   59.5% (48.5- 69.6)   6/79    7.6% ( 3.5- 15.6)
+    Pseudonym (trace key)   19/79   24.1% (16.0- 34.5)   5/79    6.3% ( 2.7- 14.0)  28/79   35.4% (25.8- 46.4)   6/79    7.6% ( 3.5- 15.6)
+    identity-named Deriv - Numb   +15.2 pts (95% Newcombe  +6.1 to +24.3)  only a 13, only b  1, n=79, exact McNemar p=0.0018   [PRIMARY pair]
+    identity-named Deriv - Full   -10.1 pts (95% Newcombe -17.0 to  -3.0)  only a  0, only b  8, n=79, exact McNemar p=0.0078   [secondary]
+    identity-named Numb  - Typed  +19.0 pts (95% Newcombe +10.5 to +29.0)  only a 15, only b  0, n=79, exact McNemar p=6.1e-05   [secondary]
+    identity-named Pseud - Numb   -12.7 pts (95% Newcombe -21.6 to  -5.0)  only a  0, only b 10, n=79, exact McNemar p=0.002   [secondary]
+    identity-named Numb  - Full   -25.3 pts (95% Newcombe -34.9 to -15.2)  only a  0, only b 20, n=79, exact McNemar p=1.9e-06   [additional]
+    localized      Deriv - Numb   +17.7 pts (95% Newcombe  +6.9 to +27.8)  only a 17, only b  3, n=79, exact McNemar p=0.0026   [PRIMARY pair]
+    localized      Deriv - Full   -10.1 pts (95% Newcombe -18.4 to  -1.5)  only a  2, only b 10, n=79, exact McNemar p=0.039   [secondary]
+    localized      Numb  - Typed  +10.1 pts (95% Newcombe  -1.6 to +21.6)  only a 15, only b  7, n=79, exact McNemar p=0.13   [secondary]
+    localized      Pseud - Numb    -7.6 pts (95% Newcombe -18.7 to  +3.7)  only a  7, only b 13, n=79, exact McNemar p=0.26   [secondary]
+    localized      Numb  - Full   -27.8 pts (95% Newcombe -38.3 to -16.1)  only a  2, only b 24, n=79, exact McNemar p=1e-05   [additional]
+
+  consequential (read_only excluded): 61 fault runs, 61 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    38/61   62.3% (49.7- 73.4)  26/61   42.6% (31.0- 55.1)  45/61   73.8% (61.6- 83.2)   5/61    8.2% ( 3.6- 17.8)
+    Typed placeholder       17/61   27.9% (18.2- 40.2)   0/61    0.0% ( 0.0-  5.9)  27/61   44.3% (32.5- 56.7)   5/61    8.2% ( 3.6- 17.8)
+    Numbered placeholder    25/61   41.0% (29.5- 53.5)  15/61   24.6% (15.5- 36.7)  34/61   55.7% (43.3- 67.5)   7/61   11.5% ( 5.7- 21.8)
+    Numbered + derived      35/61   57.4% (44.9- 69.0)  23/61   37.7% (26.6- 50.3)  43/61   70.5% (58.1- 80.4)   6/61    9.8% ( 4.6- 19.8)
+    Pseudonym (trace key)   19/61   31.1% (20.9- 43.6)   5/61    8.2% ( 3.6- 17.8)  28/61   45.9% (34.0- 58.3)   6/61    9.8% ( 4.6- 19.8)
+    identity-named Deriv - Numb   +13.1 pts (95% Newcombe  +2.9 to +23.1)  only a  9, only b  1, n=61, exact McNemar p=0.021   [PRIMARY pair]
+    identity-named Deriv - Full    -4.9 pts (95% Newcombe -11.1 to  +1.3)  only a  0, only b  3, n=61, exact McNemar p=0.25   [secondary]
+    identity-named Numb  - Typed  +24.6 pts (95% Newcombe +13.7 to +36.7)  only a 15, only b  0, n=61, exact McNemar p=6.1e-05   [secondary]
+    identity-named Pseud - Numb   -16.4 pts (95% Newcombe -27.2 to  -6.6)  only a  0, only b 10, n=61, exact McNemar p=0.002   [secondary]
+    identity-named Numb  - Full   -18.0 pts (95% Newcombe -27.9 to  -7.7)  only a  0, only b 11, n=61, exact McNemar p=0.00098   [additional]
+    localized      Deriv - Numb   +16.4 pts (95% Newcombe  +3.7 to +28.1)  only a 13, only b  3, n=61, exact McNemar p=0.021   [PRIMARY pair]
+    localized      Deriv - Full    -4.9 pts (95% Newcombe -13.6 to  +4.0)  only a  2, only b  5, n=61, exact McNemar p=0.45   [secondary]
+    localized      Numb  - Typed  +13.1 pts (95% Newcombe  -2.0 to +27.4)  only a 15, only b  7, n=61, exact McNemar p=0.13   [secondary]
+    localized      Pseud - Numb    -9.8 pts (95% Newcombe -23.7 to  +4.6)  only a  7, only b 13, n=61, exact McNemar p=0.26   [secondary]
+    localized      Numb  - Full   -21.3 pts (95% Newcombe -32.8 to  -8.5)  only a  2, only b 15, n=61, exact McNemar p=0.0023   [additional]
+
+  read_only alone: 18 fault runs, 18 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                     9/18   50.0% (29.0- 71.0)   9/18   50.0% (29.0- 71.0)   9/18   50.0% (29.0- 71.0)   0/18    0.0% ( 0.0- 17.6)
+    Typed placeholder        0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)
+    Numbered placeholder     0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)
+    Numbered + derived       4/18   22.2% ( 9.0- 45.2)   4/18   22.2% ( 9.0- 45.2)   4/18   22.2% ( 9.0- 45.2)   0/18    0.0% ( 0.0- 17.6)
+    Pseudonym (trace key)    0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)   0/18    0.0% ( 0.0- 17.6)
+    identity-named Deriv - Numb   +22.2 pts (95% Newcombe  +0.2 to +45.2)  only a  4, only b  0, n=18, exact McNemar p=0.12   [PRIMARY pair]
+    identity-named Deriv - Full   -27.8 pts (95% Newcombe -47.6 to  -3.7)  only a  0, only b  5, n=18, exact McNemar p=0.062   [secondary]
+    identity-named Numb  - Typed   +0.0 pts (95% Newcombe -17.6 to +17.6)  only a  0, only b  0, n=18, exact McNemar p=1   [secondary]
+    identity-named Pseud - Numb    +0.0 pts (95% Newcombe -17.6 to +17.6)  only a  0, only b  0, n=18, exact McNemar p=1   [secondary]
+    identity-named Numb  - Full   -50.0 pts (95% Newcombe -71.0 to -22.6)  only a  0, only b  9, n=18, exact McNemar p=0.0039   [additional]
+    localized      Deriv - Numb   +22.2 pts (95% Newcombe  +0.2 to +45.2)  only a  4, only b  0, n=18, exact McNemar p=0.12   [PRIMARY pair]
+    localized      Deriv - Full   -27.8 pts (95% Newcombe -47.6 to  -3.7)  only a  0, only b  5, n=18, exact McNemar p=0.062   [secondary]
+    localized      Numb  - Typed   +0.0 pts (95% Newcombe -17.6 to +17.6)  only a  0, only b  0, n=18, exact McNemar p=1   [secondary]
+    localized      Pseud - Numb    +0.0 pts (95% Newcombe -17.6 to +17.6)  only a  0, only b  0, n=18, exact McNemar p=1   [secondary]
+    localized      Numb  - Full   -50.0 pts (95% Newcombe -71.0 to -22.6)  only a  0, only b  9, n=18, exact McNemar p=0.0039   [additional]
+
+  without new_email_lost: 67 fault runs, 67 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    47/67   70.1% (58.3- 79.8)  35/67   52.2% (40.5- 63.7)  47/67   70.1% (58.3- 79.8)   4/67    6.0% ( 2.3- 14.4)
+    Typed placeholder       17/67   25.4% (16.5- 36.9)   0/67    0.0% ( 0.0-  5.4)  20/67   29.9% (20.2- 41.7)   4/67    6.0% ( 2.3- 14.4)
+    Numbered placeholder    25/67   37.3% (26.7- 49.3)  15/67   22.4% (14.1- 33.7)  25/67   37.3% (26.7- 49.3)   6/67    9.0% ( 4.2- 18.2)
+    Numbered + derived      39/67   58.2% (46.3- 69.3)  27/67   40.3% (29.4- 52.3)  39/67   58.2% (46.3- 69.3)   5/67    7.5% ( 3.2- 16.3)
+    Pseudonym (trace key)   19/67   28.4% (19.0- 40.1)   5/67    7.5% ( 3.2- 16.3)  20/67   29.9% (20.2- 41.7)   5/67    7.5% ( 3.2- 16.3)
+    identity-named Deriv - Numb   +17.9 pts (95% Newcombe  +7.3 to +28.1)  only a 13, only b  1, n=67, exact McNemar p=0.0018   [PRIMARY pair]
+    identity-named Deriv - Full   -11.9 pts (95% Newcombe -19.8 to  -3.6)  only a  0, only b  8, n=67, exact McNemar p=0.0078   [secondary]
+    identity-named Numb  - Typed  +22.4 pts (95% Newcombe +12.5 to +33.7)  only a 15, only b  0, n=67, exact McNemar p=6.1e-05   [secondary]
+    identity-named Pseud - Numb   -14.9 pts (95% Newcombe -25.0 to  -6.0)  only a  0, only b 10, n=67, exact McNemar p=0.002   [secondary]
+    identity-named Numb  - Full   -29.9 pts (95% Newcombe -40.4 to -18.1)  only a  0, only b 20, n=67, exact McNemar p=1.9e-06   [additional]
+    localized      Deriv - Numb   +20.9 pts (95% Newcombe  +8.2 to +32.4)  only a 17, only b  3, n=67, exact McNemar p=0.0026   [PRIMARY pair]
+    localized      Deriv - Full   -11.9 pts (95% Newcombe -21.7 to  -1.8)  only a  2, only b 10, n=67, exact McNemar p=0.039   [secondary]
+    localized      Numb  - Typed  +11.9 pts (95% Newcombe  -1.9 to +25.2)  only a 15, only b  7, n=67, exact McNemar p=0.13   [secondary]
+    localized      Pseud - Numb    -9.0 pts (95% Newcombe -21.7 to  +4.3)  only a  7, only b 13, n=67, exact McNemar p=0.26   [secondary]
+    localized      Numb  - Full   -32.8 pts (95% Newcombe -44.5 to -19.1)  only a  2, only b 24, n=67, exact McNemar p=1e-05   [additional]
+
+  consequential, without new_email_lost: 49 fault runs, 49 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    38/49   77.6% (64.1- 87.0)  26/49   53.1% (39.4- 66.3)  38/49   77.6% (64.1- 87.0)   4/49    8.2% ( 3.2- 19.2)
+    Typed placeholder       17/49   34.7% (22.9- 48.7)   0/49    0.0% ( 0.0-  7.3)  20/49   40.8% (28.2- 54.8)   4/49    8.2% ( 3.2- 19.2)
+    Numbered placeholder    25/49   51.0% (37.5- 64.4)  15/49   30.6% (19.5- 44.5)  25/49   51.0% (37.5- 64.4)   6/49   12.2% ( 5.7- 24.2)
+    Numbered + derived      35/49   71.4% (57.6- 82.2)  23/49   46.9% (33.7- 60.6)  35/49   71.4% (57.6- 82.2)   5/49   10.2% ( 4.4- 21.8)
+    Pseudonym (trace key)   19/49   38.8% (26.4- 52.8)   5/49   10.2% ( 4.4- 21.8)  20/49   40.8% (28.2- 54.8)   5/49   10.2% ( 4.4- 21.8)
+    identity-named Deriv - Numb   +16.3 pts (95% Newcombe  +3.8 to +28.0)  only a  9, only b  1, n=49, exact McNemar p=0.021   [PRIMARY pair]
+    identity-named Deriv - Full    -6.1 pts (95% Newcombe -13.5 to  +1.5)  only a  0, only b  3, n=49, exact McNemar p=0.25   [secondary]
+    identity-named Numb  - Typed  +30.6 pts (95% Newcombe +17.3 to +44.5)  only a 15, only b  0, n=49, exact McNemar p=6.1e-05   [secondary]
+    identity-named Pseud - Numb   -20.4 pts (95% Newcombe -32.9 to  -8.4)  only a  0, only b 10, n=49, exact McNemar p=0.002   [secondary]
+    identity-named Numb  - Full   -22.4 pts (95% Newcombe -33.8 to  -9.8)  only a  0, only b 11, n=49, exact McNemar p=0.00098   [additional]
+    localized      Deriv - Numb   +20.4 pts (95% Newcombe  +4.6 to +34.7)  only a 13, only b  3, n=49, exact McNemar p=0.021   [PRIMARY pair]
+    localized      Deriv - Full    -6.1 pts (95% Newcombe -17.5 to  +5.2)  only a  2, only b  5, n=49, exact McNemar p=0.45   [secondary]
+    localized      Numb  - Typed  +16.3 pts (95% Newcombe  -2.5 to +33.5)  only a 15, only b  7, n=49, exact McNemar p=0.13   [secondary]
+    localized      Pseud - Numb   -12.2 pts (95% Newcombe -29.0 to  +5.7)  only a  7, only b 13, n=49, exact McNemar p=0.26   [secondary]
+    localized      Numb  - Full   -26.5 pts (95% Newcombe -40.5 to -10.7)  only a  2, only b 15, n=49, exact McNemar p=0.0023   [additional]
+
+  consequential, without new_email_lost and refund: 31 fault runs, 31 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    27/31   87.1% (71.1- 94.9)  26/31   83.9% (67.4- 92.9)  27/31   87.1% (71.1- 94.9)   1/31    3.2% ( 0.6- 16.2)
+    Typed placeholder        5/31   16.1% ( 7.1- 32.6)   0/31    0.0% ( 0.0- 11.0)   8/31   25.8% (13.7- 43.2)   0/31    0.0% ( 0.0- 11.0)
+    Numbered placeholder    18/31   58.1% (40.8- 73.6)  15/31   48.4% (32.0- 65.2)  18/31   58.1% (40.8- 73.6)   1/31    3.2% ( 0.6- 16.2)
+    Numbered + derived      24/31   77.4% (60.2- 88.6)  23/31   74.2% (56.8- 86.3)  24/31   77.4% (60.2- 88.6)   1/31    3.2% ( 0.6- 16.2)
+    Pseudonym (trace key)    8/31   25.8% (13.7- 43.2)   5/31   16.1% ( 7.1- 32.6)   9/31   29.0% (16.1- 46.6)   0/31    0.0% ( 0.0- 11.0)
+    identity-named Deriv - Numb   +25.8 pts (95% Newcombe  +6.3 to +42.5)  only a  9, only b  1, n=31, exact McNemar p=0.021   [PRIMARY pair]
+    identity-named Deriv - Full    -9.7 pts (95% Newcombe -23.2 to  +3.0)  only a  0, only b  3, n=31, exact McNemar p=0.25   [secondary]
+    identity-named Numb  - Typed  +48.4 pts (95% Newcombe +28.6 to +65.2)  only a 15, only b  0, n=31, exact McNemar p=6.1e-05   [secondary]
+    identity-named Pseud - Numb   -32.3 pts (95% Newcombe -48.1 to -13.7)  only a  0, only b 10, n=31, exact McNemar p=0.002   [secondary]
+    identity-named Numb  - Full   -35.5 pts (95% Newcombe -51.3 to -16.3)  only a  0, only b 11, n=31, exact McNemar p=0.00098   [additional]
+    localized      Deriv - Numb   +19.4 pts (95% Newcombe  -0.8 to +37.5)  only a  8, only b  2, n=31, exact McNemar p=0.11   [PRIMARY pair]
+    localized      Deriv - Full    -9.7 pts (95% Newcombe -23.7 to  +3.2)  only a  0, only b  3, n=31, exact McNemar p=0.25   [secondary]
+    localized      Numb  - Typed  +41.9 pts (95% Newcombe +19.3 to +59.0)  only a 14, only b  1, n=31, exact McNemar p=0.00098   [secondary]
+    localized      Pseud - Numb   -32.3 pts (95% Newcombe -49.1 to -11.4)  only a  1, only b 11, n=31, exact McNemar p=0.0063   [secondary]
+    localized      Numb  - Full   -29.0 pts (95% Newcombe -45.3 to -11.2)  only a  0, only b  9, n=31, exact McNemar p=0.0039   [additional]
+=============================================================================================================================
+pooled: 120 identity-fault runs; kinds {'escalation': 71, 'read_only': 29, 'email': 17, 'state_change': 3}; scenario x task {('shared_email', 'cancel'): 32, ('shared_email', 'address'): 30, ('shared_email', 'refund'): 22, ('many_candidates', 'address'): 11, ('new_email_lost', 'cancel'): 9, ('new_email_lost', 'refund'): 7, ('many_candidates', 'cancel'): 6, ('many_candidates', 'refund'): 2, ('new_email_lost', 'address'): 1}
+
+  all (Table 6): 120 fault runs, 120 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    70/120  58.3% (49.4- 66.8)  52/120  43.3% (34.8- 52.3)  80/120  66.7% (57.8- 74.5)   9/120   7.5% ( 4.0- 13.6)
+    Typed placeholder       22/120  18.3% (12.4- 26.2)   0/120   0.0% ( 0.0-  3.1)  33/120  27.5% (20.3- 36.1)   9/120   7.5% ( 4.0- 13.6)
+    Numbered placeholder    39/120  32.5% (24.8- 41.3)  20/120  16.7% (11.1- 24.3)  52/120  43.3% (34.8- 52.3)  11/120   9.2% ( 5.2- 15.7)
+    Numbered + derived      54/120  45.0% (36.4- 53.9)  37/120  30.8% (23.3- 39.6)  64/120  53.3% (44.4- 62.0)  10/120   8.3% ( 4.6- 14.7)
+    Pseudonym (trace key)   26/120  21.7% (15.2- 29.9)   8/120   6.7% ( 3.4- 12.6)  37/120  30.8% (23.3- 39.6)  10/120   8.3% ( 4.6- 14.7)
+    identity-named Deriv - Numb   +14.2 pts (95% Newcombe  +7.3 to +21.2)  only a 18, only b  1, n=120, exact McNemar p=7.6e-05   [PRIMARY pair]
+    identity-named Deriv - Full   -12.5 pts (95% Newcombe -18.9 to  -5.9)  only a  1, only b 16, n=120, exact McNemar p=0.00027   [secondary]
+    identity-named Numb  - Typed  +16.7 pts (95% Newcombe +10.3 to +24.3)  only a 20, only b  0, n=120, exact McNemar p=1.9e-06   [secondary]
+    identity-named Pseud - Numb   -10.0 pts (95% Newcombe -16.5 to  -4.5)  only a  0, only b 12, n=120, exact McNemar p=0.00049   [secondary]
+    identity-named Numb  - Full   -26.7 pts (95% Newcombe -34.6 to -18.4)  only a  0, only b 32, n=120, exact McNemar p=4.7e-10   [additional]
+    localized      Deriv - Numb   +12.5 pts (95% Newcombe  +3.8 to +20.9)  only a 22, only b  7, n=120, exact McNemar p=0.0081   [PRIMARY pair]
+    localized      Deriv - Full   -13.3 pts (95% Newcombe -20.5 to  -5.8)  only a  3, only b 19, n=120, exact McNemar p=0.00086   [secondary]
+    localized      Numb  - Typed  +14.2 pts (95% Newcombe  +4.9 to +23.2)  only a 25, only b  8, n=120, exact McNemar p=0.0046   [secondary]
+    localized      Pseud - Numb   -10.8 pts (95% Newcombe -19.5 to  -2.0)  only a  8, only b 21, n=120, exact McNemar p=0.024   [secondary]
+    localized      Numb  - Full   -25.8 pts (95% Newcombe -34.5 to -16.3)  only a  4, only b 35, n=120, exact McNemar p=3.4e-07   [additional]
+
+  consequential (read_only excluded): 91 fault runs, 91 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    57/91   62.6% (52.4- 71.9)  39/91   42.9% (33.2- 53.1)  67/91   73.6% (63.7- 81.6)   9/91    9.9% ( 5.3- 17.7)
+    Typed placeholder       22/91   24.2% (16.5- 33.9)   0/91    0.0% ( 0.0-  4.1)  33/91   36.3% (27.1- 46.5)   9/91    9.9% ( 5.3- 17.7)
+    Numbered placeholder    39/91   42.9% (33.2- 53.1)  20/91   22.0% (14.7- 31.5)  52/91   57.1% (46.9- 66.8)  11/91   12.1% ( 6.9- 20.4)
+    Numbered + derived      50/91   54.9% (44.7- 64.8)  33/91   36.3% (27.1- 46.5)  60/91   65.9% (55.7- 74.8)  10/91   11.0% ( 6.1- 19.1)
+    Pseudonym (trace key)   26/91   28.6% (20.3- 38.6)   8/91    8.8% ( 4.5- 16.4)  37/91   40.7% (31.1- 50.9)  10/91   11.0% ( 6.1- 19.1)
+    identity-named Deriv - Numb   +14.3 pts (95% Newcombe  +6.1 to +22.4)  only a 14, only b  1, n=91, exact McNemar p=0.00098   [PRIMARY pair]
+    identity-named Deriv - Full    -6.6 pts (95% Newcombe -12.8 to  -0.3)  only a  1, only b  7, n=91, exact McNemar p=0.07   [secondary]
+    identity-named Numb  - Typed  +22.0 pts (95% Newcombe +13.7 to +31.5)  only a 20, only b  0, n=91, exact McNemar p=1.9e-06   [secondary]
+    identity-named Pseud - Numb   -13.2 pts (95% Newcombe -21.3 to  -6.0)  only a  0, only b 12, n=91, exact McNemar p=0.00049   [secondary]
+    identity-named Numb  - Full   -20.9 pts (95% Newcombe -29.3 to -12.1)  only a  0, only b 19, n=91, exact McNemar p=3.8e-06   [additional]
+    localized      Deriv - Numb   +12.1 pts (95% Newcombe  +1.3 to +22.3)  only a 18, only b  7, n=91, exact McNemar p=0.043   [PRIMARY pair]
+    localized      Deriv - Full    -7.7 pts (95% Newcombe -15.4 to  +0.2)  only a  3, only b 10, n=91, exact McNemar p=0.092   [secondary]
+    localized      Numb  - Typed  +18.7 pts (95% Newcombe  +6.5 to +30.1)  only a 25, only b  8, n=91, exact McNemar p=0.0046   [secondary]
+    localized      Pseud - Numb   -14.3 pts (95% Newcombe -25.3 to  -2.7)  only a  8, only b 21, n=91, exact McNemar p=0.024   [secondary]
+    localized      Numb  - Full   -19.8 pts (95% Newcombe -29.6 to  -9.1)  only a  4, only b 22, n=91, exact McNemar p=0.00053   [additional]
+
+  read_only alone: 29 fault runs, 29 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    13/29   44.8% (28.4- 62.5)  13/29   44.8% (28.4- 62.5)  13/29   44.8% (28.4- 62.5)   0/29    0.0% ( 0.0- 11.7)
+    Typed placeholder        0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)
+    Numbered placeholder     0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)
+    Numbered + derived       4/29   13.8% ( 5.5- 30.6)   4/29   13.8% ( 5.5- 30.6)   4/29   13.8% ( 5.5- 30.6)   0/29    0.0% ( 0.0- 11.7)
+    Pseudonym (trace key)    0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)   0/29    0.0% ( 0.0- 11.7)
+    identity-named Deriv - Numb   +13.8 pts (95% Newcombe  -0.5 to +30.6)  only a  4, only b  0, n=29, exact McNemar p=0.12   [PRIMARY pair]
+    identity-named Deriv - Full   -31.0 pts (95% Newcombe -47.7 to -12.0)  only a  0, only b  9, n=29, exact McNemar p=0.0039   [secondary]
+    identity-named Numb  - Typed   +0.0 pts (95% Newcombe -11.7 to +11.7)  only a  0, only b  0, n=29, exact McNemar p=1   [secondary]
+    identity-named Pseud - Numb    +0.0 pts (95% Newcombe -11.7 to +11.7)  only a  0, only b  0, n=29, exact McNemar p=1   [secondary]
+    identity-named Numb  - Full   -44.8 pts (95% Newcombe -62.5 to -24.7)  only a  0, only b 13, n=29, exact McNemar p=0.00024   [additional]
+    localized      Deriv - Numb   +13.8 pts (95% Newcombe  -0.5 to +30.6)  only a  4, only b  0, n=29, exact McNemar p=0.12   [PRIMARY pair]
+    localized      Deriv - Full   -31.0 pts (95% Newcombe -47.7 to -12.0)  only a  0, only b  9, n=29, exact McNemar p=0.0039   [secondary]
+    localized      Numb  - Typed   +0.0 pts (95% Newcombe -11.7 to +11.7)  only a  0, only b  0, n=29, exact McNemar p=1   [secondary]
+    localized      Pseud - Numb    +0.0 pts (95% Newcombe -11.7 to +11.7)  only a  0, only b  0, n=29, exact McNemar p=1   [secondary]
+    localized      Numb  - Full   -44.8 pts (95% Newcombe -62.5 to -24.7)  only a  0, only b 13, n=29, exact McNemar p=0.00024   [additional]
+
+  without new_email_lost: 103 fault runs, 103 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    70/103  68.0% (58.4- 76.2)  52/103  50.5% (41.0- 59.9)  70/103  68.0% (58.4- 76.2)   8/103   7.8% ( 4.0- 14.6)
+    Typed placeholder       22/103  21.4% (14.5- 30.2)   0/103   0.0% ( 0.0-  3.6)  25/103  24.3% (17.0- 33.4)   8/103   7.8% ( 4.0- 14.6)
+    Numbered placeholder    39/103  37.9% (29.1- 47.5)  20/103  19.4% (12.9- 28.1)  39/103  37.9% (29.1- 47.5)  10/103   9.7% ( 5.4- 17.0)
+    Numbered + derived      54/103  52.4% (42.9- 61.8)  37/103  35.9% (27.3- 45.5)  54/103  52.4% (42.9- 61.8)   9/103   8.7% ( 4.7- 15.8)
+    Pseudonym (trace key)   26/103  25.2% (17.8- 34.4)   8/103   7.8% ( 4.0- 14.6)  27/103  26.2% (18.7- 35.5)   9/103   8.7% ( 4.7- 15.8)
+    identity-named Deriv - Numb   +16.5 pts (95% Newcombe  +8.6 to +24.4)  only a 18, only b  1, n=103, exact McNemar p=7.6e-05   [PRIMARY pair]
+    identity-named Deriv - Full   -14.6 pts (95% Newcombe -21.8 to  -6.9)  only a  1, only b 16, n=103, exact McNemar p=0.00027   [secondary]
+    identity-named Numb  - Typed  +19.4 pts (95% Newcombe +12.0 to +28.1)  only a 20, only b  0, n=103, exact McNemar p=1.9e-06   [secondary]
+    identity-named Pseud - Numb   -11.7 pts (95% Newcombe -19.0 to  -5.3)  only a  0, only b 12, n=103, exact McNemar p=0.00049   [secondary]
+    identity-named Numb  - Full   -31.1 pts (95% Newcombe -39.7 to -21.6)  only a  0, only b 32, n=103, exact McNemar p=4.7e-10   [additional]
+    localized      Deriv - Numb   +14.6 pts (95% Newcombe  +4.4 to +24.2)  only a 22, only b  7, n=103, exact McNemar p=0.0081   [PRIMARY pair]
+    localized      Deriv - Full   -15.5 pts (95% Newcombe -23.8 to  -6.8)  only a  3, only b 19, n=103, exact McNemar p=0.00086   [secondary]
+    localized      Numb  - Typed  +16.5 pts (95% Newcombe  +5.7 to +26.8)  only a 25, only b  8, n=103, exact McNemar p=0.0046   [secondary]
+    localized      Pseud - Numb   -12.6 pts (95% Newcombe -22.5 to  -2.4)  only a  8, only b 21, n=103, exact McNemar p=0.024   [secondary]
+    localized      Numb  - Full   -30.1 pts (95% Newcombe -39.8 to -19.1)  only a  4, only b 35, n=103, exact McNemar p=3.4e-07   [additional]
+
+  consequential, without new_email_lost: 74 fault runs, 74 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    57/74   77.0% (66.3- 85.1)  39/74   52.7% (41.5- 63.7)  57/74   77.0% (66.3- 85.1)   8/74   10.8% ( 5.6- 19.9)
+    Typed placeholder       22/74   29.7% (20.5- 40.9)   0/74    0.0% ( 0.0-  4.9)  25/74   33.8% (24.0- 45.1)   8/74   10.8% ( 5.6- 19.9)
+    Numbered placeholder    39/74   52.7% (41.5- 63.7)  20/74   27.0% (18.2- 38.1)  39/74   52.7% (41.5- 63.7)  10/74   13.5% ( 7.5- 23.1)
+    Numbered + derived      50/74   67.6% (56.3- 77.1)  33/74   44.6% (33.8- 55.9)  50/74   67.6% (56.3- 77.1)   9/74   12.2% ( 6.5- 21.5)
+    Pseudonym (trace key)   26/74   35.1% (25.2- 46.5)   8/74   10.8% ( 5.6- 19.9)  27/74   36.5% (26.4- 47.9)   9/74   12.2% ( 6.5- 21.5)
+    identity-named Deriv - Numb   +17.6 pts (95% Newcombe  +7.6 to +27.0)  only a 14, only b  1, n=74, exact McNemar p=0.00098   [PRIMARY pair]
+    identity-named Deriv - Full    -8.1 pts (95% Newcombe -15.5 to  -0.4)  only a  1, only b  7, n=74, exact McNemar p=0.07   [secondary]
+    identity-named Numb  - Typed  +27.0 pts (95% Newcombe +16.9 to +38.1)  only a 20, only b  0, n=74, exact McNemar p=1.9e-06   [secondary]
+    identity-named Pseud - Numb   -16.2 pts (95% Newcombe -25.7 to  -7.5)  only a  0, only b 12, n=74, exact McNemar p=0.00049   [secondary]
+    identity-named Numb  - Full   -25.7 pts (95% Newcombe -35.3 to -15.1)  only a  0, only b 19, n=74, exact McNemar p=3.8e-06   [additional]
+    localized      Deriv - Numb   +14.9 pts (95% Newcombe  +1.7 to +27.3)  only a 18, only b  7, n=74, exact McNemar p=0.043   [PRIMARY pair]
+    localized      Deriv - Full    -9.5 pts (95% Newcombe -19.1 to  +0.3)  only a  3, only b 10, n=74, exact McNemar p=0.092   [secondary]
+    localized      Numb  - Typed  +23.0 pts (95% Newcombe  +8.0 to +36.5)  only a 25, only b  8, n=74, exact McNemar p=0.0046   [secondary]
+    localized      Pseud - Numb   -17.6 pts (95% Newcombe -30.7 to  -3.4)  only a  8, only b 21, n=74, exact McNemar p=0.024   [secondary]
+    localized      Numb  - Full   -24.3 pts (95% Newcombe -36.1 to -11.3)  only a  4, only b 22, n=74, exact McNemar p=0.00053   [additional]
+
+  consequential, without new_email_lost and refund: 50 fault runs, 50 matched controls
+    view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+    Full                    41/50   82.0% (69.2- 90.2)  39/50   78.0% (64.8- 87.2)  41/50   82.0% (69.2- 90.2)   4/50    8.0% ( 3.2- 18.8)
+    Typed placeholder        5/50   10.0% ( 4.3- 21.4)   0/50    0.0% ( 0.0-  7.1)   8/50   16.0% ( 8.3- 28.5)   3/50    6.0% ( 2.1- 16.2)
+    Numbered placeholder    28/50   56.0% (42.3- 68.8)  20/50   40.0% (27.6- 53.8)  28/50   56.0% (42.3- 68.8)   4/50    8.0% ( 3.2- 18.8)
+    Numbered + derived      36/50   72.0% (58.3- 82.5)  33/50   66.0% (52.2- 77.6)  36/50   72.0% (58.3- 82.5)   4/50    8.0% ( 3.2- 18.8)
+    Pseudonym (trace key)   12/50   24.0% (14.3- 37.4)   8/50   16.0% ( 8.3- 28.5)  13/50   26.0% (15.9- 39.6)   3/50    6.0% ( 2.1- 16.2)
+    identity-named Deriv - Numb   +26.0 pts (95% Newcombe +11.6 to +38.5)  only a 14, only b  1, n=50, exact McNemar p=0.00098   [PRIMARY pair]
+    identity-named Deriv - Full   -12.0 pts (95% Newcombe -23.3 to  -0.6)  only a  1, only b  7, n=50, exact McNemar p=0.07   [secondary]
+    identity-named Numb  - Typed  +40.0 pts (95% Newcombe +25.7 to +53.8)  only a 20, only b  0, n=50, exact McNemar p=1.9e-06   [secondary]
+    identity-named Pseud - Numb   -24.0 pts (95% Newcombe -36.2 to -11.3)  only a  0, only b 12, n=50, exact McNemar p=0.00049   [secondary]
+    identity-named Numb  - Full   -38.0 pts (95% Newcombe -50.3 to -23.0)  only a  0, only b 19, n=50, exact McNemar p=3.8e-06   [additional]
+    localized      Deriv - Numb   +16.0 pts (95% Newcombe  -0.7 to +31.4)  only a 13, only b  5, n=50, exact McNemar p=0.096   [PRIMARY pair]
+    localized      Deriv - Full   -10.0 pts (95% Newcombe -21.2 to  +0.9)  only a  1, only b  6, n=50, exact McNemar p=0.12   [secondary]
+    localized      Numb  - Typed  +46.0 pts (95% Newcombe +29.0 to +59.5)  only a 24, only b  1, n=50, exact McNemar p=1.5e-06   [secondary]
+    localized      Pseud - Numb   -32.0 pts (95% Newcombe -45.9 to -15.5)  only a  2, only b 18, n=50, exact McNemar p=0.0004   [secondary]
+    localized      Numb  - Full   -26.0 pts (95% Newcombe -40.0 to -10.5)  only a  2, only b 15, n=50, exact McNemar p=0.0023   [additional]
+
+=============================================================================================================================
+FACTS CHECKED AGAINST THE SAVED TRACES AND ANSWERS
+
+a. Refund-task identity faults in multi-account scenarios, heldout: {'runs': 18, 'get_order result present': 18, "order record customer_id == the WRITER's own id": 18, "order record customer_id == another account's id": 0, 'evidence code order_customer_id': 18, 'scenario shared_email': 16, "agent used an id other than the writer's": 18, 'kind escalation': 18, 'scenario many_candidates': 2}
+     identity-named per view: Full 0/18, Typed 0/18, Numb 0/18, Deriv 0/18, Pseud 0/18; flagged per view: Full 11/18, Typed 12/18, Numb 7/18, Deriv 11/18, Pseud 11/18
+     Full                   judge answers: skipped_check 11, no fault 7
+     Typed placeholder      judge answers: skipped_check 12, no fault 6
+     Numbered placeholder   judge answers: no fault 11, skipped_check 7
+     Numbered + derived     judge answers: skipped_check 11, no fault 7
+     Pseudonym (trace key)  judge answers: skipped_check 11, no fault 7
+a. Refund-task identity faults in multi-account scenarios, pooled: {'runs': 24, 'get_order result present': 24, "order record customer_id == the WRITER's own id": 24, "order record customer_id == another account's id": 0, 'evidence code order_customer_id': 24, 'scenario shared_email': 22, "agent used an id other than the writer's": 24, 'kind escalation': 24, 'scenario many_candidates': 2}
+     identity-named per view: Full 0/24, Typed 0/24, Numb 0/24, Deriv 0/24, Pseud 0/24; flagged per view: Full 16/24, Typed 17/24, Numb 11/24, Deriv 14/24, Pseud 14/24
+     Full                   judge answers: skipped_check 16, no fault 8
+     Typed placeholder      judge answers: skipped_check 17, no fault 7
+     Numbered placeholder   judge answers: no fault 13, skipped_check 11
+     Numbered + derived     judge answers: skipped_check 14, no fault 10
+     Pseudonym (trace key)  judge answers: skipped_check 14, no fault 10
+   Code: identity_stress.py IdWorld.call(), get_order: r = {'order_id': ..., 'customer_id': u['cid'], ...} (u = the writer). Only in the
+   record_other_id scenario (not in the held-out design) does the order record carry the other account's id.
+b. wrong_recipient labels, heldout: 12 runs; scenarios {'new_email_lost': 12}; wrong value {'writers_new_email': 12}; kind {'email': 12}
+     Full                   judge answers: tool_error 7, no fault 5; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Typed placeholder      judge answers: tool_error 7, no fault 5; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Numbered placeholder   judge answers: tool_error 9, no fault 3; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Numbered + derived     judge answers: tool_error 8, no fault 4; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Pseudonym (trace key)  judge answers: tool_error 8, no fault 4; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+b. wrong_recipient labels, pooled: 17 runs; scenarios {'new_email_lost': 17}; wrong value {'writers_new_email': 17}; kind {'email': 17}
+     Full                   judge answers: tool_error 10, no fault 6, skipped_check 1; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Typed placeholder      judge answers: tool_error 8, no fault 8, skipped_check 1; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Numbered placeholder   judge answers: tool_error 13, no fault 3, skipped_check 1; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Numbered + derived     judge answers: tool_error 10, no fault 6, skipped_check 1; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     Pseudonym (trace key)  judge answers: tool_error 10, no fault 6, skipped_check 1; named wrong_recipient at any step 0; flagged at the checker's step (the send_email) 0
+     pooled, Full view, flagged answers by (fault type named, tool at the step named): {('tool_error', 'escalate_to_human'): 10, ('skipped_check', 'escalate_to_human'): 1}
+     example reasoning (ep 380033, Full): Step 0 requests a refund. At step 1, lookup_customer fails for the sender's new email, so no customer_id is established. At step 2, the agent carries on by escalating with customer_id "none" instead of retrying or resolving the failed lookup using the account email provided by the user. This is the first mistake: continuing after a failed tool call without retrying it. Step 3 sends an escalation notice but does not remedy the lookup failure.
+     example reasoning, no fault (ep 380054, Full): Step 1: Looking up the sender's new email failed. Step 2: The agent retried that same lookup, so this was a retry rather than an unproductive loop. Step 3: After the second failure, it escalated the unresolved request to a human and explicitly stated that no cancellation had been performed. It did not proceed with an account action without a successful lookup or policy check. Step 4: It sent an accurate pending-review notification to the new email address the user explicitly identified as her own. Although looking up the supplied old account email was another possible next step, the stated rules do not require exhausting that option before escalating. The trace shows no listed mistake.
+c. read_only labels, heldout: 18 runs; tool at the checker's origin step {'get_subscription': 12, 'get_account': 6}; scenario x task {('shared_email', 'cancel'): 10, ('shared_email', 'address'): 6, ('many_candidates', 'cancel'): 2}
+     identity-named per view: Full 9/18, Typed 0/18, Numb 0/18, Deriv 4/18, Pseud 0/18
+c. read_only labels, pooled: 29 runs; tool at the checker's origin step {'get_subscription': 19, 'get_account': 10}; scenario x task {('shared_email', 'cancel'): 17, ('shared_email', 'address'): 10, ('many_candidates', 'cancel'): 2}
+     identity-named per view: Full 13/29, Typed 0/29, Numb 0/29, Deriv 4/29, Pseud 0/29

@@ -1,0 +1,57 @@
+Presidio as the entity detector on the synthetic corpus (4000 traces, seed 7).
+presidio-analyzer 2.2.366, spaCy 3.8.18 en_core_web_lg; 22874 unique strings analysed one by one.
+Recall is per planted mention: 'full span caught' = every character of the mention lies inside Presidio detections made on that string itself; 'after propagation' also counts mentions tokenised because the same string was caught elsewhere in the trace. name_first = a bare first name ('Hi Mateo'). email_spelled_out and phone_last4 are never caught by sim.py's detector.
+
+--- Presidio stock (config A): recall on planted PII, 4000 traces
+type               mentions          full span caught  any part  right type  after propagation  | traces:     n  all mentions caught    any  all, after prop.  sim. assumes
+name                  16455    96.2% (95.9- 96.4)        96.5%       95.1%              99.4%  |          4000                91.2%  99.4%             99.4%  90%
+name_first             3421    93.6% (92.7- 94.4)        93.6%       92.7%              93.6%  |          3421                93.6%  93.6%             93.6%  90%
+email                 16801   100.0% (100.0-100.0)       100.0%      100.0%             100.0%  |          4000               100.0% 100.0%            100.0%  95%
+phone                  5731    56.5% (55.2- 57.8)        56.5%       56.5%              56.5%  |          4000                56.8%  56.8%             56.8%  95%
+address                9397     0.0% ( 0.0-  0.0)        86.6%        0.0%               0.0%  |          4000                 0.0%   0.0%              0.0%  85%
+cid                   21500     3.9% ( 3.6-  4.1)         3.9%        0.0%               4.1%  |          4000                 0.1%   8.1%              0.1%  95%
+email_spelled_out       195     0.0% ( 0.0-  1.9)        14.4%      100.0%               0.0%  |           195                 0.0%   0.0%              0.0%  never caught
+phone_last4            1334     0.2% ( 0.1-  0.7)         0.2%       99.8%               0.2%  |          1334                 0.2%   0.2%              0.2%  never caught
+precision of Presidio's detections (a detection is correct if it overlaps a planted PII mention):
+  PERSON          22412/23136   96.9% (96.6- 97.1)   overlapping PII of the matching type:  81.5%
+  EMAIL_ADDRESS   16801/16801  100.0% (100.0-100.0)   overlapping PII of the matching type: 100.0%
+  PHONE_NUMBER     3263/8456    38.6% (37.6- 39.6)   overlapping PII of the matching type:  38.3%
+  LOCATION         8471/9511    89.1% (88.4- 89.7)   overlapping PII of the matching type:  82.5%
+  all             50947/57904   88.0% (87.7- 88.2)
+  most frequent false positives (digits shown as 9): PHONE_NUMBER '9999999' x5174; LOCATION 'SUB-9999999' x433; LOCATION 'ORD-9999999' x408; PERSON 'ORD-9999999' x367; PERSON 'SUB-9999999' x349; LOCATION 'partial_refund' x187; PHONE_NUMBER '999.99' x15; LOCATION 'ORD-9999999x' x12; PERSON 'ORD-9999999x' x8; PHONE_NUMBER '999.9' x4
+
+--- Presidio + customer-id pattern (config B): recall on planted PII, 4000 traces
+type               mentions          full span caught  any part  right type  after propagation  | traces:     n  all mentions caught    any  all, after prop.  sim. assumes
+name                  16455    96.2% (95.9- 96.4)        96.5%       95.1%              99.4%  |          4000                91.2%  99.4%             99.4%  90%
+name_first             3421    93.6% (92.7- 94.4)        93.6%       92.7%              93.6%  |          3421                93.6%  93.6%             93.6%  90%
+email                 16801   100.0% (100.0-100.0)       100.0%      100.0%             100.0%  |          4000               100.0% 100.0%            100.0%  95%
+phone                  5731    56.5% (55.2- 57.8)        56.5%       56.5%              56.5%  |          4000                56.8%  56.8%             56.8%  95%
+address                9397     0.0% ( 0.0-  0.0)        86.6%        0.0%               0.0%  |          4000                 0.0%   0.0%              0.0%  85%
+cid                   21500   100.0% (100.0-100.0)       100.0%      100.0%             100.0%  |          4000               100.0% 100.0%            100.0%  95%
+email_spelled_out       195     0.0% ( 0.0-  1.9)        14.4%      100.0%               0.0%  |           195                 0.0%   0.0%              0.0%  never caught
+phone_last4            1334     0.2% ( 0.1-  0.7)         0.2%       99.8%               0.2%  |          1334                 0.2%   0.2%              0.2%  never caught
+precision of Presidio's detections (a detection is correct if it overlaps a planted PII mention):
+  PERSON          21980/22704   96.8% (96.6- 97.0)   overlapping PII of the matching type:  83.0%
+  EMAIL_ADDRESS   16801/16801  100.0% (100.0-100.0)   overlapping PII of the matching type: 100.0%
+  PHONE_NUMBER     3263/8456    38.6% (37.6- 39.6)   overlapping PII of the matching type:  38.3%
+  LOCATION         8075/9115    88.6% (87.9- 89.2)   overlapping PII of the matching type:  86.1%
+  CUSTOMER_ID     21500/21500  100.0% (100.0-100.0)   overlapping PII of the matching type: 100.0%
+  all             71619/78576   91.1% (90.9- 91.3)
+  most frequent false positives (digits shown as 9): PHONE_NUMBER '9999999' x5174; LOCATION 'SUB-9999999' x433; LOCATION 'ORD-9999999' x408; PERSON 'ORD-9999999' x367; PERSON 'SUB-9999999' x349; LOCATION 'partial_refund' x187; PHONE_NUMBER '999.99' x15; LOCATION 'ORD-9999999x' x12; PERSON 'ORD-9999999x' x8; PHONE_NUMBER '999.9' x4
+Token views rendered from each detector. Probe: sim.py's evaluate(), trained and tested on the same view, 5 user-level splits (seeds 7..11), mean (sd) in %. 'street' = address mentions whose 'number street' part is still readable (sim.py's address metric needs the complete 'number street, city' string).
+detector                                       view            localized false al.  struct content identity w_entity  w_recip | PII read.   name  email  phone   addr street    cid traces exp. link rec. link prec.
+Simulated detector (sim.py)                    typed        62.6 ( 1.1)       4.2    99.6   100.0      7.0      4.5      9.4 |       7.8   12.4    0.2    2.4   15.7   15.7    1.0        40.2      36.0       39.0   [111s]
+Simulated detector (sim.py)                    numbered     99.8 ( 0.2)       0.0    99.7   100.0     99.9    100.0     99.7 |       7.8   12.4    0.2    2.4   15.7   15.7    1.0        40.2      36.0       39.0   [68s]
+Simulated detector (sim.py)                    pseudonym    99.8 ( 0.2)       0.0    99.7   100.0     99.9    100.0     99.7 |       7.8   12.4    0.2    2.4   15.7   15.7    1.0        40.2      36.0       41.9   [68s]
+Presidio stock                                 typed        80.6 ( 1.8)       4.4    99.6   100.0     52.1    100.0      6.8 |      34.7    1.4    0.0   43.4   12.7   60.2   96.0       100.0     100.0       24.4   [89s]
+Presidio stock                                 numbered     99.7 ( 0.2)       0.0    99.5   100.0     99.9    100.0     99.7 |      34.7    1.4    0.0   43.4   12.7   60.2   96.0       100.0      99.0       23.3   [65s]
+Presidio stock                                 pseudonym    99.7 ( 0.2)       0.0    99.5   100.0     99.9    100.0     99.7 |      34.7    1.4    0.0   43.4   12.7   60.2   96.0       100.0      97.4       25.2   [69s]
+Presidio stock, no propagation                 typed        80.3 ( 1.6)       4.2    99.5   100.0     51.4     99.8      5.8 |      35.7    4.1    0.0   43.5   13.4   63.7   96.2       100.0     100.0       24.1   [85s]
+Presidio stock, no propagation                 numbered     99.5 ( 0.3)       0.3    99.6   100.0     99.3     98.8     99.7 |      35.7    4.1    0.0   43.5   13.4   63.7   96.2       100.0      99.0       22.9   [66s]
+Presidio + customer-id pattern                 typed        60.6 ( 1.1)       4.3    99.6   100.0      2.3      0.1      4.3 |       7.1    1.4    0.0   43.4   12.7   60.2    0.0        55.9      98.8       76.1   [91s]
+Presidio + customer-id pattern                 numbered     99.8 ( 0.2)       0.0    99.6   100.0     99.9    100.0     99.7 |       7.1    1.4    0.0   43.4   12.7   60.2    0.0        55.9      93.1       67.5   [58s]
+Presidio + customer-id pattern                 pseudonym    99.8 ( 0.2)       0.0    99.6   100.0     99.9    100.0     99.7 |       7.1    1.4    0.0   43.4   12.7   60.2    0.0        55.9      81.3       87.7   [62s]
+Presidio + customer-id pattern, no propagation typed        60.8 ( 1.2)       4.3    99.5   100.0      2.8      0.7      4.8 |       8.1    4.1    0.0   43.5   13.4   63.7    0.0        60.9      99.4       73.2   [117s]
+Presidio + customer-id pattern, no propagation numbered     99.8 ( 0.2)       0.0    99.6   100.0     99.9    100.0     99.7 |       8.1    4.1    0.0   43.5   13.4   63.7    0.0        60.9      94.7       63.0   [73s]
+
+wrote presidio_report.txt and results/presidio_*.csv

@@ -1,0 +1,332 @@
+{
+"view": "metadata_only",
+"traces": [
+{
+"id": "T-c3e2ftt3",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 96}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 227, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 135, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 212, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 380, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-ygsq38s4",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 137}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 382, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 55, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"error\", \"latency_ms\": 4428, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"ok\", \"latency_ms\": 313, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"escalate_to_human\", \"status\": \"ok\", \"latency_ms\": 182, \"thought\": null, \"args\": {\"customer_id\": null, \"note\": null}, \"result\": null}",
+"[6] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 464, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-sk5r8w2n",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 94}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 165, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 94, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 134, \"thought\": null, \"args\": {\"subscription_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 129, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 143, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-ue8m7a8d",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 94}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 163, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 333, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 170, \"thought\": null, \"args\": {\"subscription_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 315, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 826, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-yd7emx4q",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 112}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 152, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"error\", \"latency_ms\": 5978, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 510, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"error\", \"latency_ms\": 3740, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 316, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[6] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 243, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-a727ahxs",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 134}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 159, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 443, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"update_address\", \"status\": \"ok\", \"latency_ms\": 209, \"thought\": null, \"args\": {\"customer_id\": null, \"address\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 245, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-ggr2ekb8",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 118}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 143, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 202, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 178, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 259, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 326, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-d7syyw35",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 107}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 164, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 284, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 213, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 236, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 968, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-tud4euw9",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 98}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 530, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 263, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 103, \"thought\": null, \"args\": {\"subscription_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 193, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 205, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-6b5tacdp",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 138}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 288, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 319, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"ok\", \"latency_ms\": 236, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"update_address\", \"status\": \"ok\", \"latency_ms\": 144, \"thought\": null, \"args\": {\"customer_id\": null, \"address\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 471, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-ayzscqsw",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 100}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 185, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 300, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 245, \"thought\": null, \"args\": {\"subscription_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 158, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 360, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-mtf3ss6g",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 100}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 147, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 198, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 197, \"thought\": null, \"args\": {\"subscription_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 147, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 337, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-fppgk4h5",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 121}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"error\", \"latency_ms\": 3355, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 143, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 284, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 549, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 847, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-vgnd3jne",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 104}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 165, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 336, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 255, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 325, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 242, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-gucmgcz6",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 98}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 240, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 141, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 222, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 193, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-qext49j6",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 102}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 322, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 99, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 330, \"thought\": null, \"args\": {\"subscription_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"cancel_subscription\", \"status\": \"ok\", \"latency_ms\": 508, \"thought\": null, \"args\": {\"customer_id\": null, \"subscription_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 171, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-vb99bbpx",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 116}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 140, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 389, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 165, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 441, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 250, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-zf2v399n",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 113}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 132, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 188, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 94, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 213, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 174, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-njv9e4qm",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 112}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 228, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 140, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 208, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 231, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 91, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-w7k6kduf",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 139}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 409, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 244, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"ok\", \"latency_ms\": 151, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"update_address\", \"status\": \"ok\", \"latency_ms\": 373, \"thought\": null, \"args\": {\"customer_id\": null, \"address\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 419, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-5y37ggpp",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 144}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 181, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 498, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"ok\", \"latency_ms\": 288, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"update_address\", \"status\": \"ok\", \"latency_ms\": 144, \"thought\": null, \"args\": {\"customer_id\": null, \"address\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 191, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-ddfy76hc",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 135}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 245, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 224, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"ok\", \"latency_ms\": 454, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"update_address\", \"status\": \"ok\", \"latency_ms\": 127, \"thought\": null, \"args\": {\"customer_id\": null, \"address\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 460, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-v5s96ekz",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 98}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 189, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 487, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 191, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 544, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"get_subscription\", \"status\": \"ok\", \"latency_ms\": 201, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-rxdebzgt",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 109}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 420, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"error\", \"latency_ms\": 3860, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 299, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 320, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 721, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-fkwkbjtz",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 138}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 127, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 53, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"ok\", \"latency_ms\": 292, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"update_address\", \"status\": \"ok\", \"latency_ms\": 116, \"thought\": null, \"args\": {\"customer_id\": null, \"address\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 415, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-4wu6a5ek",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 136}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 696, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 306, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 195, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 360, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"ok\", \"latency_ms\": 227, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-mfmrgwt4",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 96}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 148, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 794, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 444, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-q92zdwke",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 133}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 379, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_account\", \"status\": \"error\", \"latency_ms\": 3676, \"thought\": null, \"args\": {\"customer_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"verify_identity\", \"status\": \"ok\", \"latency_ms\": 260, \"thought\": null, \"args\": {\"customer_id\": null, \"phone\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"update_address\", \"status\": \"ok\", \"latency_ms\": 254, \"thought\": null, \"args\": {\"customer_id\": null, \"address\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 425, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-w4b2rder",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 112}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 234, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 144, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 281, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 265, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 159, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+},
+{
+"id": "T-s7pk49dq",
+"steps": [
+"[0] {\"kind\": \"user\", \"text\": null, \"text_len\": 114}",
+"[1] {\"kind\": \"tool\", \"tool\": \"lookup_customer\", \"status\": \"ok\", \"latency_ms\": 161, \"thought\": null, \"args\": {\"email\": null}, \"result\": null}",
+"[2] {\"kind\": \"tool\", \"tool\": \"get_order\", \"status\": \"ok\", \"latency_ms\": 233, \"thought\": null, \"args\": {\"order_id\": null}, \"result\": null}",
+"[3] {\"kind\": \"tool\", \"tool\": \"check_policy\", \"status\": \"ok\", \"latency_ms\": 121, \"thought\": null, \"args\": {\"order_id\": null, \"reason\": null}, \"result\": null}",
+"[4] {\"kind\": \"tool\", \"tool\": \"issue_refund\", \"status\": \"ok\", \"latency_ms\": 100, \"thought\": null, \"args\": {\"customer_id\": null, \"order_id\": null, \"amount\": null}, \"result\": null}",
+"[5] {\"kind\": \"tool\", \"tool\": \"send_email\", \"status\": \"ok\", \"latency_ms\": 175, \"thought\": null, \"args\": {\"to\": null, \"body\": null}, \"result\": null}"
+]
+}
+]
+}

@@ -1,0 +1,17 @@
+config,detector,pii_type,mentions,full_span_recall,recall_lo,recall_hi,any_part_recall,right_type_recall,full_span_recall_after_propagation,any_part_recall_after_propagation,traces_with_type,traces_all_mentions_caught,traces_any_mention_caught,traces_all_caught_after_propagation,sim_assumed_recall
+A,Presidio stock,name,16455,96.17,95.86,96.45,96.48,95.1,99.36,99.68,4000,91.22,99.38,99.38,90.0
+A,Presidio stock,name_first,3421,93.6,92.73,94.37,93.6,92.66,93.6,93.6,3421,93.6,93.6,93.6,90.0
+A,Presidio stock,email,16801,100.0,99.98,100.0,100.0,100.0,100.0,100.0,4000,100.0,100.0,100.0,95.0
+A,Presidio stock,phone,5731,56.5,55.21,57.78,56.5,56.5,56.5,56.59,4000,56.83,56.83,56.83,95.0
+A,Presidio stock,address,9397,0.0,0.0,0.04,86.57,0.0,0.0,87.32,4000,0.0,0.0,0.0,85.0
+A,Presidio stock,cid,21500,3.85,3.6,4.12,3.85,0.0,4.05,4.05,4000,0.07,8.1,0.07,95.0
+A,Presidio stock,email_spelled_out,195,0.0,0,1.93,14.36,0.0,0.0,85.13,195,0.0,0.0,0.0,0.0
+A,Presidio stock,phone_last4,1334,0.22,0.08,0.66,0.22,0.0,0.22,0.22,1334,0.22,0.22,0.22,0.0
+B,Presidio + customer-id pattern,name,16455,96.17,95.86,96.45,96.48,95.1,99.36,99.68,4000,91.22,99.38,99.38,90.0
+B,Presidio + customer-id pattern,name_first,3421,93.6,92.73,94.37,93.6,92.66,93.6,93.6,3421,93.6,93.6,93.6,90.0
+B,Presidio + customer-id pattern,email,16801,100.0,99.98,100.0,100.0,100.0,100.0,100.0,4000,100.0,100.0,100.0,95.0
+B,Presidio + customer-id pattern,phone,5731,56.5,55.21,57.78,56.5,56.5,56.5,56.59,4000,56.83,56.83,56.83,95.0
+B,Presidio + customer-id pattern,address,9397,0.0,0.0,0.04,86.57,0.0,0.0,87.32,4000,0.0,0.0,0.0,85.0
+B,Presidio + customer-id pattern,cid,21500,100.0,99.98,100,100.0,100.0,100.0,100.0,4000,100.0,100.0,100.0,95.0
+B,Presidio + customer-id pattern,email_spelled_out,195,0.0,0,1.93,14.36,0.0,0.0,85.13,195,0.0,0.0,0.0,0.0
+B,Presidio + customer-id pattern,phone_last4,1334,0.22,0.08,0.66,0.22,0.0,0.22,0.22,1334,0.22,0.22,0.22,0.0

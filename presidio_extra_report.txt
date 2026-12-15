@@ -1,0 +1,18 @@
+Presidio, additional numbers (4000 traces, seed 7; same detections as presidio_report.txt).
+
+1. Traces with at least one readable full identifier (name, email, phone, address, customer id, spelled-out email), with and without propagation. Token style does not matter for this metric (typed view used).
+  Presidio stock (config A): without propagation 4000/4000 = 100.00% (99.9-100.0); with propagation 4000/4000 = 100.00% (99.9-100.0); change +0 traces = +0.00 points (+0.0% relative). 0 traces stop being exposed, 0 become exposed.
+      traces exposed by type, without -> with propagation: address 705 -> 668, cid 3997 -> 3997, email_spelled_out 167 -> 29, name 494 -> 224, phone 1727 -> 1726
+      identifier types that were readable in the 0 traces fixed by propagation: -
+  Presidio + customer-id pattern (config B): without propagation 2435/4000 = 60.88% (59.4-62.4); with propagation 2235/4000 = 55.88% (54.3-57.4); change -200 traces = -5.00 points (-8.2% relative). 200 traces stop being exposed, 0 become exposed.
+      traces exposed by type, without -> with propagation: address 705 -> 668, email_spelled_out 167 -> 29, name 494 -> 224, phone 1727 -> 1726
+      identifier types that were readable in the 200 traces fixed by propagation: name 131, email_spelled_out 54, address 18, phone 1
+
+2. Precision of Presidio's detections (a detection is correct if it overlaps a planted PII mention; before propagation).
+  config A (Presidio stock): 50947/57904 = 87.99% (87.7-88.2); overlapping PII of the matching type 80.72%; false positives 6957
+  config B (Presidio + customer-id pattern): 71619/78576 = 91.15% (91.0-91.3); overlapping PII of the matching type 86.85%; false positives 6957
+      B, PERSON          21980/22704   96.81%
+      B, EMAIL_ADDRESS   16801/16801  100.00%
+      B, PHONE_NUMBER     3263/8456    38.59%
+      B, LOCATION         8075/9115    88.59%
+      B, CUSTOMER_ID     21500/21500  100.00%

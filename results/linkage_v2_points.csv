@@ -1,0 +1,238 @@
+detector,view,attacker,feature_family,cutoff_rule,hi,true_pairs,predicted_pairs,true_positive_pairs,precision,recall,f1
+none,Full,S,,label_free,15,5340,29351,5340,18.19,100.0,30.79
+none,Full,S,,paper,10,5340,25655,5340,20.81,100.0,34.46
+none,Full,S,,best_f1,4,5340,6490,3635,56.01,68.07,61.45
+Simulated detector (sim.py),Typed placeholder,S,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Typed placeholder,S,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Typed placeholder,S,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Typed placeholder,C1,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Typed placeholder,C1,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Typed placeholder,C1,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Typed placeholder,C2,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Typed placeholder,C2,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Typed placeholder,C2,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Typed placeholder,U,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Typed placeholder,U,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Typed placeholder,U,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Numbered placeholder,S,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Numbered placeholder,S,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Numbered placeholder,S,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Numbered placeholder,C1,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Numbered placeholder,C1,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Numbered placeholder,C1,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Numbered placeholder,C2,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Numbered placeholder,C2,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Numbered placeholder,C2,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Numbered placeholder,U,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Numbered placeholder,U,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Numbered placeholder,U,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Per-trace pseudonym,S,,label_free,6,5340,2755,1584,57.5,29.66,39.14
+Simulated detector (sim.py),Per-trace pseudonym,S,,paper,10,5340,4587,1923,41.92,36.01,38.74
+Simulated detector (sim.py),Per-trace pseudonym,S,,best_f1,8,5340,3703,1865,50.36,34.93,41.25
+Simulated detector (sim.py),Per-trace pseudonym,C1,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Per-trace pseudonym,C1,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Per-trace pseudonym,C1,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Per-trace pseudonym,C2,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Per-trace pseudonym,C2,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Per-trace pseudonym,C2,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Per-trace pseudonym,U,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Per-trace pseudonym,U,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Per-trace pseudonym,U,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Global-key pseudonym,S,,label_free,13,5340,28537,5340,18.71,100.0,31.53
+Simulated detector (sim.py),Global-key pseudonym,S,,paper,10,5340,26013,5340,20.53,100.0,34.06
+Simulated detector (sim.py),Global-key pseudonym,S,,best_f1,4,5340,7729,4036,52.22,75.58,61.76
+Simulated detector (sim.py),Global-key pseudonym,C1,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Global-key pseudonym,C1,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Global-key pseudonym,C1,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Global-key pseudonym,C2,,label_free,6,5340,2830,1589,56.15,29.76,38.9
+Simulated detector (sim.py),Global-key pseudonym,C2,,paper,10,5340,4934,1923,38.97,36.01,37.43
+Simulated detector (sim.py),Global-key pseudonym,C2,,best_f1,8,5340,3870,1865,48.19,34.93,40.5
+Simulated detector (sim.py),Global-key pseudonym,U,,label_free,15,5340,30209,5340,17.68,100.0,30.04
+Simulated detector (sim.py),Global-key pseudonym,U,,paper,10,5340,26360,5340,20.26,100.0,33.69
+Simulated detector (sim.py),Global-key pseudonym,U,,best_f1,4,5340,7785,4044,51.95,75.73,61.62
+Presidio stock,Typed placeholder,S,,label_free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Typed placeholder,S,,paper,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Typed placeholder,S,,best_f1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Typed placeholder,C1,,label_free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Typed placeholder,C1,,paper,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Typed placeholder,C1,,best_f1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Typed placeholder,C2,,label_free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Typed placeholder,C2,,paper,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Typed placeholder,C2,,best_f1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Typed placeholder,U,,label_free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Typed placeholder,U,,paper,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Typed placeholder,U,,best_f1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Numbered placeholder,S,,label_free,13,5340,25772,5324,20.66,99.7,34.22
+Presidio stock,Numbered placeholder,S,,paper,10,5340,22667,5284,23.31,98.95,37.73
+Presidio stock,Numbered placeholder,S,,best_f1,5,5340,8282,4177,50.43,78.22,61.33
+Presidio stock,Numbered placeholder,C1,,label_free,13,5340,25772,5324,20.66,99.7,34.22
+Presidio stock,Numbered placeholder,C1,,paper,10,5340,22667,5284,23.31,98.95,37.73
+Presidio stock,Numbered placeholder,C1,,best_f1,5,5340,8282,4177,50.43,78.22,61.33
+Presidio stock,Numbered placeholder,C2,,label_free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Numbered placeholder,C2,,paper,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Numbered placeholder,C2,,best_f1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Numbered placeholder,U,,label_free,13,5340,25932,5340,20.59,100.0,34.15
+Presidio stock,Numbered placeholder,U,,paper,10,5340,22875,5340,23.34,100.0,37.85
+Presidio stock,Numbered placeholder,U,,best_f1,5,5340,8498,4349,51.18,81.44,62.86
+Presidio stock,Per-trace pseudonym,S,,label_free,16,5340,22984,5325,23.17,99.72,37.6
+Presidio stock,Per-trace pseudonym,S,,paper,10,5340,20666,5201,25.17,97.4,40.0
+Presidio stock,Per-trace pseudonym,S,,best_f1,5,5340,7003,3441,49.14,64.44,55.76
+Presidio stock,Per-trace pseudonym,C1,,label_free,13,5340,25772,5324,20.66,99.7,34.22
+Presidio stock,Per-trace pseudonym,C1,,paper,10,5340,22667,5284,23.31,98.95,37.73
+Presidio stock,Per-trace pseudonym,C1,,best_f1,5,5340,8282,4177,50.43,78.22,61.33
+Presidio stock,Per-trace pseudonym,C2,,label_free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Per-trace pseudonym,C2,,paper,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Per-trace pseudonym,C2,,best_f1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Per-trace pseudonym,U,,label_free,13,5340,25932,5340,20.59,100.0,34.15
+Presidio stock,Per-trace pseudonym,U,,paper,10,5340,22875,5340,23.34,100.0,37.85
+Presidio stock,Per-trace pseudonym,U,,best_f1,5,5340,8498,4349,51.18,81.44,62.86
+Presidio stock,Global-key pseudonym,S,,label_free,15,5340,34061,5340,15.68,100.0,27.11
+Presidio stock,Global-key pseudonym,S,,paper,10,5340,28417,5340,18.79,100.0,31.64
+Presidio stock,Global-key pseudonym,S,,best_f1,4,5340,7466,3777,50.59,70.73,58.99
+Presidio stock,Global-key pseudonym,C1,,label_free,13,5340,25772,5324,20.66,99.7,34.22
+Presidio stock,Global-key pseudonym,C1,,paper,10,5340,22667,5284,23.31,98.95,37.73
+Presidio stock,Global-key pseudonym,C1,,best_f1,5,5340,8282,4177,50.43,78.22,61.33
+Presidio stock,Global-key pseudonym,C2,,label_free,13,5340,24227,5339,22.04,99.98,36.11
+Presidio stock,Global-key pseudonym,C2,,paper,10,5340,21848,5339,24.44,99.98,39.27
+Presidio stock,Global-key pseudonym,C2,,best_f1,5,5340,7829,3911,49.96,73.24,59.4
+Presidio stock,Global-key pseudonym,U,,label_free,13,5340,35486,5340,15.05,100.0,26.16
+Presidio stock,Global-key pseudonym,U,,paper,10,5340,30306,5340,17.62,100.0,29.96
+Presidio stock,Global-key pseudonym,U,,best_f1,4,5340,7947,3918,49.3,73.37,58.97
+Presidio + customer-id pattern,Typed placeholder,S,,label_free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Typed placeholder,S,,paper,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Typed placeholder,S,,best_f1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Typed placeholder,C1,,label_free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Typed placeholder,C1,,paper,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Typed placeholder,C1,,best_f1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Typed placeholder,C2,,label_free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Typed placeholder,C2,,paper,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Typed placeholder,C2,,best_f1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Typed placeholder,U,,label_free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Typed placeholder,U,,paper,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Typed placeholder,U,,best_f1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Numbered placeholder,S,,label_free,9,5340,6749,4928,73.02,92.28,81.53
+Presidio + customer-id pattern,Numbered placeholder,S,,paper,10,5340,7361,4970,67.52,93.07,78.26
+Presidio + customer-id pattern,Numbered placeholder,S,,best_f1,8,5340,6400,4882,76.28,91.42,83.17
+Presidio + customer-id pattern,Numbered placeholder,C1,,label_free,9,5340,6749,4928,73.02,92.28,81.53
+Presidio + customer-id pattern,Numbered placeholder,C1,,paper,10,5340,7361,4970,67.52,93.07,78.26
+Presidio + customer-id pattern,Numbered placeholder,C1,,best_f1,8,5340,6400,4882,76.28,91.42,83.17
+Presidio + customer-id pattern,Numbered placeholder,C2,,label_free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Numbered placeholder,C2,,paper,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Numbered placeholder,C2,,best_f1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Numbered placeholder,U,,label_free,9,5340,7193,5250,72.99,98.31,83.78
+Presidio + customer-id pattern,Numbered placeholder,U,,paper,10,5340,7834,5292,67.55,99.1,80.34
+Presidio + customer-id pattern,Numbered placeholder,U,,best_f1,8,5340,6818,5199,76.25,97.36,85.52
+Presidio + customer-id pattern,Per-trace pseudonym,S,,label_free,9,5340,4823,4301,89.18,80.54,84.64
+Presidio + customer-id pattern,Per-trace pseudonym,S,,paper,10,5340,4955,4343,87.65,81.33,84.37
+Presidio + customer-id pattern,Per-trace pseudonym,S,,best_f1,8,5340,4721,4271,90.47,79.98,84.9
+Presidio + customer-id pattern,Per-trace pseudonym,C1,,label_free,9,5340,6749,4928,73.02,92.28,81.53
+Presidio + customer-id pattern,Per-trace pseudonym,C1,,paper,10,5340,7361,4970,67.52,93.07,78.26
+Presidio + customer-id pattern,Per-trace pseudonym,C1,,best_f1,8,5340,6400,4882,76.28,91.42,83.17
+Presidio + customer-id pattern,Per-trace pseudonym,C2,,label_free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Per-trace pseudonym,C2,,paper,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Per-trace pseudonym,C2,,best_f1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Per-trace pseudonym,U,,label_free,9,5340,7193,5250,72.99,98.31,83.78
+Presidio + customer-id pattern,Per-trace pseudonym,U,,paper,10,5340,7834,5292,67.55,99.1,80.34
+Presidio + customer-id pattern,Per-trace pseudonym,U,,best_f1,8,5340,6818,5199,76.25,97.36,85.52
+Presidio + customer-id pattern,Global-key pseudonym,S,,label_free,15,5340,34091,5340,15.66,100.0,27.09
+Presidio + customer-id pattern,Global-key pseudonym,S,,paper,10,5340,28417,5340,18.79,100.0,31.64
+Presidio + customer-id pattern,Global-key pseudonym,S,,best_f1,4,5340,7452,3773,50.63,70.66,58.99
+Presidio + customer-id pattern,Global-key pseudonym,C1,,label_free,9,5340,6749,4928,73.02,92.28,81.53
+Presidio + customer-id pattern,Global-key pseudonym,C1,,paper,10,5340,7361,4970,67.52,93.07,78.26
+Presidio + customer-id pattern,Global-key pseudonym,C1,,best_f1,8,5340,6400,4882,76.28,91.42,83.17
+Presidio + customer-id pattern,Global-key pseudonym,C2,,label_free,9,5340,6525,5233,80.2,98.0,88.21
+Presidio + customer-id pattern,Global-key pseudonym,C2,,paper,10,5340,6931,5275,76.11,98.78,85.98
+Presidio + customer-id pattern,Global-key pseudonym,C2,,best_f1,8,5340,6278,5173,82.4,96.87,89.05
+Presidio + customer-id pattern,Global-key pseudonym,U,,label_free,13,5340,35470,5340,15.05,100.0,26.17
+Presidio + customer-id pattern,Global-key pseudonym,U,,paper,10,5340,30160,5340,17.71,100.0,30.08
+Presidio + customer-id pattern,Global-key pseudonym,U,,best_f1,4,5340,7927,3917,49.41,73.35,59.05
+none,Metadata only,,L,label_free,2,5340,2,0,0.0,0.0,0.0
+none,Metadata only,,L,paper,10,5340,235,12,5.11,0.22,0.43
+none,Metadata only,,L,best_f1,32,5340,3590,41,1.14,0.77,0.92
+none,Metadata only,,R,label_free,2,5340,2,0,0.0,0.0,0.0
+none,Metadata only,,R,paper,10,5340,163,2,1.23,0.04,0.07
+none,Metadata only,,R,best_f1,128,5340,23145,62,0.27,1.16,0.44
+none,Metadata only,,Q,label_free,4,5340,59,0,0.0,0.0,0.0
+none,Metadata only,,Q,paper,10,5340,462,0,0.0,0.0,0.0
+none,Metadata only,,Q,best_f1,128,5340,47450,38,0.08,0.71,0.14
+none,Metadata only,,K,label_free,2,5340,6,0,0.0,0.0,0.0
+none,Metadata only,,K,paper,10,5340,330,0,0.0,0.0,0.0
+none,Metadata only,,K,best_f1,256,5340,76736,53,0.07,0.99,0.13
+none,Metadata only,,T,label_free,8,5340,19101,14,0.07,0.26,0.11
+none,Metadata only,,T,paper,10,5340,26348,20,0.08,0.37,0.13
+none,Metadata only,,T,best_f1,12,5340,33384,24,0.07,0.45,0.12
+none,Metadata only,,LQ,label_free,7,5340,1594,7,0.44,0.13,0.2
+none,Metadata only,,LQ,paper,10,5340,2944,9,0.31,0.17,0.22
+none,Metadata only,,LQ,best_f1,128,5340,52741,87,0.16,1.63,0.3
+none,Metadata only,,ALL,label_free,15,5340,50425,58,0.12,1.09,0.21
+none,Metadata only,,ALL,paper,10,5340,30053,41,0.14,0.77,0.23
+none,Metadata only,,ALL,best_f1,128,5340,244652,321,0.13,6.01,0.26
+none,Metadata only,S,,label_free,2,5340,0,0,,0.0,0.0
+none,Metadata only,S,,paper,10,5340,0,0,,0.0,0.0
+none,Metadata only,S,,best_f1,2,5340,0,0,,0.0,0.0
+none,Field hash (trace key),,L,label_free,2,5340,2,0,0.0,0.0,0.0
+none,Field hash (trace key),,L,paper,10,5340,235,12,5.11,0.22,0.43
+none,Field hash (trace key),,L,best_f1,32,5340,3590,41,1.14,0.77,0.92
+none,Field hash (trace key),,R,label_free,2,5340,2,0,0.0,0.0,0.0
+none,Field hash (trace key),,R,paper,10,5340,163,2,1.23,0.04,0.07
+none,Field hash (trace key),,R,best_f1,128,5340,23145,62,0.27,1.16,0.44
+none,Field hash (trace key),,Q,label_free,4,5340,59,0,0.0,0.0,0.0
+none,Field hash (trace key),,Q,paper,10,5340,462,0,0.0,0.0,0.0
+none,Field hash (trace key),,Q,best_f1,128,5340,47450,38,0.08,0.71,0.14
+none,Field hash (trace key),,K,label_free,2,5340,6,0,0.0,0.0,0.0
+none,Field hash (trace key),,K,paper,10,5340,330,0,0.0,0.0,0.0
+none,Field hash (trace key),,K,best_f1,256,5340,76736,53,0.07,0.99,0.13
+none,Field hash (trace key),,T,label_free,8,5340,19101,14,0.07,0.26,0.11
+none,Field hash (trace key),,T,paper,10,5340,26348,20,0.08,0.37,0.13
+none,Field hash (trace key),,T,best_f1,12,5340,33384,24,0.07,0.45,0.12
+none,Field hash (trace key),,LQ,label_free,7,5340,1594,7,0.44,0.13,0.2
+none,Field hash (trace key),,LQ,paper,10,5340,2944,9,0.31,0.17,0.22
+none,Field hash (trace key),,LQ,best_f1,128,5340,52741,87,0.16,1.63,0.3
+none,Field hash (trace key),,E,label_free,6,5340,461,0,0.0,0.0,0.0
+none,Field hash (trace key),,E,paper,10,5340,1059,1,0.09,0.02,0.03
+none,Field hash (trace key),,E,best_f1,64,5340,28318,27,0.1,0.51,0.16
+none,Field hash (trace key),,LE,label_free,7,5340,2363,8,0.34,0.15,0.21
+none,Field hash (trace key),,LE,paper,10,5340,3951,12,0.3,0.22,0.26
+none,Field hash (trace key),,LE,best_f1,32,5340,10056,21,0.21,0.39,0.27
+none,Field hash (trace key),,H,label_free,2,5340,0,0,,0.0,0.0
+none,Field hash (trace key),,H,paper,10,5340,0,0,,0.0,0.0
+none,Field hash (trace key),,H,best_f1,2,5340,0,0,,0.0,0.0
+none,Field hash (trace key),,ALL,label_free,15,5340,53800,65,0.12,1.22,0.22
+none,Field hash (trace key),,ALL,paper,10,5340,32778,48,0.15,0.9,0.25
+none,Field hash (trace key),,ALL,best_f1,128,5340,273971,335,0.12,6.27,0.24
+none,Field hash (trace key),S,,label_free,2,5340,0,0,,0.0,0.0
+none,Field hash (trace key),S,,paper,10,5340,0,0,,0.0,0.0
+none,Field hash (trace key),S,,best_f1,2,5340,0,0,,0.0,0.0
+none,Field hash (global key),,L,label_free,2,5340,2,0,0.0,0.0,0.0
+none,Field hash (global key),,L,paper,10,5340,235,12,5.11,0.22,0.43
+none,Field hash (global key),,L,best_f1,32,5340,3590,41,1.14,0.77,0.92
+none,Field hash (global key),,R,label_free,2,5340,2,0,0.0,0.0,0.0
+none,Field hash (global key),,R,paper,10,5340,163,2,1.23,0.04,0.07
+none,Field hash (global key),,R,best_f1,128,5340,23145,62,0.27,1.16,0.44
+none,Field hash (global key),,Q,label_free,4,5340,59,0,0.0,0.0,0.0
+none,Field hash (global key),,Q,paper,10,5340,462,0,0.0,0.0,0.0
+none,Field hash (global key),,Q,best_f1,128,5340,47450,38,0.08,0.71,0.14
+none,Field hash (global key),,K,label_free,2,5340,6,0,0.0,0.0,0.0
+none,Field hash (global key),,K,paper,10,5340,330,0,0.0,0.0,0.0
+none,Field hash (global key),,K,best_f1,256,5340,76736,53,0.07,0.99,0.13
+none,Field hash (global key),,T,label_free,8,5340,19101,14,0.07,0.26,0.11
+none,Field hash (global key),,T,paper,10,5340,26348,20,0.08,0.37,0.13
+none,Field hash (global key),,T,best_f1,12,5340,33384,24,0.07,0.45,0.12
+none,Field hash (global key),,LQ,label_free,7,5340,1594,7,0.44,0.13,0.2
+none,Field hash (global key),,LQ,paper,10,5340,2944,9,0.31,0.17,0.22
+none,Field hash (global key),,LQ,best_f1,128,5340,52741,87,0.16,1.63,0.3
+none,Field hash (global key),,E,label_free,6,5340,461,0,0.0,0.0,0.0
+none,Field hash (global key),,E,paper,10,5340,1059,1,0.09,0.02,0.03
+none,Field hash (global key),,E,best_f1,64,5340,28318,27,0.1,0.51,0.16
+none,Field hash (global key),,LE,label_free,7,5340,2363,8,0.34,0.15,0.21
+none,Field hash (global key),,LE,paper,10,5340,3951,12,0.3,0.22,0.26
+none,Field hash (global key),,LE,best_f1,32,5340,10056,21,0.21,0.39,0.27
+none,Field hash (global key),,H,label_free,13,5340,27109,5340,19.7,100.0,32.91
+none,Field hash (global key),,H,paper,10,5340,24779,5340,21.55,100.0,35.46
+none,Field hash (global key),,H,best_f1,4,5340,5068,2717,53.61,50.88,52.21
+none,Field hash (global key),,ALL,label_free,15,5340,81184,5340,6.58,100.0,12.34
+none,Field hash (global key),,ALL,paper,10,5340,57400,5340,9.3,100.0,17.02
+none,Field hash (global key),,ALL,best_f1,4,5340,12519,2727,21.78,51.07,30.54
+none,Field hash (global key),S,,label_free,13,5340,27109,5340,19.7,100.0,32.91
+none,Field hash (global key),S,,paper,10,5340,24779,5340,21.55,100.0,35.46
+none,Field hash (global key),S,,best_f1,5,5340,8561,3832,44.76,71.76,55.13

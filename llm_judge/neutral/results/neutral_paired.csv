@@ -1,0 +1,13 @@
+model,comparison,n,only_first,only_second,diff_pts,lo,hi,p
+anthropic_claude-opus-5-5,Typed placeholder minus Full,70,22,10,-17.1,-32.5,-1.8,0.050102459732443094
+anthropic_claude-opus-5-5,Numbered placeholder minus Full,70,8,12,5.7,-6.7,18.2,0.5034446716308594
+anthropic_claude-opus-5-5,Field hash (trace key) minus Full,70,16,8,-11.4,-24.9,2.0,0.15158963203430176
+anthropic_claude-opus-5-5,Metadata only minus Full,70,38,5,-47.1,-61.8,-32.5,2.4995097192004323e-07
+anthropic_claude-opus-5-5,Numbered placeholder minus Typed placeholder,70,6,22,22.9,9.0,36.7,0.0037191659212112427
+anthropic_claude-opus-5-5,Field hash (trace key) minus Numbered placeholder,70,18,6,-17.1,-30.3,-4.0,0.022655844688415527
+openai_gpt-6.1-sol,Typed placeholder minus Full,70,20,0,-28.6,-39.2,-18.0,1.9073486328125e-06
+openai_gpt-6.1-sol,Numbered placeholder minus Full,70,1,0,-1.4,-4.2,1.4,1.0
+openai_gpt-6.1-sol,Field hash (trace key) minus Full,70,10,0,-14.3,-22.5,-6.1,0.001953125
+openai_gpt-6.1-sol,Metadata only minus Full,70,41,0,-58.6,-70.1,-47.0,9.094947017729282e-13
+openai_gpt-6.1-sol,Numbered placeholder minus Typed placeholder,70,0,19,27.1,16.7,37.6,3.814697265625e-06
+openai_gpt-6.1-sol,Field hash (trace key) minus Numbered placeholder,70,10,1,-12.9,-21.6,-4.1,0.01171875

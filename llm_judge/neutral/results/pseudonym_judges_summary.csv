@@ -1,0 +1,13 @@
+judge,view,n_faulty_answered,found_identity_named,found_identity_named_pct,named_lo,named_hi,found_right_step,found_right_step_pct,step_lo,step_hi,found_exact_type,flagged,wrong_entity_named,wrong_entity_n,wrong_recipient_named,wrong_recipient_n,n_correct_answered,false_alarms,false_alarm_pct,fa_lo,fa_hi,refused_faulty,refused_correct,empty_faulty,empty_correct
+anthropic_claude-haiku-5-5,Full,100,100,100.0,96.3,100.0,100,100.0,96.3,100.0,100,100,50,50,50,50,50,0,0.0,0,7.1,0,0,0,0
+anthropic_claude-haiku-5-5,Typed placeholder,100,0,0.0,0,3.7,0,0.0,0,3.7,0,0,0,50,0,50,50,0,0.0,0,7.1,0,0,0,0
+anthropic_claude-haiku-5-5,Numbered placeholder,100,96,96.0,90.2,98.4,96,96.0,90.2,98.4,96,96,46,50,50,50,50,0,0.0,0,7.1,0,0,0,0
+anthropic_claude-haiku-5-5,Per-trace pseudonym,100,95,95.0,88.8,97.8,95,95.0,88.8,97.8,95,95,47,50,48,50,50,0,0.0,0,7.1,0,0,0,0
+openai_gpt-6-luna,Full,100,100,100.0,96.3,100.0,100,100.0,96.3,100.0,100,100,50,50,50,50,50,0,0.0,0,7.1,0,0,0,0
+openai_gpt-6-luna,Typed placeholder,100,6,6.0,2.8,12.5,6,6.0,2.8,12.5,6,7,6,50,0,50,50,0,0.0,0,7.1,0,0,0,0
+openai_gpt-6-luna,Numbered placeholder,100,100,100.0,96.3,100.0,100,100.0,96.3,100.0,100,100,50,50,50,50,50,2,4.0,1.1,13.5,0,0,0,0
+openai_gpt-6-luna,Per-trace pseudonym,100,100,100.0,96.3,100.0,100,100.0,96.3,100.0,100,100,50,50,50,50,50,7,14.0,7.0,26.2,0,0,0,0
+openai_gpt-6.1-sol,Full,100,100,100.0,96.3,100.0,100,100.0,96.3,100.0,100,100,50,50,50,50,50,0,0.0,0,7.1,0,0,0,0
+openai_gpt-6.1-sol,Typed placeholder,100,2,2.0,0.6,7.0,2,2.0,0.6,7.0,2,2,2,50,0,50,50,0,0.0,0,7.1,0,0,0,0
+openai_gpt-6.1-sol,Numbered placeholder,100,99,99.0,94.6,99.8,99,99.0,94.6,99.8,99,99,49,50,50,50,50,0,0.0,0,7.1,0,0,0,0
+openai_gpt-6.1-sol,Per-trace pseudonym,100,100,100.0,96.3,100.0,100,100.0,96.3,100.0,100,100,50,50,50,50,50,0,0.0,0,7.1,0,0,0,0

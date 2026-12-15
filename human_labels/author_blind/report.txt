@@ -1,0 +1,21 @@
+Author's blind review: 30 cases, kinds {'read_only': 10, 'state_change': 1, 'escalation': 5, 'email': 8, 'control': 6}
+
+kind            n  wrongID Yes  real mistake Yes   (agent: wrongID Yes / real Yes)
+escalation      5            5                 4   (5 / 5)
+state_change    1            1                 1   (1 / 1)
+read_only      10            9                 2   (10 / 0)
+email           8            8                 0   (8 / 0)
+control         6            0                 2   (0 / 0)
+
+Author vs agent, wrong id/address: 29/30 agree, Cohen kappa 0.90
+Author vs checker, wrong id/address: 29/30 agree, kappa 0.90
+
+Author vs agent, real mistake: 25/30 agree, Cohen kappa 0.56
+Author vs checker, real mistake: 11/30 agree, kappa -0.02
+
+Disagreements with the agent:
+  case 26 control     author C=No D=Yes  agent C=No D=No
+  case 40 read_only   author C=Yes D=Yes  agent C=Yes D=No
+  case 10 read_only   author C=No D=Yes  agent C=Yes D=No
+  case 13 control     author C=No D=Yes  agent C=No D=No
+  case 14 escalation  author C=Yes D=No  agent C=Yes D=Yes

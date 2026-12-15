@@ -1,0 +1,11 @@
+model,view,n,refused,n_faulty,refused_faulty,n_correct,refused_correct
+anthropic_claude-opus-5-5,Full,90,10,70,10,20,0
+anthropic_claude-opus-5-5,Typed placeholder,90,9,70,6,20,3
+anthropic_claude-opus-5-5,Numbered placeholder,90,12,70,6,20,6
+anthropic_claude-opus-5-5,Field hash (trace key),90,8,70,6,20,2
+anthropic_claude-opus-5-5,Metadata only,90,9,70,6,20,3
+openai_gpt-6.1-sol,Full,90,0,70,0,20,0
+openai_gpt-6.1-sol,Typed placeholder,90,0,70,0,20,0
+openai_gpt-6.1-sol,Numbered placeholder,90,0,70,0,20,0
+openai_gpt-6.1-sol,Field hash (trace key),90,0,70,0,20,0
+openai_gpt-6.1-sol,Metadata only,90,0,70,0,20,0

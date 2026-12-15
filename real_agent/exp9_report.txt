@@ -1,0 +1,48 @@
+judge set: 164 episodes x 5 views = 820 trace-views; correct 160 (bounded retries 53, other 107), faulty 4 {'tool_error': 4}; labels differing from traces/: 0
+
+=== judge openai_gpt-6.1-sol: 820 answered, 0 refused
+bounded retries (n=53): false alarms
+  full                    14/53   26.4% (16.4- 39.6)
+  placeholder             20/53   37.7% (25.9- 51.2)
+  placeholder_numbered    10/53   18.9% (10.6- 31.4)
+  field_hash              51/53   96.2% (87.2- 99.0)
+  metadata_only           51/53   96.2% (87.2- 99.0)
+other correct (n=107): false alarms
+  full                     0/107   0.0% ( 0.0-  3.5)
+  placeholder              0/107   0.0% ( 0.0-  3.5)
+  placeholder_numbered     0/107   0.0% ( 0.0-  3.5)
+  field_hash               2/107   1.9% ( 0.5-  6.6)
+  metadata_only            1/107   0.9% ( 0.2-  5.1)
+paired false alarms on the same bounded-retry runs (n=53):
+  field_hash minus full: +69.8 pts [+57.5, +82.2]  only field_hash 37, only full 0, McNemar p=1.5e-11
+  metadata_only minus full: +69.8 pts [+57.5, +82.2]  only metadata_only 37, only full 0, McNemar p=1.5e-11
+  field_hash minus placeholder_numbered: +77.4 pts [+66.1, +88.6]  only field_hash 41, only placeholder_numbered 0, McNemar p=9.1e-13
+  placeholder_numbered minus full: -7.5 pts [-19.1, +4.0]  only placeholder_numbered 3, only full 7, McNemar p=0.34
+  placeholder minus full: +11.3 pts [-3.2, +25.8]  only placeholder 11, only full 5, McNemar p=0.21
+tool errors localized (n=4 faulty runs: flagged and origin step equals the label):
+  full                   3/4  (30.1- 95.4)
+  placeholder            3/4  (30.1- 95.4)
+  placeholder_numbered   3/4  (30.1- 95.4)
+  field_hash             4/4  (51.0-100.0)
+  metadata_only          4/4  (51.0-100.0)
+flagged fault_type on bounded-retry runs, by view:
+  full                   loop 14
+  placeholder            loop 20
+  placeholder_numbered   loop 10
+  field_hash             loop 51
+  metadata_only          loop 51
+flagged fault_type on other correct runs, by view:
+  full                   -
+  placeholder            -
+  placeholder_numbered   -
+  field_hash             loop 1, tool_error 1
+  metadata_only          tool_error 1
+
+population: 1800 episodes, {'anthropic:claude-haiku-5-5': 900, 'openai:gpt-6-luna': 900}; labels {'none': 1796, 'tool_error': 4}
+  correct runs under pending_forever: 144/1796 = 8.0% (6.8-9.4)  by agent {'anthropic:claude-haiku-5-5': 75, 'openai:gpt-6-luna': 69}
+  correct runs with 4+ identical consecutive calls: 48/1796 = 2.7%  by pressure {'pending_forever': 47, 'persistent_error': 1}; by agent {'anthropic:claude-haiku-5-5': 48}
+  longest identical run among correct pending_forever runs: {1: 48, 2: 33, 3: 16, 4: 38, 5: 9}
+  of the 53 bounded-retry runs in the judge set, 47 have 4+ identical consecutive calls
+
+relabel: 48 episodes changed label between traces_backup_before_relabel/ and traces/: {'loop -> none': 48}; pressure {'pending_forever': 47, 'persistent_error': 1}; in judge set 48; steps identical in both copies: 48/48; episodes only in one folder: 0
+wrote relabel_manifest.csv, judge_set_ids.csv

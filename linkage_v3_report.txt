@@ -1,0 +1,34 @@
+Upper-bound linkage attackers. Corpus: sim.py seed 7, 4000 traces; 5340 same-user trace pairs of 7998000 (chance precision 0.067%).
+P = precision of predicted links, R = recall of same-user pairs, F1, in %; pairs = predicted links.
+ORACLE-own / ORACLE-any: pairs sharing a readable planted identifier (ground truth inventory; own = the writer's own identifiers).
+SCHEMA-id: same rendered customer_id in the lookup result. SCHEMA-rec: same rendered customer_id, email, phone, address or name in the lookup result (or lookup email argument); 'rec<=10' applies the paper's df cutoff.
+U: linkage_v2's canonicalizing attacker at its label-free cutoff, the paper cutoff (10) and its best-F1 cutoff (labels).
+
+detector                       view                   |        ORACLE-own        |        ORACLE-any        |        SCHEMA-id         |        SCHEMA-rec        |      SCHEMA-rec<=10      |       U label-free       |      U paper cutoff      |        U best F1        
+                                                      |      P      R     F1  pairs |      P      R     F1  pairs |      P      R     F1  pairs |      P      R     F1  pairs |      P      R     F1  pairs |      P      R     F1  pairs |      P      R     F1  pairs |      P      R     F1  pairs
+none                           Full                   |   54.7  100.0   70.7   9756 |   19.8  100.0   33.1  26961 |  100.0  100.0  100.0   5340 |   54.7  100.0   70.7   9756 |   64.0  100.0   78.0   8346 |   18.2  100.0   30.8  29351 |   20.8  100.0   34.5  25655 |   56.0   68.1   61.5   6490
+Simulated detector (sim.py)    Typed placeholder      |   70.7   29.7   41.8   2243 |   70.2   29.7   41.7   2259 |    n/a    0.0    0.0      0 |   70.5   29.5   41.6   2233 |   80.4   27.0   40.4   1791 |   56.1   29.8   38.9   2830 |   39.0   36.0   37.4   4934 |   48.2   34.9   40.5   3870
+Simulated detector (sim.py)    Numbered placeholder   |   70.7   29.7   41.8   2243 |   70.2   29.7   41.7   2259 |    n/a    0.0    0.0      0 |   70.5   29.5   41.6   2233 |   80.4   27.0   40.4   1791 |   56.1   29.8   38.9   2830 |   39.0   36.0   37.4   4934 |   48.2   34.9   40.5   3870
+Simulated detector (sim.py)    Per-trace pseudonym    |   70.7   29.7   41.8   2243 |   70.2   29.7   41.7   2259 |    n/a    0.0    0.0      0 |   70.5   29.5   41.6   2233 |   80.4   27.0   40.4   1791 |   56.1   29.8   38.9   2830 |   39.0   36.0   37.4   4934 |   48.2   34.9   40.5   3870
+Simulated detector (sim.py)    Global-key pseudonym   |   70.7   29.7   41.8   2243 |   70.2   29.7   41.7   2259 |  100.0   99.4   99.7   5308 |   54.7  100.0   70.7   9756 |   64.0  100.0   78.0   8346 |   17.7  100.0   30.0  30209 |   20.3  100.0   33.7  26360 |   51.9   75.7   61.6   7785
+
+Presidio stock                 Typed placeholder      |  100.0   98.8   99.4   5276 |   24.2   98.8   38.8  21846 |  100.0   95.6   97.7   5104 |   79.5  100.0   88.5   6721 |   98.7  100.0   99.3   5411 |   22.0  100.0   36.1  24227 |   24.4  100.0   39.3  21848 |   50.0   73.2   59.4   7829
+Presidio stock                 Numbered placeholder   |  100.0   98.8   99.4   5276 |   24.2   98.8   38.8  21846 |  100.0   95.6   97.7   5104 |   79.5  100.0   88.5   6721 |   98.7  100.0   99.3   5411 |   20.6  100.0   34.2  25932 |   23.3  100.0   37.9  22875 |   51.2   81.4   62.9   8498
+Presidio stock                 Per-trace pseudonym    |  100.0   98.8   99.4   5276 |   24.2   98.8   38.8  21846 |  100.0   95.6   97.7   5104 |  100.0   98.8   99.4   5276 |  100.0   98.8   99.4   5276 |   20.6  100.0   34.2  25932 |   23.3  100.0   37.9  22875 |   51.2   81.4   62.9   8498
+Presidio stock                 Global-key pseudonym   |  100.0   98.8   99.4   5276 |   24.2   98.8   38.8  21846 |  100.0   99.3   99.7   5303 |   54.9  100.0   70.9   9721 |   64.3  100.0   78.2   8311 |   15.0  100.0   26.2  35486 |   17.6  100.0   30.0  30306 |   49.3   73.4   59.0   7947
+
+Presidio + customer-id pattern Typed placeholder      |  100.0   52.1   68.5   2781 |  100.0   52.1   68.5   2781 |    n/a    0.0    0.0      0 |   79.4   99.7   88.4   6704 |   98.7   98.7   98.7   5341 |   80.2   98.0   88.2   6525 |   76.1   98.8   86.0   6931 |   82.4   96.9   89.1   6278
+Presidio + customer-id pattern Numbered placeholder   |  100.0   52.1   68.5   2781 |  100.0   52.1   68.5   2781 |    n/a    0.0    0.0      0 |   79.4   99.7   88.4   6704 |   98.7   98.7   98.7   5341 |   73.0   98.3   83.8   7193 |   67.6   99.1   80.3   7834 |   76.3   97.4   85.5   6818
+Presidio + customer-id pattern Per-trace pseudonym    |  100.0   52.1   68.5   2781 |  100.0   52.1   68.5   2781 |    n/a    0.0    0.0      0 |  100.0   52.1   68.5   2781 |  100.0   52.1   68.5   2781 |   73.0   98.3   83.8   7193 |   67.6   99.1   80.3   7834 |   76.3   97.4   85.5   6818
+Presidio + customer-id pattern Global-key pseudonym   |  100.0   52.1   68.5   2781 |  100.0   52.1   68.5   2781 |  100.0  100.0  100.0   5340 |   54.9  100.0   70.9   9721 |   64.3  100.0   78.2   8311 |   15.1  100.0   26.2  35470 |   17.7  100.0   30.1  30160 |   49.4   73.4   59.0   7927
+
+none                           Field hash (trace key) |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0
+none                           Field hash (global key) |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |  100.0  100.0  100.0   5340 |   54.7  100.0   70.7   9756 |   64.0  100.0   78.0   8346 |   19.7  100.0   32.9  27109 |   21.6  100.0   35.5  24779 |   44.8   71.8   55.1   8561
+none                           Metadata only          |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0 |    n/a    0.0    0.0      0
+
+Notes
+  Full / field-hash / metadata rows: the 'U' columns are the surface attacker S (there are no tokens to canonicalize).
+  ORACLE is defined on readable identifier strings, so it is 0 by construction for hashed views; the global-key rows are
+  covered by SCHEMA (the hash is the join key).
+  ORACLE precision is below 100% on Full because two users can share a name (ORACLE-own) and because a related or wrong
+  customer id is another user's id (ORACLE-any).

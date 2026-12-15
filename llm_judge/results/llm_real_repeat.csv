@@ -1,0 +1,3 @@
+run,n,agent_acc,step_acc
+full run 1,60,66.7,61.7
+full run 2,60,65.0,55.0

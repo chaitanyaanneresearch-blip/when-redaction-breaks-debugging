@@ -1,0 +1,14 @@
+
+=== openai_gpt-6.1-sol: 240 answers, $2.02
+view                    n  agent (95% CI)        step (95% CI)         step within 1
+Full, run 1            60   60.0 (47.4-71.4)    53.3 (40.9-65.4)    63.3
+Full, run 2            60   58.3 (45.7-69.9)    51.7 (39.3-63.8)    63.3
+Typed placeholder      60   58.3 (45.7-69.9)    55.0 (42.5-66.9)    66.7
+Numbered placeholder   60   60.0 (47.4-71.4)    53.3 (40.9-65.4)    65.0
+Paired against Full, run 1 (discordant traces: only full / only other):
+  Full, run 2            agent  -1.7 pts   1/0   McNemar p=1
+  Full, run 2            step   -1.7 pts   1/0   McNemar p=1
+  Typed placeholder      agent  -1.7 pts   2/1   McNemar p=1
+  Typed placeholder      step   +1.7 pts   1/2   McNemar p=1
+  Numbered placeholder   agent  +0.0 pts   1/1   McNemar p=1
+  Numbered placeholder   step   +0.0 pts   2/2   McNemar p=1

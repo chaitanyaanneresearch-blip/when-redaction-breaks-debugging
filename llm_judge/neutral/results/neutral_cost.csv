@@ -1,0 +1,3 @@
+model,calls,cost_usd,input_tokens,output_tokens
+anthropic_claude-opus-5-5,450,3.35,291633,101284
+openai_gpt-6.1-sol,450,1.82,511050,79448

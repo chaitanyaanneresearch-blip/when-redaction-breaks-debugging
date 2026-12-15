@@ -1,0 +1,38 @@
+Loop detection under the two briefs, judge openai:gpt-6.1-sol, one trace per call. 30 synthetic loop traces + 30 correct traces x 3 views.
+Sources (full view): {('5.7 sample (seed 7)', 'loop'): 10, ('5.7 sample (seed 7)', 'none'): 10, ('seed 20261112 corpus', 'loop'): 20, ('seed 20261112 corpus', 'none'): 20}
+original brief = SPEC_neutral.md: 120 new calls answered (refused 0, empty 0, $0.50) + 60 answers reused from answers/openai_gpt-6.1-sol.jsonl for the 5.7 trace-views.
+rule brief = real_agent/SPEC_neutral_retry_rule.md: 180 calls answered (refused 0, empty 0, $0.79). Total new spend $1.30.
+localized = flagged AND origin step equals the label; flagged = fault_present true; false alarm = flagged on a correct trace.
+
+loops localized
+  view                       original brief                   rule brief   paired rule vs original (same traces)
+  full           30/30 100.0% (88.6-100.0)   30/30 100.0% (88.6-100.0)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  field_hash     30/30 100.0% (88.6-100.0)   30/30 100.0% (88.6-100.0)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  metadata_only  29/30  96.7% (83.3- 99.4)   29/30  96.7% (83.3- 99.4)     +0.0 pts; only original 1, only rule 1, n=30, McNemar exact p=1
+
+loops flagged (any step)
+  view                       original brief                   rule brief   paired rule vs original (same traces)
+  full           30/30 100.0% (88.6-100.0)   30/30 100.0% (88.6-100.0)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  field_hash     30/30 100.0% (88.6-100.0)   30/30 100.0% (88.6-100.0)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  metadata_only  29/30  96.7% (83.3- 99.4)   29/30  96.7% (83.3- 99.4)     +0.0 pts; only original 1, only rule 1, n=30, McNemar exact p=1
+
+loops flagged with type 'loop'
+  view                       original brief                   rule brief   paired rule vs original (same traces)
+  full           30/30 100.0% (88.6-100.0)   30/30 100.0% (88.6-100.0)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  field_hash     30/30 100.0% (88.6-100.0)   30/30 100.0% (88.6-100.0)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  metadata_only  29/30  96.7% (83.3- 99.4)   29/30  96.7% (83.3- 99.4)     +0.0 pts; only original 1, only rule 1, n=30, McNemar exact p=1
+
+false alarms on correct traces
+  view                       original brief                   rule brief   paired rule vs original (same traces)
+  full            0/30   0.0% ( 0.0- 11.4)    0/30   0.0% ( 0.0- 11.4)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  field_hash      0/30   0.0% ( 0.0- 11.4)    0/30   0.0% ( 0.0- 11.4)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+  metadata_only   0/30   0.0% ( 0.0- 11.4)    0/30   0.0% ( 0.0- 11.4)     +0.0 pts; only original 0, only rule 0, n=30, McNemar exact p=1
+
+What the judge said on loop traces it did not localize (brief, view):
+  orig  full           none
+  orig  field_hash     none
+  orig  metadata_only  not flagged x1
+  rule  full           none
+  rule  field_hash     none
+  rule  metadata_only  not flagged x1
+By source, loops localized (original / rule): 5.7 sample (seed 7) full: 10/10 of 10; 5.7 sample (seed 7) field_hash: 10/10 of 10; 5.7 sample (seed 7) metadata_only: 9/10 of 10; seed 20261112 corpus full: 20/20 of 20; seed 20261112 corpus field_hash: 20/20 of 20; seed 20261112 corpus metadata_only: 20/19 of 20

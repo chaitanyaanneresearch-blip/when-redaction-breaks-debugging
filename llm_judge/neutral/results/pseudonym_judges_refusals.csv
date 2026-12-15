@@ -1,0 +1,13 @@
+judge,view,called,answered,refused,empty
+anthropic_claude-haiku-5-5,Full,150,150,0,0
+anthropic_claude-haiku-5-5,Typed placeholder,150,150,0,0
+anthropic_claude-haiku-5-5,Numbered placeholder,150,150,0,0
+anthropic_claude-haiku-5-5,Per-trace pseudonym,150,150,0,0
+openai_gpt-6-luna,Full,150,150,0,0
+openai_gpt-6-luna,Typed placeholder,150,150,0,0
+openai_gpt-6-luna,Numbered placeholder,150,150,0,0
+openai_gpt-6-luna,Per-trace pseudonym,150,150,0,0
+openai_gpt-6.1-sol,Full,150,150,0,0
+openai_gpt-6.1-sol,Typed placeholder,150,150,0,0
+openai_gpt-6.1-sol,Numbered placeholder,150,150,0,0
+openai_gpt-6.1-sol,Per-trace pseudonym,150,150,0,0

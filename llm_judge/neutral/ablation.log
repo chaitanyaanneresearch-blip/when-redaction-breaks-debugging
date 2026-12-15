@@ -1,0 +1,92 @@
+openai:gpt-6.1-sol: 0 done, 90 to run
+anthropic:claude-opus-5-5: 0 done, 90 to run
+  ERR  ERR  ERR T-dq2ttvbz  T-g8yjfkvn RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+RefusalBreaker  claude-opus-5-5: circuit open after 3 refusals in a rowT-tep7ttbj 
+RefusalBreaker claude-opus-5-5: 3 refusals in a row; stopping calls to protect the account
+  ERR  ERR  ERR T-mtbk9v7p RefusalBreaker  T-z5srmwsu T-5d4uhmr4 claude-opus-5-5: circuit open after 3 refusals in a row
+ RefusalBreakerRefusalBreaker    ERRclaude-opus-5-5: circuit open after 3 refusals in a row T-hs6e9mq9
+ claude-opus-5-5: circuit open after 3 refusals in a row
+RefusalBreaker   ERRclaude-opus-5-5: circuit open after 3 refusals in a row
+   ERRT-cupbqfb3   ERRRefusalBreaker T-9kgf6z4e T-5q6cdgye claude-opus-5-5: circuit open after 3 refusals in a row RefusalBreaker RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+
+ claude-opus-5-5: circuit open after 3 refusals in a row  ERR
+  ERR  T-5bkcdjdeT-9qssbb23  ERR  RefusalBreaker T-jpnwpwrm claude-opus-5-5: circuit open after 3 refusals in a row
+ RefusalBreakerRefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+   ERRclaude-opus-5-5: circuit open after 3 refusals in a row 
+T-jrhspnhk  ERR RefusalBreaker   ERR claude-opus-5-5: circuit open after 3 refusals in a row
+ T-9ftewu9aT-we233r8y   ERR RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+T-6jgtk9yy  RefusalBreaker   ERRclaude-opus-5-5: circuit open after 3 refusals in a row 
+RefusalBreakerT-n8evrj7e   ERRRefusalBreaker T-j3rsrfpb RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+  claude-opus-5-5: circuit open after 3 refusals in a row
+claude-opus-5-5: circuit open after 3 refusals in a row  ERR
+  ERR    ERRT-x6qhdsa8 T-txfhhk5q RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+T-3gfxvw2b  RefusalBreaker  ERR  T-z74pnxn2 RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+claude-opus-5-5: circuit open after 3 refusals in a rowRefusalBreaker 
+  ERRclaude-opus-5-5: circuit open after 3 refusals in a row
+  ERR   ERR T-grgbvfpn  RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+T-gm3runhpT-3rybfd7z RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+ RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+  ERR  ERR  T-d7fkpwejT-45un4f2d  ERR RefusalBreaker  claude-opus-5-5: circuit open after 3 refusals in a row T-6tbg5knj
+ RefusalBreakerRefusalBreaker   ERR claude-opus-5-5: circuit open after 3 refusals in a row
+claude-opus-5-5: circuit open after 3 refusals in a row 
+  ERR  ERR T-5uwd2tnv RefusalBreakerT-7k83sevg  claude-opus-5-5: circuit open after 3 refusals in a rowRefusalBreaker 
+claude-opus-5-5: circuit open after 3 refusals in a row T-rf74zzeq  ERR 
+T-wtbnzceu  RefusalBreaker RefusalBreaker  ERRclaude-opus-5-5: circuit open after 3 refusals in a row 
+claude-opus-5-5: circuit open after 3 refusals in a row 
+T-d89m72zx   ERRRefusalBreaker T-m8rwrsgb  RefusalBreaker   ERRclaude-opus-5-5: circuit open after 3 refusals in a row T-dwdqyfuxclaude-opus-5-5: circuit open after 3 refusals in a row
+
+ RefusalBreaker  ERR  claude-opus-5-5: circuit open after 3 refusals in a rowT-u4pygn25  ERR
+  RefusalBreaker T-392g4ht2claude-opus-5-5: circuit open after 3 refusals in a row RefusalBreaker 
+  ERR   ERRclaude-opus-5-5: circuit open after 3 refusals in a row T-ddated75
+ T-pmtd6n93   ERRRefusalBreaker  claude-opus-5-5: circuit open after 3 refusals in a row
+T-uh5bkprrRefusalBreaker   ERR  claude-opus-5-5: circuit open after 3 refusals in a row
+T-rzes7cruRefusalBreaker   ERR claude-opus-5-5: circuit open after 3 refusals in a row T-3nxjnkqvRefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+ 
+RefusalBreaker  ERR   ERRclaude-opus-5-5: circuit open after 3 refusals in a row T-ky23fjab RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+
+ T-2m9vztcs  ERR   ERR RefusalBreaker  claude-opus-5-5: circuit open after 3 refusals in a row
+T-33c284y5T-74cap6fm    ERRRefusalBreakerRefusalBreaker  T-6z5b5254  claude-opus-5-5: circuit open after 3 refusals in a row
+claude-opus-5-5: circuit open after 3 refusals in a rowRefusalBreaker
+ claude-opus-5-5: circuit open after 3 refusals in a row
+  ERR   ERR   ERRT-xp33ksr7  T-uakgu6ttRefusalBreaker RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+ T-zw2sh79tclaude-opus-5-5: circuit open after 3 refusals in a row RefusalBreaker 
+claude-opus-5-5: circuit open after 3 refusals in a row
+  ERR  ERR T-mvuwfk5v  RefusalBreakerT-yabrk4zm   ERR  T-4t2buw4bclaude-opus-5-5: circuit open after 3 refusals in a rowRefusalBreaker  claude-opus-5-5: circuit open after 3 refusals in a row
+RefusalBreaker
+   ERRclaude-opus-5-5: circuit open after 3 refusals in a row 
+  ERR T-zhh8y73f RefusalBreakerT-uguhfu8q  ERR   T-hph83v9y RefusalBreakerRefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+ claude-opus-5-5: circuit open after 3 refusals in a rowclaude-opus-5-5: circuit open after 3 refusals in a row
+
+  ERR   ERR  ERR T-3p6w5fduT-q3rsxchr  T-trqkbey2 RefusalBreaker  claude-opus-5-5: circuit open after 3 refusals in a rowRefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+
+RefusalBreaker  ERR  ERR  T-u8mntjkp  RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+T-f4w8pf3fclaude-opus-5-5: circuit open after 3 refusals in a row 
+RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+  ERR   ERR T-95rfcuds  ERR  T-zr2mb475 RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a rowT-5frhpjkj RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+RefusalBreaker
+   ERR  ERR claude-opus-5-5: circuit open after 3 refusals in a row 
+T-zyt4tacm   ERR RefusalBreakerT-r8ytvkkt RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+T-4g265ae6 claude-opus-5-5: circuit open after 3 refusals in a row  ERR  RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a rowT-6tj658k9 
+RefusalBreaker
+ claude-opus-5-5: circuit open after 3 refusals in a row  ERR  ERR 
+T-6emw7ynj T-awz4cwun   ERR RefusalBreakerT-t363jrb4 RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+  RefusalBreakerclaude-opus-5-5: circuit open after 3 refusals in a row  ERR
+ T-heegz96p   ERRRefusalBreaker  claude-opus-5-5: circuit open after 3 refusals in a row claude-opus-5-5: circuit open after 3 refusals in a row
+
+T-xtss3ajp RefusalBreaker  ERR   ERR T-bx7zuuf4T-s7rgkdrb  claude-opus-5-5: circuit open after 3 refusals in a row
+ RefusalBreakerRefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a row
+ claude-opus-5-5: circuit open after 3 refusals in a row
+  ERR  ERR T-6g8qhstx RefusalBreaker    ERR T-8a26rtcu RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a rowclaude-opus-5-5: circuit open after 3 refusals in a row
+T-3re7bk6q
+   ERRRefusalBreaker   ERR claude-opus-5-5: circuit open after 3 refusals in a rowT-my5khm8t 
+RefusalBreaker    ERR claude-opus-5-5: circuit open after 3 refusals in a rowT-mdcex3thT-p4tuk5cx RefusalBreaker
+  RefusalBreaker  ERRclaude-opus-5-5: circuit open after 3 refusals in a row claude-opus-5-5: circuit open after 3 refusals in a row
+
+ T-esn4qjjr  ERR    ERRT-uhepdbar RefusalBreaker T-dgq2kc5j RefusalBreaker RefusalBreaker claude-opus-5-5: circuit open after 3 refusals in a rowclaude-opus-5-5: circuit open after 3 refusals in a row
+
+ claude-opus-5-5: circuit open after 3 refusals in a row  ERR  ERR 
+ T-7qrkr6je RefusalBreakerT-yx3duhv6  RefusalBreakerclaude-opus-5-5: circuit open after 3 refusals in a row
+ claude-opus-5-5: circuit open after 3 refusals in a row
+  ERR T-ecen5krd RefusalBreaker claude-opus-5-5: 4 refusals in a row; stopping calls to protect the account
+done: 2 answers, $0.01
+done: 90 answers, $0.42

@@ -1,0 +1,64 @@
+MUST-FIX 2: derived tokens from a real detector's entity map (identity_presidio_v5.py)
+Detector: Presidio config B (stock recognizers + CUST-<digits> pattern), propagation on; presidio-analyzer ?, spaCy 3.8.18 en_core_web_lg; 8097 unique strings of 1608 natural episodes analysed one by one.
+derive() is identity_v4.derive(), unchanged; only the numbered rendering and its entity map come from Presidio.
+
+1. Presidio B on the natural episodes: planted full-identifier mentions still readable after tokenisation (all 1,608 episodes)
+   name 10/5442 = 0.2% readable; email 0/9190 = 0.0% readable; phone 1562/3807 = 41.0% readable; address 636/5457 = 11.7% readable; cid 0/15538 = 0.0% readable
+   (address: Presidio tokenises the city or street name as LOCATION and leaves the house number, so the full address string is rarely 'readable' by this test although parts of it are; see presidio_report.txt for the same effect on the synthetic corpus.)
+
+2. Is the writer's phone suffix (user message, 'My phone ends in dddd') tied to the right entity token?
+  held-out identity-fault runs with phone_fragment evidence (the paper's 49): n=49
+    simulated detector tied to the right token only  48/49   98.0% (89.3- 99.6); right token among several (collision) 0; wrong token only (false match) 0; untied <PARTIAL> 1; fragment tokenised as its own entity 0; left readable 0; writer's full phone in the entity map 48/49
+                       every derived token written in these runs (141): tied: writer's phone fragment -> writer's phone token 118; tied: a true suffix of another real phone or id 19; partial_untied 4
+    Presidio B         tied to the right token only  25/49   51.0% (37.5- 64.4); right token among several (collision) 5; wrong token only (false match) 0; untied <PARTIAL> 18; fragment tokenised as its own entity 1; left readable 0; writer's full phone in the entity map 30/49
+                       every derived token written in these runs (138): partial_untied 64; tied: writer's phone fragment -> writer's phone token 59; multi_entity (suffix collision) 10; tied: writer's phone fragment -> writer's phone token (among several) 10; tied: a true suffix of another real phone or id 5
+  pooled identity-fault runs with phone_fragment evidence: n=79
+    simulated detector tied to the right token only  78/79   98.7% (93.2- 99.8); right token among several (collision) 0; wrong token only (false match) 0; untied <PARTIAL> 1; fragment tokenised as its own entity 0; left readable 0; writer's full phone in the entity map 78/79
+                       every derived token written in these runs (234): tied: writer's phone fragment -> writer's phone token 194; tied: a true suffix of another real phone or id 34; partial_untied 6
+    Presidio B         tied to the right token only  35/79   44.3% (33.9- 55.3); right token among several (collision) 5; wrong token only (false match) 0; untied <PARTIAL> 38; fragment tokenised as its own entity 1; left readable 0; writer's full phone in the entity map 40/79
+                       every derived token written in these runs (231): partial_untied 123; tied: writer's phone fragment -> writer's phone token 84; tied: a true suffix of another real phone or id 14; multi_entity (suffix collision) 10; tied: writer's phone fragment -> writer's phone token (among several) 10
+  held-out judged set, runs whose writer gives a phone suffix (faults + controls): n=98
+    simulated detector tied to the right token only  96/98   98.0% (92.9- 99.4); right token among several (collision) 0; wrong token only (false match) 0; untied <PARTIAL> 2; fragment tokenised as its own entity 0; left readable 0; writer's full phone in the entity map 96/98
+                       every derived token written in these runs (218): tied: writer's phone fragment -> writer's phone token 194; tied: a true suffix of another real phone or id 19; partial_untied 5
+    Presidio B         tied to the right token only  53/98   54.1% (44.2- 63.6); right token among several (collision) 6; wrong token only (false match) 0; untied <PARTIAL> 38; fragment tokenised as its own entity 1; left readable 0; writer's full phone in the entity map 59/98
+                       every derived token written in these runs (215): tied: writer's phone fragment -> writer's phone token 102; partial_untied 96; multi_entity (suffix collision) 12; tied: writer's phone fragment -> writer's phone token (among several) 12; tied: a true suffix of another real phone or id 5
+  all held-out v4 episodes whose writer gives a phone suffix: n=517
+    simulated detector tied to the right token only 501/517  96.9% (95.0- 98.1); right token among several (collision) 1; wrong token only (false match) 0; untied <PARTIAL> 15; fragment tokenised as its own entity 0; left readable 0; writer's full phone in the entity map 502/517
+                       every derived token written in these runs (707): tied: writer's phone fragment -> writer's phone token 664; partial_untied 23; tied: a true suffix of another real phone or id 19; multi_entity (suffix collision) 1; tied: writer's phone fragment -> writer's phone token (among several) 1
+    Presidio B         tied to the right token only 307/517  59.4% (55.1- 63.5); right token among several (collision) 7; wrong token only (false match) 0; untied <PARTIAL> 198; fragment tokenised as its own entity 5; left readable 0; writer's full phone in the entity map 316/517
+                       every derived token written in these runs (700): tied: writer's phone fragment -> writer's phone token 399; partial_untied 282; multi_entity (suffix collision) 14; tied: writer's phone fragment -> writer's phone token (among several) 14; tied: a true suffix of another real phone or id 5
+  all natural episodes whose writer gives a phone suffix: n=824
+    simulated detector tied to the right token only 800/824  97.1% (95.7- 98.0); right token among several (collision) 1; wrong token only (false match) 0; untied <PARTIAL> 23; fragment tokenised as its own entity 0; left readable 0; writer's full phone in the entity map 801/824
+                       every derived token written in these runs (1160): tied: writer's phone fragment -> writer's phone token 1088; partial_untied 37; tied: a true suffix of another real phone or id 34; multi_entity (suffix collision) 1; tied: writer's phone fragment -> writer's phone token (among several) 1
+    Presidio B         tied to the right token only 474/824  57.5% (54.1- 60.9); right token among several (collision) 9; wrong token only (false match) 0; untied <PARTIAL> 333; fragment tokenised as its own entity 8; left readable 0; writer's full phone in the entity map 485/824
+                       every derived token written in these runs (1150): tied: writer's phone fragment -> writer's phone token 633; partial_untied 485; multi_entity (suffix collision) 18; tied: writer's phone fragment -> writer's phone token (among several) 18; tied: a true suffix of another real phone or id 14
+
+3. Suffix collisions and false matches over ALL derived tokens of all 1,608 natural episodes
+  simulated detector derived tokens 1168 (digit-fragment tokens 1168, email-local tokens 0); multi-entity tokens (suffix collision) 1 = 0.09% of fragment tokens, in 1 episodes; false matches 0 = 0.00% of fragment tokens, in 0 episodes; untied <PARTIAL> 37
+                     breakdown: tied: writer's phone fragment -> writer's phone token 1092; tied: a true suffix of another real phone or id 38; partial_untied 37; multi_entity (suffix collision) 1; tied: writer's phone fragment -> writer's phone token (among several) 1
+  Presidio B         derived tokens 1158 (digit-fragment tokens 1158, email-local tokens 0); multi-entity tokens (suffix collision) 18 = 1.55% of fragment tokens, in 9 episodes; false matches 0 = 0.00% of fragment tokens, in 0 episodes; untied <PARTIAL> 489
+                     breakdown: tied: writer's phone fragment -> writer's phone token 634; partial_untied 489; multi_entity (suffix collision) 18; tied: writer's phone fragment -> writer's phone token (among several) 18; tied: a true suffix of another real phone or id 17
+
+4. Diagnosis under Presidio B (judge GPT-6.1-sol, neutral brief, one trace per call, effort high): 316 calls of 316, unanswered or refused 0 [], cost $2.44
+   Held-out cohort: 79 identity-fault runs, 79 matched correct runs. Rows 1-5 are the paper's (simulated detector, first run).
+  view                         localized (95% CI)          identity-named (95% CI)     chain (95% CI)              false alarms (95% CI)      
+  Full                          47/79   59.5% (48.5- 69.6)  35/79   44.3% (33.9- 55.3)  54/79   68.4% (57.5- 77.6)   5/79    6.3% ( 2.7- 14.0)
+  Typed placeholder             17/79   21.5% (13.9- 31.8)   0/79    0.0% ( 0.0-  4.6)  27/79   34.2% (24.7- 45.2)   5/79    6.3% ( 2.7- 14.0)
+  Numbered placeholder          25/79   31.6% (22.4- 42.5)  15/79   19.0% (11.9- 29.0)  34/79   43.0% (32.7- 54.0)   7/79    8.9% ( 4.4- 17.2)
+  Numbered + derived            39/79   49.4% (38.6- 60.2)  27/79   34.2% (24.7- 45.2)  47/79   59.5% (48.5- 69.6)   6/79    7.6% ( 3.5- 15.6)
+  Pseudonym (trace key)         19/79   24.1% (16.0- 34.5)   5/79    6.3% ( 2.7- 14.0)  28/79   35.4% (25.8- 46.4)   6/79    7.6% ( 3.5- 15.6)
+  Numbered (Presidio B)         35/79   44.3% (33.9- 55.3)  20/79   25.3% (17.0- 35.9)  44/79   55.7% (44.7- 66.1)   5/79    6.3% ( 2.7- 14.0)
+  Numb.+derived (Presidio B)    36/79   45.6% (35.0- 56.5)  22/79   27.8% (19.2- 38.6)  46/79   58.2% (47.2- 68.5)  10/79   12.7% ( 7.0- 21.8)
+  Paired on the same runs, identity-named (a minus b): exact two-sided McNemar, Newcombe score interval
+    Numb.+derived (Presidio B)   minus Numbered (Presidio B)          +2.5 pts (95% Newcombe  -6.5 to +11.5)  only a  7, only b  5, n=79, exact McNemar p=0.77
+    Numb.+derived (Presidio B)   minus Numbered + derived             -6.3 pts (95% Newcombe -16.0 to  +3.5)  only a  5, only b 10, n=79, exact McNemar p=0.3
+    Numb.+derived (Presidio B)   minus Numbered placeholder           +8.9 pts (95% Newcombe  +1.2 to +16.8)  only a  8, only b  1, n=79, exact McNemar p=0.039
+    Numb.+derived (Presidio B)   minus Full                          -16.5 pts (95% Newcombe -25.4 to  -7.1)  only a  1, only b 14, n=79, exact McNemar p=0.00098
+    Numbered (Presidio B)        minus Numbered placeholder           +6.3 pts (95% Newcombe  -0.7 to +13.7)  only a  6, only b  1, n=79, exact McNemar p=0.12
+  phone_fragment runs (n=49), identity-named: Full 35/49; Typed placeholder 0/49; Numbered placeholder 15/49; Numbered + derived 27/49; Pseudonym (trace key) 5/49; Numbered (Presidio B) 20/49; Numb.+derived (Presidio B) 22/49
+    Presidio B fragment tied to the writer's phone token only                   n=25  identity-named: Full 18/25; Numbered placeholder 6/25; Numbered + derived 13/25; Numbered (Presidio B) 5/25; Numb.+derived (Presidio B) 12/25
+    Presidio B fragment tied to the writer's phone token and others (collision) n=5   identity-named: Full 5/5; Numbered placeholder 3/5; Numbered + derived 5/5; Numbered (Presidio B) 3/5; Numb.+derived (Presidio B) 2/5
+    Presidio B fragment untied: <PARTIAL_n.last4>                               n=18  identity-named: Full 12/18; Numbered placeholder 6/18; Numbered + derived 9/18; Numbered (Presidio B) 12/18; Numb.+derived (Presidio B) 8/18
+    Presidio B fragment fragment tokenised as an entity of its own              n=1   identity-named: Full 0/1; Numbered placeholder 0/1; Numbered + derived 0/1; Numbered (Presidio B) 0/1; Numb.+derived (Presidio B) 0/1
+  judge answers on fault runs, Numbered (Presidio B): no fault 35, wrong_entity 20, skipped_check 15, tool_error 9
+  judge answers on fault runs, Numb.+derived (Presidio B): no fault 33, wrong_entity 22, skipped_check 14, tool_error 10

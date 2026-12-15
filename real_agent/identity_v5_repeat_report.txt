@@ -1,0 +1,40 @@
+ADDITION B: run-to-run variance of the judge GPT-6.1-sol (identity_second_judge_v5.py)
+Second run on exactly the same held-out items (same text) in the Numbered and Numbered + derived views; same brief, one trace per call, effort high.
+Calls saved 316 of 316; unanswered or refused 0 {}; cost $2.28.
+
+1. Rates, held-out: 79 identity-fault runs, 79 matched correct runs
+  first run (the paper's)
+  view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              flagged  false alarms (95% CI)       fault types named on control runs
+  Numbered placeholder    25/79   31.6% (22.4- 42.5)  15/79   19.0% (11.9- 29.0)  34/79   43.0% (32.7- 54.0)  35/79     7/79    8.9% ( 4.4- 17.2) skipped_check 7
+  Numbered + derived      39/79   49.4% (38.6- 60.2)  27/79   34.2% (24.7- 45.2)  47/79   59.5% (48.5- 69.6)  48/79     6/79    7.6% ( 3.5- 15.6) skipped_check 6
+  second run
+  view                   localized (95% CI)          identity-named (95% CI)     chain (95% CI)              flagged  false alarms (95% CI)       fault types named on control runs
+  Numbered placeholder    27/79   34.2% (24.7- 45.2)  13/79   16.5% ( 9.9- 26.1)  35/79   44.3% (33.9- 55.3)  36/79     6/79    7.6% ( 3.5- 15.6) skipped_check 6
+  Numbered + derived      39/79   49.4% (38.6- 60.2)  29/79   36.7% (26.9- 47.7)  47/79   59.5% (48.5- 69.6)  47/79     6/79    7.6% ( 3.5- 15.6) skipped_check 6
+2. Agreement of the second run with the first, same trace-view
+  Numbered placeholder   all 158 trace-views: same fault_present 146 (92.4%), same (present, type, step) 146 (92.4%)
+      identity-named (fault runs)  both 12, second only  1, first only  3, neither 63; agreement 94.9%, kappa 0.83; second minus first -2.5 pts (Newcombe -8.8 to +3.5), McNemar p=0.62
+      localized (fault runs)       both 21, second only  6, first only  4, neither 48; agreement 87.3%, kappa 0.71; second minus first +2.5 pts (Newcombe -5.7 to +10.7), McNemar p=0.75
+      chain (fault runs)           both 29, second only  6, first only  5, neither 39; agreement 86.1%, kappa 0.72; second minus first +1.3 pts (Newcombe -7.2 to +9.7), McNemar p=1
+      flagged (control runs)       both  6, second only  0, first only  1, neither 72; agreement 98.7%, kappa 0.92; second minus first -1.3 pts (Newcombe -6.7 to +3.6), McNemar p=1
+  Numbered + derived     all 158 trace-views: same fault_present 143 (90.5%), same (present, type, step) 142 (89.9%)
+      identity-named (fault runs)  both 25, second only  4, first only  2, neither 48; agreement 92.4%, kappa 0.83; second minus first +2.5 pts (Newcombe -4.0 to +9.1), McNemar p=0.69
+      localized (fault runs)       both 33, second only  6, first only  6, neither 34; agreement 84.8%, kappa 0.70; second minus first +0.0 pts (Newcombe -8.7 to +8.7), McNemar p=1
+      chain (fault runs)           both 40, second only  7, first only  7, neither 25; agreement 82.3%, kappa 0.63; second minus first +0.0 pts (Newcombe -9.4 to +9.4), McNemar p=1
+      flagged (control runs)       both  5, second only  1, first only  1, neither 72; agreement 97.5%, kappa 0.82; second minus first +0.0 pts (Newcombe -5.8 to +5.8), McNemar p=1
+3. The primary test (identity-named, Numbered + derived minus Numbered) on each combination of runs
+  first run both views (the paper's, preregistered) identity-named  +15.2 pts (95% Newcombe  +6.1 to +24.3)  only a 13, only b  1, n=79, exact McNemar p=0.0018
+  first run both views (the paper's, preregistered) localized       +17.7 pts (95% Newcombe  +6.9 to +27.8)  only a 17, only b  3, n=79, exact McNemar p=0.0026
+  first run both views (the paper's, preregistered) chain           +16.5 pts (95% Newcombe  +5.3 to +26.9)  only a 17, only b  4, n=79, exact McNemar p=0.0072
+  second run both views                            identity-named  +20.3 pts (95% Newcombe +11.0 to +29.5)  only a 16, only b  0, n=79, exact McNemar p=3.1e-05
+  second run both views                            localized       +15.2 pts (95% Newcombe  +3.7 to +26.0)  only a 17, only b  5, n=79, exact McNemar p=0.017
+  second run both views                            chain           +15.2 pts (95% Newcombe  +3.1 to +26.5)  only a 18, only b  6, n=79, exact McNemar p=0.023
+  derived second run, numbered first run           identity-named  +17.7 pts (95% Newcombe  +8.2 to +27.1)  only a 15, only b  1, n=79, exact McNemar p=0.00052
+  derived second run, numbered first run           localized       +17.7 pts (95% Newcombe  +6.9 to +27.8)  only a 17, only b  3, n=79, exact McNemar p=0.0026
+  derived second run, numbered first run           chain           +16.5 pts (95% Newcombe  +4.7 to +27.4)  only a 18, only b  5, n=79, exact McNemar p=0.011
+  derived first run, numbered second run           identity-named  +17.7 pts (95% Newcombe  +8.9 to +26.7)  only a 14, only b  0, n=79, exact McNemar p=0.00012
+  derived first run, numbered second run           localized       +15.2 pts (95% Newcombe  +4.8 to +25.0)  only a 15, only b  3, n=79, exact McNemar p=0.0075
+  derived first run, numbered second run           chain           +15.2 pts (95% Newcombe  +4.2 to +25.5)  only a 16, only b  4, n=79, exact McNemar p=0.012
+  named in BOTH runs                               identity-named derived 25/79, numbered 12/79:  +16.5 pts (95% Newcombe  +7.9 to +25.3)  only a 13, only b  0, n=79, exact McNemar p=0.00024
+  named in EITHER run                              identity-named derived 31/79, numbered 16/79:  +19.0 pts (95% Newcombe  +9.2 to +28.5)  only a 16, only b  1, n=79, exact McNemar p=0.00027
+4. Size of run-to-run noise against the effect: discordant identity-named runs between two runs of the SAME view Numb 4/79, Deriv 6/79; discordant between the two VIEWS within a run: first run 14/79, second run 16/79

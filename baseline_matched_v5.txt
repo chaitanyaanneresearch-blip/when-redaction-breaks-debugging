@@ -1,0 +1,2 @@
+field_hash: sequence baseline all ok checks 87.4% (n=3172); on the decoded checks: sequence 94.5%, hash comparison 100.0% (n=2827)
+field_hash_perfield: sequence baseline all ok checks 87.4% (n=3172); on the decoded checks: sequence 94.5%, hash comparison 24.6% (n=2827)

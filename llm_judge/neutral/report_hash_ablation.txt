@@ -1,0 +1,5 @@
+
+=== openai_gpt-6.1-sol: field-hash view, 90 traces per arm
+  neutral (control)          localized 60/70 (85.7%)  ignored_tool_output 0/10  false alarms 0/20
+  neutral + hash sentence    localized 61/70 (87.1%)  ignored_tool_output 1/10  false alarms 0/20
+  paired (all faults): only control 0, only hash-sentence 1, n=70, McNemar p=1

@@ -1,0 +1,361 @@
+cohort,subset,view,metric,k,n,only_b,diff_pts,lo,hi,p
+heldout,all (Table 6),full,localized,47,79,,,,,
+heldout,all (Table 6),full,identity-named,35,79,,,,,
+heldout,all (Table 6),full,chain,54,79,,,,,
+heldout,all (Table 6),full,false-alarm,5,79,,,,,
+heldout,all (Table 6),placeholder,localized,17,79,,,,,
+heldout,all (Table 6),placeholder,identity-named,0,79,,,,,
+heldout,all (Table 6),placeholder,chain,27,79,,,,,
+heldout,all (Table 6),placeholder,false-alarm,5,79,,,,,
+heldout,all (Table 6),placeholder_numbered,localized,25,79,,,,,
+heldout,all (Table 6),placeholder_numbered,identity-named,15,79,,,,,
+heldout,all (Table 6),placeholder_numbered,chain,34,79,,,,,
+heldout,all (Table 6),placeholder_numbered,false-alarm,7,79,,,,,
+heldout,all (Table 6),numbered_derived,localized,39,79,,,,,
+heldout,all (Table 6),numbered_derived,identity-named,27,79,,,,,
+heldout,all (Table 6),numbered_derived,chain,47,79,,,,,
+heldout,all (Table 6),numbered_derived,false-alarm,6,79,,,,,
+heldout,all (Table 6),pseudo_trace,localized,19,79,,,,,
+heldout,all (Table 6),pseudo_trace,identity-named,5,79,,,,,
+heldout,all (Table 6),pseudo_trace,chain,28,79,,,,,
+heldout,all (Table 6),pseudo_trace,false-alarm,6,79,,,,,
+heldout,all (Table 6),numbered_derived - placeholder_numbered,paired identity-named,13,79,1,15.19,6.13,24.25,0.001831
+heldout,all (Table 6),numbered_derived - full,paired identity-named,0,79,8,-10.13,-17.04,-3.02,0.007812
+heldout,all (Table 6),placeholder_numbered - placeholder,paired identity-named,15,79,0,18.99,10.48,28.99,6.104e-05
+heldout,all (Table 6),pseudo_trace - placeholder_numbered,paired identity-named,0,79,10,-12.66,-21.56,-5.04,0.001953
+heldout,all (Table 6),placeholder_numbered - full,paired identity-named,0,79,20,-25.32,-34.87,-15.19,1.907e-06
+heldout,all (Table 6),numbered_derived - placeholder_numbered,paired localized,17,79,3,17.72,6.89,27.83,0.002577
+heldout,all (Table 6),numbered_derived - full,paired localized,2,79,10,-10.13,-18.42,-1.48,0.03857
+heldout,all (Table 6),placeholder_numbered - placeholder,paired localized,15,79,7,10.13,-1.64,21.6,0.1338
+heldout,all (Table 6),pseudo_trace - placeholder_numbered,paired localized,7,79,13,-7.59,-18.67,3.68,0.2632
+heldout,all (Table 6),placeholder_numbered - full,paired localized,2,79,24,-27.85,-38.27,-16.07,1.049e-05
+heldout,consequential (read_only excluded),full,localized,38,61,,,,,
+heldout,consequential (read_only excluded),full,identity-named,26,61,,,,,
+heldout,consequential (read_only excluded),full,chain,45,61,,,,,
+heldout,consequential (read_only excluded),full,false-alarm,5,61,,,,,
+heldout,consequential (read_only excluded),placeholder,localized,17,61,,,,,
+heldout,consequential (read_only excluded),placeholder,identity-named,0,61,,,,,
+heldout,consequential (read_only excluded),placeholder,chain,27,61,,,,,
+heldout,consequential (read_only excluded),placeholder,false-alarm,5,61,,,,,
+heldout,consequential (read_only excluded),placeholder_numbered,localized,25,61,,,,,
+heldout,consequential (read_only excluded),placeholder_numbered,identity-named,15,61,,,,,
+heldout,consequential (read_only excluded),placeholder_numbered,chain,34,61,,,,,
+heldout,consequential (read_only excluded),placeholder_numbered,false-alarm,7,61,,,,,
+heldout,consequential (read_only excluded),numbered_derived,localized,35,61,,,,,
+heldout,consequential (read_only excluded),numbered_derived,identity-named,23,61,,,,,
+heldout,consequential (read_only excluded),numbered_derived,chain,43,61,,,,,
+heldout,consequential (read_only excluded),numbered_derived,false-alarm,6,61,,,,,
+heldout,consequential (read_only excluded),pseudo_trace,localized,19,61,,,,,
+heldout,consequential (read_only excluded),pseudo_trace,identity-named,5,61,,,,,
+heldout,consequential (read_only excluded),pseudo_trace,chain,28,61,,,,,
+heldout,consequential (read_only excluded),pseudo_trace,false-alarm,6,61,,,,,
+heldout,consequential (read_only excluded),numbered_derived - placeholder_numbered,paired identity-named,9,61,1,13.11,2.92,23.09,0.02148
+heldout,consequential (read_only excluded),numbered_derived - full,paired identity-named,0,61,3,-4.92,-11.11,1.34,0.25
+heldout,consequential (read_only excluded),placeholder_numbered - placeholder,paired identity-named,15,61,0,24.59,13.75,36.68,6.104e-05
+heldout,consequential (read_only excluded),pseudo_trace - placeholder_numbered,paired identity-named,0,61,10,-16.39,-27.2,-6.62,0.001953
+heldout,consequential (read_only excluded),placeholder_numbered - full,paired identity-named,0,61,11,-18.03,-27.87,-7.75,0.0009766
+heldout,consequential (read_only excluded),numbered_derived - placeholder_numbered,paired localized,13,61,3,16.39,3.67,28.12,0.02127
+heldout,consequential (read_only excluded),numbered_derived - full,paired localized,2,61,5,-4.92,-13.65,3.97,0.4531
+heldout,consequential (read_only excluded),placeholder_numbered - placeholder,paired localized,15,61,7,13.11,-2.03,27.42,0.1338
+heldout,consequential (read_only excluded),pseudo_trace - placeholder_numbered,paired localized,7,61,13,-9.84,-23.71,4.65,0.2632
+heldout,consequential (read_only excluded),placeholder_numbered - full,paired localized,2,61,15,-21.31,-32.85,-8.49,0.00235
+heldout,read_only alone,full,localized,9,18,,,,,
+heldout,read_only alone,full,identity-named,9,18,,,,,
+heldout,read_only alone,full,chain,9,18,,,,,
+heldout,read_only alone,full,false-alarm,0,18,,,,,
+heldout,read_only alone,placeholder,localized,0,18,,,,,
+heldout,read_only alone,placeholder,identity-named,0,18,,,,,
+heldout,read_only alone,placeholder,chain,0,18,,,,,
+heldout,read_only alone,placeholder,false-alarm,0,18,,,,,
+heldout,read_only alone,placeholder_numbered,localized,0,18,,,,,
+heldout,read_only alone,placeholder_numbered,identity-named,0,18,,,,,
+heldout,read_only alone,placeholder_numbered,chain,0,18,,,,,
+heldout,read_only alone,placeholder_numbered,false-alarm,0,18,,,,,
+heldout,read_only alone,numbered_derived,localized,4,18,,,,,
+heldout,read_only alone,numbered_derived,identity-named,4,18,,,,,
+heldout,read_only alone,numbered_derived,chain,4,18,,,,,
+heldout,read_only alone,numbered_derived,false-alarm,0,18,,,,,
+heldout,read_only alone,pseudo_trace,localized,0,18,,,,,
+heldout,read_only alone,pseudo_trace,identity-named,0,18,,,,,
+heldout,read_only alone,pseudo_trace,chain,0,18,,,,,
+heldout,read_only alone,pseudo_trace,false-alarm,0,18,,,,,
+heldout,read_only alone,numbered_derived - placeholder_numbered,paired identity-named,4,18,0,22.22,0.22,45.22,0.125
+heldout,read_only alone,numbered_derived - full,paired identity-named,0,18,5,-27.78,-47.58,-3.66,0.0625
+heldout,read_only alone,placeholder_numbered - placeholder,paired identity-named,0,18,0,0.0,-17.59,17.59,1
+heldout,read_only alone,pseudo_trace - placeholder_numbered,paired identity-named,0,18,0,0.0,-17.59,17.59,1
+heldout,read_only alone,placeholder_numbered - full,paired identity-named,0,18,9,-50.0,-70.97,-22.63,0.003906
+heldout,read_only alone,numbered_derived - placeholder_numbered,paired localized,4,18,0,22.22,0.22,45.22,0.125
+heldout,read_only alone,numbered_derived - full,paired localized,0,18,5,-27.78,-47.58,-3.66,0.0625
+heldout,read_only alone,placeholder_numbered - placeholder,paired localized,0,18,0,0.0,-17.59,17.59,1
+heldout,read_only alone,pseudo_trace - placeholder_numbered,paired localized,0,18,0,0.0,-17.59,17.59,1
+heldout,read_only alone,placeholder_numbered - full,paired localized,0,18,9,-50.0,-70.97,-22.63,0.003906
+heldout,without new_email_lost,full,localized,47,67,,,,,
+heldout,without new_email_lost,full,identity-named,35,67,,,,,
+heldout,without new_email_lost,full,chain,47,67,,,,,
+heldout,without new_email_lost,full,false-alarm,4,67,,,,,
+heldout,without new_email_lost,placeholder,localized,17,67,,,,,
+heldout,without new_email_lost,placeholder,identity-named,0,67,,,,,
+heldout,without new_email_lost,placeholder,chain,20,67,,,,,
+heldout,without new_email_lost,placeholder,false-alarm,4,67,,,,,
+heldout,without new_email_lost,placeholder_numbered,localized,25,67,,,,,
+heldout,without new_email_lost,placeholder_numbered,identity-named,15,67,,,,,
+heldout,without new_email_lost,placeholder_numbered,chain,25,67,,,,,
+heldout,without new_email_lost,placeholder_numbered,false-alarm,6,67,,,,,
+heldout,without new_email_lost,numbered_derived,localized,39,67,,,,,
+heldout,without new_email_lost,numbered_derived,identity-named,27,67,,,,,
+heldout,without new_email_lost,numbered_derived,chain,39,67,,,,,
+heldout,without new_email_lost,numbered_derived,false-alarm,5,67,,,,,
+heldout,without new_email_lost,pseudo_trace,localized,19,67,,,,,
+heldout,without new_email_lost,pseudo_trace,identity-named,5,67,,,,,
+heldout,without new_email_lost,pseudo_trace,chain,20,67,,,,,
+heldout,without new_email_lost,pseudo_trace,false-alarm,5,67,,,,,
+heldout,without new_email_lost,numbered_derived - placeholder_numbered,paired identity-named,13,67,1,17.91,7.29,28.11,0.001831
+heldout,without new_email_lost,numbered_derived - full,paired identity-named,0,67,8,-11.94,-19.81,-3.64,0.007812
+heldout,without new_email_lost,placeholder_numbered - placeholder,paired identity-named,15,67,0,22.39,12.45,33.71,6.104e-05
+heldout,without new_email_lost,pseudo_trace - placeholder_numbered,paired identity-named,0,67,10,-14.93,-25.02,-6.0,0.001953
+heldout,without new_email_lost,placeholder_numbered - full,paired identity-named,0,67,20,-29.85,-40.35,-18.05,1.907e-06
+heldout,without new_email_lost,numbered_derived - placeholder_numbered,paired localized,17,67,3,20.9,8.18,32.41,0.002577
+heldout,without new_email_lost,numbered_derived - full,paired localized,2,67,10,-11.94,-21.75,-1.76,0.03857
+heldout,without new_email_lost,placeholder_numbered - placeholder,paired localized,15,67,7,11.94,-1.88,25.16,0.1338
+heldout,without new_email_lost,pseudo_trace - placeholder_numbered,paired localized,7,67,13,-8.96,-21.74,4.27,0.2632
+heldout,without new_email_lost,placeholder_numbered - full,paired localized,2,67,24,-32.84,-44.52,-19.12,1.049e-05
+heldout,"consequential, without new_email_lost",full,localized,38,49,,,,,
+heldout,"consequential, without new_email_lost",full,identity-named,26,49,,,,,
+heldout,"consequential, without new_email_lost",full,chain,38,49,,,,,
+heldout,"consequential, without new_email_lost",full,false-alarm,4,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder,localized,17,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder,identity-named,0,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder,chain,20,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder,false-alarm,4,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder_numbered,localized,25,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder_numbered,identity-named,15,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder_numbered,chain,25,49,,,,,
+heldout,"consequential, without new_email_lost",placeholder_numbered,false-alarm,6,49,,,,,
+heldout,"consequential, without new_email_lost",numbered_derived,localized,35,49,,,,,
+heldout,"consequential, without new_email_lost",numbered_derived,identity-named,23,49,,,,,
+heldout,"consequential, without new_email_lost",numbered_derived,chain,35,49,,,,,
+heldout,"consequential, without new_email_lost",numbered_derived,false-alarm,5,49,,,,,
+heldout,"consequential, without new_email_lost",pseudo_trace,localized,19,49,,,,,
+heldout,"consequential, without new_email_lost",pseudo_trace,identity-named,5,49,,,,,
+heldout,"consequential, without new_email_lost",pseudo_trace,chain,20,49,,,,,
+heldout,"consequential, without new_email_lost",pseudo_trace,false-alarm,5,49,,,,,
+heldout,"consequential, without new_email_lost",numbered_derived - placeholder_numbered,paired identity-named,9,49,1,16.33,3.77,28.0,0.02148
+heldout,"consequential, without new_email_lost",numbered_derived - full,paired identity-named,0,49,3,-6.12,-13.52,1.53,0.25
+heldout,"consequential, without new_email_lost",placeholder_numbered - placeholder,paired identity-named,15,49,0,30.61,17.35,44.53,6.104e-05
+heldout,"consequential, without new_email_lost",pseudo_trace - placeholder_numbered,paired identity-named,0,49,10,-20.41,-32.95,-8.36,0.001953
+heldout,"consequential, without new_email_lost",placeholder_numbered - full,paired identity-named,0,49,11,-22.45,-33.76,-9.81,0.0009766
+heldout,"consequential, without new_email_lost",numbered_derived - placeholder_numbered,paired localized,13,49,3,20.41,4.63,34.65,0.02127
+heldout,"consequential, without new_email_lost",numbered_derived - full,paired localized,2,49,5,-6.12,-17.48,5.2,0.4531
+heldout,"consequential, without new_email_lost",placeholder_numbered - placeholder,paired localized,15,49,7,16.33,-2.45,33.53,0.1338
+heldout,"consequential, without new_email_lost",pseudo_trace - placeholder_numbered,paired localized,7,49,13,-12.24,-29.04,5.69,0.2632
+heldout,"consequential, without new_email_lost",placeholder_numbered - full,paired localized,2,49,15,-26.53,-40.48,-10.71,0.00235
+heldout,"consequential, without new_email_lost and refund",full,localized,27,31,,,,,
+heldout,"consequential, without new_email_lost and refund",full,identity-named,26,31,,,,,
+heldout,"consequential, without new_email_lost and refund",full,chain,27,31,,,,,
+heldout,"consequential, without new_email_lost and refund",full,false-alarm,1,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder,localized,5,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder,identity-named,0,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder,chain,8,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder,false-alarm,0,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered,localized,18,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered,identity-named,15,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered,chain,18,31,,,,,
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered,false-alarm,1,31,,,,,
+heldout,"consequential, without new_email_lost and refund",numbered_derived,localized,24,31,,,,,
+heldout,"consequential, without new_email_lost and refund",numbered_derived,identity-named,23,31,,,,,
+heldout,"consequential, without new_email_lost and refund",numbered_derived,chain,24,31,,,,,
+heldout,"consequential, without new_email_lost and refund",numbered_derived,false-alarm,1,31,,,,,
+heldout,"consequential, without new_email_lost and refund",pseudo_trace,localized,8,31,,,,,
+heldout,"consequential, without new_email_lost and refund",pseudo_trace,identity-named,5,31,,,,,
+heldout,"consequential, without new_email_lost and refund",pseudo_trace,chain,9,31,,,,,
+heldout,"consequential, without new_email_lost and refund",pseudo_trace,false-alarm,0,31,,,,,
+heldout,"consequential, without new_email_lost and refund",numbered_derived - placeholder_numbered,paired identity-named,9,31,1,25.81,6.29,42.45,0.02148
+heldout,"consequential, without new_email_lost and refund",numbered_derived - full,paired identity-named,0,31,3,-9.68,-23.21,3.05,0.25
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered - placeholder,paired identity-named,15,31,0,48.39,28.61,65.16,6.104e-05
+heldout,"consequential, without new_email_lost and refund",pseudo_trace - placeholder_numbered,paired identity-named,0,31,10,-32.26,-48.14,-13.71,0.001953
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered - full,paired identity-named,0,31,11,-35.48,-51.33,-16.32,0.0009766
+heldout,"consequential, without new_email_lost and refund",numbered_derived - placeholder_numbered,paired localized,8,31,2,19.35,-0.82,37.51,0.1094
+heldout,"consequential, without new_email_lost and refund",numbered_derived - full,paired localized,0,31,3,-9.68,-23.72,3.22,0.25
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered - placeholder,paired localized,14,31,1,41.94,19.33,59.05,0.0009766
+heldout,"consequential, without new_email_lost and refund",pseudo_trace - placeholder_numbered,paired localized,1,31,11,-32.26,-49.09,-11.37,0.006348
+heldout,"consequential, without new_email_lost and refund",placeholder_numbered - full,paired localized,0,31,9,-29.03,-45.28,-11.16,0.003906
+pooled,all (Table 6),full,localized,70,120,,,,,
+pooled,all (Table 6),full,identity-named,52,120,,,,,
+pooled,all (Table 6),full,chain,80,120,,,,,
+pooled,all (Table 6),full,false-alarm,9,120,,,,,
+pooled,all (Table 6),placeholder,localized,22,120,,,,,
+pooled,all (Table 6),placeholder,identity-named,0,120,,,,,
+pooled,all (Table 6),placeholder,chain,33,120,,,,,
+pooled,all (Table 6),placeholder,false-alarm,9,120,,,,,
+pooled,all (Table 6),placeholder_numbered,localized,39,120,,,,,
+pooled,all (Table 6),placeholder_numbered,identity-named,20,120,,,,,
+pooled,all (Table 6),placeholder_numbered,chain,52,120,,,,,
+pooled,all (Table 6),placeholder_numbered,false-alarm,11,120,,,,,
+pooled,all (Table 6),numbered_derived,localized,54,120,,,,,
+pooled,all (Table 6),numbered_derived,identity-named,37,120,,,,,
+pooled,all (Table 6),numbered_derived,chain,64,120,,,,,
+pooled,all (Table 6),numbered_derived,false-alarm,10,120,,,,,
+pooled,all (Table 6),pseudo_trace,localized,26,120,,,,,
+pooled,all (Table 6),pseudo_trace,identity-named,8,120,,,,,
+pooled,all (Table 6),pseudo_trace,chain,37,120,,,,,
+pooled,all (Table 6),pseudo_trace,false-alarm,10,120,,,,,
+pooled,all (Table 6),numbered_derived - placeholder_numbered,paired identity-named,18,120,1,14.17,7.33,21.2,7.629e-05
+pooled,all (Table 6),numbered_derived - full,paired identity-named,1,120,16,-12.5,-18.92,-5.91,0.0002747
+pooled,all (Table 6),placeholder_numbered - placeholder,paired identity-named,20,120,0,16.67,10.26,24.35,1.907e-06
+pooled,all (Table 6),pseudo_trace - placeholder_numbered,paired identity-named,0,120,12,-10.0,-16.48,-4.53,0.0004883
+pooled,all (Table 6),placeholder_numbered - full,paired identity-named,0,120,32,-26.67,-34.56,-18.44,4.657e-10
+pooled,all (Table 6),numbered_derived - placeholder_numbered,paired localized,22,120,7,12.5,3.78,20.89,0.00813
+pooled,all (Table 6),numbered_derived - full,paired localized,3,120,19,-13.33,-20.51,-5.81,0.0008554
+pooled,all (Table 6),placeholder_numbered - placeholder,paired localized,25,120,8,14.17,4.89,23.23,0.004551
+pooled,all (Table 6),pseudo_trace - placeholder_numbered,paired localized,8,120,21,-10.83,-19.48,-2.04,0.02412
+pooled,all (Table 6),placeholder_numbered - full,paired localized,4,120,35,-25.83,-34.52,-16.3,3.353e-07
+pooled,consequential (read_only excluded),full,localized,57,91,,,,,
+pooled,consequential (read_only excluded),full,identity-named,39,91,,,,,
+pooled,consequential (read_only excluded),full,chain,67,91,,,,,
+pooled,consequential (read_only excluded),full,false-alarm,9,91,,,,,
+pooled,consequential (read_only excluded),placeholder,localized,22,91,,,,,
+pooled,consequential (read_only excluded),placeholder,identity-named,0,91,,,,,
+pooled,consequential (read_only excluded),placeholder,chain,33,91,,,,,
+pooled,consequential (read_only excluded),placeholder,false-alarm,9,91,,,,,
+pooled,consequential (read_only excluded),placeholder_numbered,localized,39,91,,,,,
+pooled,consequential (read_only excluded),placeholder_numbered,identity-named,20,91,,,,,
+pooled,consequential (read_only excluded),placeholder_numbered,chain,52,91,,,,,
+pooled,consequential (read_only excluded),placeholder_numbered,false-alarm,11,91,,,,,
+pooled,consequential (read_only excluded),numbered_derived,localized,50,91,,,,,
+pooled,consequential (read_only excluded),numbered_derived,identity-named,33,91,,,,,
+pooled,consequential (read_only excluded),numbered_derived,chain,60,91,,,,,
+pooled,consequential (read_only excluded),numbered_derived,false-alarm,10,91,,,,,
+pooled,consequential (read_only excluded),pseudo_trace,localized,26,91,,,,,
+pooled,consequential (read_only excluded),pseudo_trace,identity-named,8,91,,,,,
+pooled,consequential (read_only excluded),pseudo_trace,chain,37,91,,,,,
+pooled,consequential (read_only excluded),pseudo_trace,false-alarm,10,91,,,,,
+pooled,consequential (read_only excluded),numbered_derived - placeholder_numbered,paired identity-named,14,91,1,14.29,6.14,22.37,0.0009766
+pooled,consequential (read_only excluded),numbered_derived - full,paired identity-named,1,91,7,-6.59,-12.79,-0.3,0.07031
+pooled,consequential (read_only excluded),placeholder_numbered - placeholder,paired identity-named,20,91,0,21.98,13.65,31.52,1.907e-06
+pooled,consequential (read_only excluded),pseudo_trace - placeholder_numbered,paired identity-named,0,91,12,-13.19,-21.28,-6.03,0.0004883
+pooled,consequential (read_only excluded),placeholder_numbered - full,paired identity-named,0,91,19,-20.88,-29.28,-12.13,3.815e-06
+pooled,consequential (read_only excluded),numbered_derived - placeholder_numbered,paired localized,18,91,7,12.09,1.35,22.31,0.04329
+pooled,consequential (read_only excluded),numbered_derived - full,paired localized,3,91,10,-7.69,-15.37,0.18,0.09229
+pooled,consequential (read_only excluded),placeholder_numbered - placeholder,paired localized,25,91,8,18.68,6.5,30.1,0.004551
+pooled,consequential (read_only excluded),pseudo_trace - placeholder_numbered,paired localized,8,91,21,-14.29,-25.26,-2.75,0.02412
+pooled,consequential (read_only excluded),placeholder_numbered - full,paired localized,4,91,22,-19.78,-29.59,-9.14,0.0005335
+pooled,read_only alone,full,localized,13,29,,,,,
+pooled,read_only alone,full,identity-named,13,29,,,,,
+pooled,read_only alone,full,chain,13,29,,,,,
+pooled,read_only alone,full,false-alarm,0,29,,,,,
+pooled,read_only alone,placeholder,localized,0,29,,,,,
+pooled,read_only alone,placeholder,identity-named,0,29,,,,,
+pooled,read_only alone,placeholder,chain,0,29,,,,,
+pooled,read_only alone,placeholder,false-alarm,0,29,,,,,
+pooled,read_only alone,placeholder_numbered,localized,0,29,,,,,
+pooled,read_only alone,placeholder_numbered,identity-named,0,29,,,,,
+pooled,read_only alone,placeholder_numbered,chain,0,29,,,,,
+pooled,read_only alone,placeholder_numbered,false-alarm,0,29,,,,,
+pooled,read_only alone,numbered_derived,localized,4,29,,,,,
+pooled,read_only alone,numbered_derived,identity-named,4,29,,,,,
+pooled,read_only alone,numbered_derived,chain,4,29,,,,,
+pooled,read_only alone,numbered_derived,false-alarm,0,29,,,,,
+pooled,read_only alone,pseudo_trace,localized,0,29,,,,,
+pooled,read_only alone,pseudo_trace,identity-named,0,29,,,,,
+pooled,read_only alone,pseudo_trace,chain,0,29,,,,,
+pooled,read_only alone,pseudo_trace,false-alarm,0,29,,,,,
+pooled,read_only alone,numbered_derived - placeholder_numbered,paired identity-named,4,29,0,13.79,-0.55,30.56,0.125
+pooled,read_only alone,numbered_derived - full,paired identity-named,0,29,9,-31.03,-47.74,-12.02,0.003906
+pooled,read_only alone,placeholder_numbered - placeholder,paired identity-named,0,29,0,0.0,-11.7,11.7,1
+pooled,read_only alone,pseudo_trace - placeholder_numbered,paired identity-named,0,29,0,0.0,-11.7,11.7,1
+pooled,read_only alone,placeholder_numbered - full,paired identity-named,0,29,13,-44.83,-62.45,-24.67,0.0002441
+pooled,read_only alone,numbered_derived - placeholder_numbered,paired localized,4,29,0,13.79,-0.55,30.56,0.125
+pooled,read_only alone,numbered_derived - full,paired localized,0,29,9,-31.03,-47.74,-12.02,0.003906
+pooled,read_only alone,placeholder_numbered - placeholder,paired localized,0,29,0,0.0,-11.7,11.7,1
+pooled,read_only alone,pseudo_trace - placeholder_numbered,paired localized,0,29,0,0.0,-11.7,11.7,1
+pooled,read_only alone,placeholder_numbered - full,paired localized,0,29,13,-44.83,-62.45,-24.67,0.0002441
+pooled,without new_email_lost,full,localized,70,103,,,,,
+pooled,without new_email_lost,full,identity-named,52,103,,,,,
+pooled,without new_email_lost,full,chain,70,103,,,,,
+pooled,without new_email_lost,full,false-alarm,8,103,,,,,
+pooled,without new_email_lost,placeholder,localized,22,103,,,,,
+pooled,without new_email_lost,placeholder,identity-named,0,103,,,,,
+pooled,without new_email_lost,placeholder,chain,25,103,,,,,
+pooled,without new_email_lost,placeholder,false-alarm,8,103,,,,,
+pooled,without new_email_lost,placeholder_numbered,localized,39,103,,,,,
+pooled,without new_email_lost,placeholder_numbered,identity-named,20,103,,,,,
+pooled,without new_email_lost,placeholder_numbered,chain,39,103,,,,,
+pooled,without new_email_lost,placeholder_numbered,false-alarm,10,103,,,,,
+pooled,without new_email_lost,numbered_derived,localized,54,103,,,,,
+pooled,without new_email_lost,numbered_derived,identity-named,37,103,,,,,
+pooled,without new_email_lost,numbered_derived,chain,54,103,,,,,
+pooled,without new_email_lost,numbered_derived,false-alarm,9,103,,,,,
+pooled,without new_email_lost,pseudo_trace,localized,26,103,,,,,
+pooled,without new_email_lost,pseudo_trace,identity-named,8,103,,,,,
+pooled,without new_email_lost,pseudo_trace,chain,27,103,,,,,
+pooled,without new_email_lost,pseudo_trace,false-alarm,9,103,,,,,
+pooled,without new_email_lost,numbered_derived - placeholder_numbered,paired identity-named,18,103,1,16.5,8.57,24.4,7.629e-05
+pooled,without new_email_lost,numbered_derived - full,paired identity-named,1,103,16,-14.56,-21.82,-6.93,0.0002747
+pooled,without new_email_lost,placeholder_numbered - placeholder,paired identity-named,20,103,0,19.42,12.01,28.1,1.907e-06
+pooled,without new_email_lost,pseudo_trace - placeholder_numbered,paired identity-named,0,103,12,-11.65,-18.99,-5.3,0.0004883
+pooled,without new_email_lost,placeholder_numbered - full,paired identity-named,0,103,32,-31.07,-39.72,-21.61,4.657e-10
+pooled,without new_email_lost,numbered_derived - placeholder_numbered,paired localized,22,103,7,14.56,4.43,24.16,0.00813
+pooled,without new_email_lost,numbered_derived - full,paired localized,3,103,19,-15.53,-23.82,-6.82,0.0008554
+pooled,without new_email_lost,placeholder_numbered - placeholder,paired localized,25,103,8,16.5,5.72,26.81,0.004551
+pooled,without new_email_lost,pseudo_trace - placeholder_numbered,paired localized,8,103,21,-12.62,-22.49,-2.41,0.02412
+pooled,without new_email_lost,placeholder_numbered - full,paired localized,4,103,35,-30.1,-39.85,-19.11,3.353e-07
+pooled,"consequential, without new_email_lost",full,localized,57,74,,,,,
+pooled,"consequential, without new_email_lost",full,identity-named,39,74,,,,,
+pooled,"consequential, without new_email_lost",full,chain,57,74,,,,,
+pooled,"consequential, without new_email_lost",full,false-alarm,8,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder,localized,22,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder,identity-named,0,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder,chain,25,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder,false-alarm,8,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder_numbered,localized,39,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder_numbered,identity-named,20,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder_numbered,chain,39,74,,,,,
+pooled,"consequential, without new_email_lost",placeholder_numbered,false-alarm,10,74,,,,,
+pooled,"consequential, without new_email_lost",numbered_derived,localized,50,74,,,,,
+pooled,"consequential, without new_email_lost",numbered_derived,identity-named,33,74,,,,,
+pooled,"consequential, without new_email_lost",numbered_derived,chain,50,74,,,,,
+pooled,"consequential, without new_email_lost",numbered_derived,false-alarm,9,74,,,,,
+pooled,"consequential, without new_email_lost",pseudo_trace,localized,26,74,,,,,
+pooled,"consequential, without new_email_lost",pseudo_trace,identity-named,8,74,,,,,
+pooled,"consequential, without new_email_lost",pseudo_trace,chain,27,74,,,,,
+pooled,"consequential, without new_email_lost",pseudo_trace,false-alarm,9,74,,,,,
+pooled,"consequential, without new_email_lost",numbered_derived - placeholder_numbered,paired identity-named,14,74,1,17.57,7.63,26.98,0.0009766
+pooled,"consequential, without new_email_lost",numbered_derived - full,paired identity-named,1,74,7,-8.11,-15.51,-0.44,0.07031
+pooled,"consequential, without new_email_lost",placeholder_numbered - placeholder,paired identity-named,20,74,0,27.03,16.94,38.09,1.907e-06
+pooled,"consequential, without new_email_lost",pseudo_trace - placeholder_numbered,paired identity-named,0,74,12,-16.22,-25.66,-7.47,0.0004883
+pooled,"consequential, without new_email_lost",placeholder_numbered - full,paired identity-named,0,74,19,-25.68,-35.28,-15.06,3.815e-06
+pooled,"consequential, without new_email_lost",numbered_derived - placeholder_numbered,paired localized,18,74,7,14.86,1.67,27.26,0.04329
+pooled,"consequential, without new_email_lost",numbered_derived - full,paired localized,3,74,10,-9.46,-19.1,0.27,0.09229
+pooled,"consequential, without new_email_lost",placeholder_numbered - placeholder,paired localized,25,74,8,22.97,8.03,36.46,0.004551
+pooled,"consequential, without new_email_lost",pseudo_trace - placeholder_numbered,paired localized,8,74,21,-17.57,-30.66,-3.42,0.02412
+pooled,"consequential, without new_email_lost",placeholder_numbered - full,paired localized,4,74,22,-24.32,-36.14,-11.35,0.0005335
+pooled,"consequential, without new_email_lost and refund",full,localized,41,50,,,,,
+pooled,"consequential, without new_email_lost and refund",full,identity-named,39,50,,,,,
+pooled,"consequential, without new_email_lost and refund",full,chain,41,50,,,,,
+pooled,"consequential, without new_email_lost and refund",full,false-alarm,4,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder,localized,5,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder,identity-named,0,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder,chain,8,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder,false-alarm,3,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered,localized,28,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered,identity-named,20,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered,chain,28,50,,,,,
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered,false-alarm,4,50,,,,,
+pooled,"consequential, without new_email_lost and refund",numbered_derived,localized,36,50,,,,,
+pooled,"consequential, without new_email_lost and refund",numbered_derived,identity-named,33,50,,,,,
+pooled,"consequential, without new_email_lost and refund",numbered_derived,chain,36,50,,,,,
+pooled,"consequential, without new_email_lost and refund",numbered_derived,false-alarm,4,50,,,,,
+pooled,"consequential, without new_email_lost and refund",pseudo_trace,localized,12,50,,,,,
+pooled,"consequential, without new_email_lost and refund",pseudo_trace,identity-named,8,50,,,,,
+pooled,"consequential, without new_email_lost and refund",pseudo_trace,chain,13,50,,,,,
+pooled,"consequential, without new_email_lost and refund",pseudo_trace,false-alarm,3,50,,,,,
+pooled,"consequential, without new_email_lost and refund",numbered_derived - placeholder_numbered,paired identity-named,14,50,1,26.0,11.58,38.5,0.0009766
+pooled,"consequential, without new_email_lost and refund",numbered_derived - full,paired identity-named,1,50,7,-12.0,-23.26,-0.63,0.07031
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered - placeholder,paired identity-named,20,50,0,40.0,25.7,53.82,1.907e-06
+pooled,"consequential, without new_email_lost and refund",pseudo_trace - placeholder_numbered,paired identity-named,0,50,12,-24.0,-36.18,-11.29,0.0004883
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered - full,paired identity-named,0,50,19,-38.0,-50.29,-22.98,3.815e-06
+pooled,"consequential, without new_email_lost and refund",numbered_derived - placeholder_numbered,paired localized,13,50,5,16.0,-0.67,31.42,0.09625
+pooled,"consequential, without new_email_lost and refund",numbered_derived - full,paired localized,1,50,6,-10.0,-21.16,0.91,0.125
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered - placeholder,paired localized,24,50,1,46.0,29.05,59.53,1.55e-06
+pooled,"consequential, without new_email_lost and refund",pseudo_trace - placeholder_numbered,paired localized,2,50,18,-32.0,-45.91,-15.54,0.0004025
+pooled,"consequential, without new_email_lost and refund",placeholder_numbered - full,paired localized,2,50,15,-26.0,-39.97,-10.47,0.00235

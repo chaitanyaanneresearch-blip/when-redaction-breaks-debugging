@@ -1,0 +1,6 @@
+view,n_faulty,n_correct,flagged,localized,ci_lo,ci_hi,type_correct,false_alarms,false_alarm_pct,structural,content,identity,n_structural,n_content,n_identity
+Full,70,20,100.0,100.0,94.8,100.0,100.0,0,0.0,100.0,100.0,100.0,30,20,20
+Typed placeholder,70,20,74.3,74.3,63.0,83.1,74.3,0,0.0,100.0,100.0,10.0,30,20,20
+Numbered placeholder,70,20,100.0,100.0,94.8,100.0,100.0,0,0.0,100.0,100.0,100.0,30,20,20
+Field hash (trace key),70,20,97.1,97.1,90.2,99.2,97.1,0,0.0,100.0,100.0,90.0,30,20,20
+Metadata only,70,20,42.9,42.9,31.9,54.5,42.9,0,0.0,100.0,0.0,0.0,30,20,20

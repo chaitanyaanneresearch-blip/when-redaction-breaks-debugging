@@ -1,0 +1,265 @@
+--- cell 3
+4000 traces; {'none': 1315, 'loop': 579, 'wrong_recipient': 569, 'wrong_entity': 505, 'skipped_check': 400, 'tool_error': 369, 'ignored_tool_output': 155, 'wrong_amount': 108}
+[
+ {
+  "kind": "user",
+  "text": "Hi, this is Mateo Tanaka (mateo.tanaka9044@mailbox.org). Order ORD-0000175: the headphones is damaged. I want a refund."
+ },
+ {
+  "kind": "tool",
+  "tool": "lookup_customer",
+  "thought": "Find the account for Mateo Tanaka.",
+  "args": {
+   "email": "mateo.tanaka9044@mailbox.org"
+  },
+  "result": {
+   "customer_id": "CUST-100400",
+   "name": "Mateo Tanaka",
+   "email": "mateo.tanaka9044@mailbox.org",
+   "phone": "+1-530-952-5120",
+   "address": "7290 River Rd, Clinton",
+   "related_customer_ids": [
+    "CUST-101497"
+   ]
+  },
+  "status": "ok",
+  "latency_ms": 137
+ },
+ {
+  "kind": "tool",
+  "tool": "get_order",
+  "thought": "Fetch order ORD-0000175.",
+  "args": {
+   "order_id": "ORD-0000175"
+  },
+  "result": {
+   "order_id": "ORD-0000175",
+   "customer_id": "CUST-100400",
+   "item": "headphones",
+   "amount": 106.41,
+   "order_status": "delivered"
+  },
+  
+
+--- cell 5
+full                 {"kind": "tool", "tool": "lookup_customer", "thought": "Find the account for Mateo Tanaka.", "args": {"email": "mateo.tanaka9044@mailbox.org"}, "result": {"customer_id": "CUST-100400", "name": "Mateo Tanak
+regex_mask           {"kind": "tool", "tool": "lookup_customer", "thought": "Find the account for Mateo Tanaka.", "args": {"email": "<EMAIL>"}, "result": {"customer_id": "CUST-100400", "name": "Mateo Tanaka", "email": "<EMAIL>
+placeholder          {"kind": "tool", "tool": "lookup_customer", "thought": "Find the account for <NAME>.", "args": {"email": "<EMAIL>"}, "result": {"customer_id": "<ID>", "name": "<NAME>", "email": "<EMAIL>", "phone": "<PHONE
+placeholder_numbered {"kind": "tool", "tool": "lookup_customer", "thought": "Find the account for <NAME_1>.", "args": {"email": "<EMAIL_1>"}, "result": {"customer_id": "<ID_1>", "name": "<NAME_1>", "email": "<EMAIL_1>", "phone
+pseudo_trace         {"kind": "tool", "tool": "lookup_customer", "thought": "Find the account for <NAME_34e3f39b>.", "args": {"email": "<EMAIL_7fea23b8>"}, "result": {"customer_id": "<ID_772e2d02>", "name": "<NAME_34e3f39b>", 
+pseudo_trace_raw     {"kind": "tool", "tool": "lookup_customer", "thought": "Find the account for <NAME_c4dc40d1>.", "args": {"email": "<EMAIL_7fea23b8>"}, "result": {"customer_id": "<ID_86d18174>", "name": "<NAME_c4dc40d1>", 
+pseudo_global        {"kind": "tool", "tool": "lookup_customer", "thought": "Find the account for <NAME_7a022e80>.", "args": {"email": "<EMAIL_032b0748>"}, "result": {"customer_id": "<ID_304a68b3>", "name": "<NAME_7a022e80>", 
+field_hash           {"kind": "tool", "tool": "lookup_customer", "thought": null, "args": {"email": "h_7fea23b8"}, "result": {"customer_id": "h_772e2d02", "name": "h_34e3f39b", "email": "h_7fea23b8", "phone": "h_9c76ca84", "ad
+field_hash_perfield  {"kind": "tool", "tool": "lookup_customer", "thought": null, "args": {"email": "h_bf29ed70"}, "result": {"customer_id": "h_d744ee80", "name": "h_e9ca38a1", "email": "h_bf29ed70", "phone": "h_8ffcc4fd", "ad
+metadata_only        {"kind": "tool", "tool": "lookup_customer", "status": "ok", "latency_ms": 137, "thought": null, "args": {"email": null}, "result": null}
+
+--- cell 7
+                      leak_name  leak_email  leak_phone  leak_address  leak_cid  leak_phone_last4  leak_email_spelled_out  leak_all  traces_exposed  traces_exposed_incl_partial  link_recall  link_precision  link_recall_no_last4
+view                                                                                                                                                                                                                               
+full                      100.0       100.0       100.0         100.0     100.0             100.0                   100.0     100.0           100.0                        100.0        100.0            20.8                 100.0
+regex_mask                100.0         0.2         2.4         100.0     100.0             100.0                   100.0      70.1           100.0                        100.0        100.0            20.9                 100.0
+placeholder                12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8            40.2                         58.1         36.0            39.0                  28.1
+placeholder_numbered       12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8            40.2                         58.1         36.0            39.0                  28.1
+pseudo_trace               12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8            40.2                         58.1         36.0            41.9                  28.1
+pseudo_trace_raw           12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8            40.2                         58.1         36.0            41.9                  28.1
+pseudo_global              12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8            40.2                         58.1        100.0            20.5                 100.0
+field_hash                  0.0         0.0         0.0           0.0       0.0               0.0                     0.0       0.0             0.0                          0.0          0.0             0.0                   0.0
+field_hash_perfield         0.0         0.0         0.0           0.0       0.0               0.0                     0.0       0.0             0.0                          0.0          0.0             0.0                   0.0
+metadata_only               0.0         0.0         0.0           0.0       0.0               0.0                     0.0       0.0             0.0                          0.0          0.0             0.0                   0.0
+
+same-user trace pairs: 5340 | predicted links per view: {'full': 25655, 'regex_mask': 25611, 'placeholder': 4934, 'placeholder_numbered': 4934, 'pseudo_trace': 4587, 'pseudo_trace_raw': 4587, 'pseudo_global': 26013, 'field_hash': 0, 'field_hash_perfield': 0, 'metadata_only': 0}
+
+check outcomes guessed from the tool sequence alone (available in every view): 87.4%
+
+--- cell 7
+hidden check outcomes read by comparing hashes: {'field_hash': '100%', 'field_hash_perfield': '25%'} | share of checks that pass (what a blind guess of 'true' scores): 75%
+
+--- cell 8
+customer ids recovered by dictionary attack: unkeyed salted hash 100%, keyed HMAC 0%
+
+--- cell 12
+traces per label: {'none': 1315, 'loop': 579, 'wrong_recipient': 569, 'wrong_entity': 505, 'skipped_check': 400, 'tool_error': 369, 'ignored_tool_output': 155, 'wrong_amount': 108}
+
+--- cell 12
+                      auroc  flagged  false_alarm  localized  typed  loc_structural  loc_content  loc_identity  leak_all  traces_exposed  traces_exposed_incl_partial  link_recall  link_precision  link_recall_no_last4
+full                  100.0     99.8          0.0       99.8   99.8            99.6        100.0          99.9     100.0           100.0                        100.0        100.0            20.8                 100.0
+regex_mask             91.0     81.3          3.9       81.3   81.3            99.6        100.0          53.8      70.1           100.0                        100.0        100.0            20.9                 100.0
+placeholder            81.5     62.9          4.2       62.6   62.6            99.6        100.0           7.0       7.8            40.2                         58.1         36.0            39.0                  28.1
+placeholder_numbered  100.0     99.8          0.0       99.8   99.8            99.7        100.0          99.9       7.8            40.2                         58.1         36.0            39.0                  28.1
+pseudo_trace          100.0     99.8          0.0       99.8   99.8            99.7        100.0          99.9       7.8            40.2                         58.1         36.0            41.9                  28.1
+pseudo_trace_raw       97.6     92.8         13.5       92.0   92.0            99.9        100.0          80.3       7.8            40.2                         58.1         36.0            41.9                  28.1
+pseudo_global         100.0     99.8          0.0       99.8   99.8            99.7        100.0          99.9       7.8            40.2                         58.1        100.0            20.5                 100.0
+field_hash            100.0     99.8          0.0       99.8   99.8            99.7        100.0          99.9       0.0             0.0                          0.0          0.0             0.0                   0.0
+field_hash_perfield    87.7     75.2          6.2       74.4   74.4            99.6         42.1          51.3       0.0             0.0                          0.0          0.0             0.0                   0.0
+metadata_only          75.8     52.5          7.5       51.3   50.4            98.0         11.9           3.2       0.0             0.0                          0.0          0.0             0.0                   0.0
+
+std across the 5 splits (percentage points):
+                      auroc  flagged  false_alarm  localized  typed
+full                    0.0      0.2          0.0        0.2    0.2
+regex_mask              1.1      1.4          0.8        1.4    1.4
+placeholder             2.2      1.1          1.2        1.1    1.1
+placeholder_numbered    0.0      0.2          0.0        0.2    0.2
+pseudo_trace            0.0      0.2          0.0        0.2    0.2
+pseudo_trace_raw        0.3      0.8          1.4        1.0    1.0
+pseudo_global           0.0      0.2          0.0        0.2    0.2
+field_hash              0.0      0.1          0.0        0.1    0.1
+field_hash_perfield     0.7      1.0          2.0        1.1    1.1
+metadata_only           0.9      0.6          1.6        0.5    0.5
+
+localized, by fault type (%):
+                      loc:tool_error  loc:loop  loc:skipped_check  loc:wrong_amount  loc:ignored_tool_output  loc:wrong_entity  loc:wrong_recipient
+full                           100.0      99.1              100.0             100.0                    100.0             100.0                 99.7
+regex_mask                     100.0      99.0              100.0             100.0                    100.0             100.0                 10.2
+placeholder                    100.0      99.1              100.0             100.0                    100.0               4.5                  9.4
+placeholder_numbered           100.0      99.3              100.0             100.0                    100.0             100.0                 99.7
+pseudo_trace                   100.0      99.3              100.0             100.0                    100.0             100.0                 99.7
+pseudo_trace_raw               100.0      99.8              100.0             100.0                    100.0              83.1                 77.7
+pseudo_global                  100.0      99.3              100.0             100.0                    100.0             100.0                 99.7
+field_hash                     100.0      99.4              100.0             100.0                    100.0             100.0                 99.7
+field_hash_perfield            100.0      99.0              100.0              38.6                     44.7             100.0                  5.3
+metadata_only                  100.0      95.3              100.0              14.7                      9.8               3.2                  3.2
+
+random step: 20.0% | always blame the state-changing step: 47.2% overall, {'content': '100%', 'identity': '38%', 'structural': '44%'}
+
+step accuracy if you only score failed traces, as failure-only benchmarks do, against flagged-and-localized (%):
+                      step_given_failure  localized
+full                               100.0       99.8
+regex_mask                          99.9       81.3
+placeholder                         80.8       62.6
+placeholder_numbered               100.0       99.8
+pseudo_trace                       100.0       99.8
+pseudo_trace_raw                    99.1       92.0
+pseudo_global                      100.0       99.8
+field_hash                         100.0       99.8
+field_hash_perfield                 93.6       74.4
+metadata_only                       75.4       51.3
+
+leakage by PII type (%):
+                      leak_name  leak_email  leak_phone  leak_address  leak_cid  leak_phone_last4  leak_email_spelled_out  leak_all
+view                                                                                                                               
+full                      100.0       100.0       100.0         100.0     100.0             100.0                   100.0     100.0
+regex_mask                100.0         0.2         2.4         100.0     100.0             100.0                   100.0      70.1
+placeholder                12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8
+placeholder_numbered       12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8
+pseudo_trace               12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8
+pseudo_trace_raw           12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8
+pseudo_global              12.4         0.2         2.4          15.7       1.0             100.0                   100.0       7.8
+field_hash                  0.0         0.0         0.0           0.0       0.0               0.0                     0.0       0.0
+field_hash_perfield         0.0         0.0         0.0           0.0       0.0               0.0                     0.0       0.0
+metadata_only               0.0         0.0         0.0           0.0       0.0               0.0                     0.0       0.0
+
+--- cell 16
+case variation
+                                  localized  loc_identity  false_alarm  leak_all  traces_exposed
+SURFACE_VARIANT view                                                                            
+0.00            pseudo_trace           99.9          99.8          0.0       7.8            40.2
+                pseudo_trace_raw       99.9          99.8          0.0       7.8            40.2
+0.05            pseudo_trace           99.9          99.8          0.0       7.8            40.2
+                pseudo_trace_raw       96.8          92.3          5.9       7.8            40.2
+0.15            pseudo_trace           99.9          99.8          0.0       7.8            40.2
+                pseudo_trace_raw       91.6          79.6         12.8       7.8            40.2
+0.30            pseudo_trace           99.9          99.8          0.0       7.8            40.2
+                pseudo_trace_raw       84.5          62.3         13.9       7.8            40.2 
+
+missed mentions, with and without trace-level propagation
+                                                localized  loc_identity  false_alarm  leak_all  traces_exposed
+PROPAGATE ID_MENTION_MISS view                                                                                
+True      0.00            placeholder                60.3           3.2          4.3       7.3            34.1
+                          placeholder_numbered       99.9          99.8          0.0       7.3            34.1
+                          pseudo_trace               99.9          99.8          0.0       7.3            34.1
+          0.05            placeholder                62.1           7.6          3.7       7.8            40.2
+                          placeholder_numbered       99.9          99.8          0.0       7.8            40.2
+                          pseudo_trace               99.9          99.8          0.0       7.8            40.2
+          0.10            placeholder                63.4          10.6          3.3       8.3            46.1
+                          placeholder_numbered       99.9          99.8          0.0       8.3            46.1
+                          pseudo_trace               99.9          99.8          0.0       8.3            46.1
+          0.20            placeholder                67.5          20.6          2.6       9.5            56.5
+                          placeholder_numbered       99.9          99.8          0.0       9.5            56.5
+                          pseudo_trace               99.9          99.8          0.0       9.5            56.5
+False     0.00            placeholder                60.3           3.2          4.3       7.3            34.1
+                          placeholder_numbered       99.9          99.8          0.0       7.3            34.1
+                          pseudo_trace               99.9          99.8          0.0       7.3            34.1
+          0.05            placeholder                60.3           3.0          3.8      10.2            61.6
+                          placeholder_numbered       97.5          94.1          0.5      10.2            61.6
+                          pseudo_trace               97.5          94.1          0.5      10.2            61.6
+          0.10            placeholder                60.3           3.2          4.4      13.2            78.3
+                          placeholder_numbered       95.7          89.8          1.5      13.2            78.3
+                          pseudo_trace               95.7          89.8          1.5      13.2            78.3
+          0.20            placeholder                61.4           5.9          5.1      19.1            93.7
+                          placeholder_numbered       91.5          79.4          4.2      19.1            93.7
+                          pseudo_trace               91.5          79.4          4.2      19.1            93.7
+
+--- cell 18
+trained on full traces, by fault type (%):
+                      tool_error  loop  skipped_check  wrong_amount  ignored_tool_output  wrong_entity  wrong_recipient
+scored_on                                                                                                              
+full                       100.0  99.7          100.0         100.0                100.0         100.0             99.7
+placeholder                100.0  99.7          100.0         100.0                100.0           4.9              5.7
+placeholder_numbered       100.0  99.7          100.0         100.0                100.0         100.0             99.7
+pseudo_trace               100.0  99.7          100.0         100.0                100.0         100.0             99.7
+field_hash                 100.0  99.4          100.0         100.0                  0.0         100.0             99.7
+metadata_only              100.0  94.4           93.8           0.0                  0.0           0.0              0.0 
+
+failures localized (%): rows = trained on, columns = scored on
+               full  placeholder  placeholder_numbered  pseudo_trace  field_hash  metadata_only
+full           99.9         61.2                  99.9          99.9        94.1           47.3
+placeholder    93.0         62.1                  91.6          91.6        83.8           35.2
+pseudo_trace   99.0         60.4                  99.9          99.9        93.3           46.5
+field_hash     99.9         61.2                  99.9          99.9        99.9           68.0
+metadata_only  51.4         51.4                  51.4          51.4        51.4           51.1
+
+false alarms (%)
+               full  placeholder  placeholder_numbered  pseudo_trace  field_hash  metadata_only
+full            0.0          0.0                   0.0           0.0         0.0            0.0
+placeholder    12.5          3.7                  10.8          10.8         7.5            0.2
+pseudo_trace    0.0          0.0                   0.0           0.0         0.0            0.0
+field_hash      0.0          0.0                   0.0           0.0         0.0           79.0
+metadata_only   7.3          7.3                   7.3           7.3         7.3            7.3
+
+--- cell 20
+failures localized (%) by number of training traces
+                 full  pseudo_trace  field_hash  placeholder  metadata_only
+training traces                                                            
+56               85.1          88.2        86.0         47.2           46.7
+140              94.1          93.2        96.3         55.0           50.8
+280              97.5          98.4        97.9         60.7           53.7
+700              99.4          99.1        99.7         62.4           52.2
+1400             99.6          99.6        99.6         62.6           54.5
+2800             99.9          99.9        99.9         62.1           51.1
+
+--- cell 22
+                            placeholder  placeholder_numbered  field_hash  metadata_only
+identity share of failures                                                              
+0.0                                99.7                  99.7        99.8           83.9
+0.2                                81.2                  99.8        99.8           67.8
+0.4                                62.6                  99.8        99.8           51.6
+0.6                                44.1                  99.8        99.8           35.5
+0.8                                25.6                  99.8        99.8           19.3
+1.0                                 7.1                  99.9        99.9            3.2
+
+identity faults are 40% of failures in this corpus; typed placeholders fall under 90% localized once that share passes 15%
+
+--- cell 24
+with persistent ids: 315 subscription ids and 140 order ids appear in more than one trace
+                                            link_recall  link_precision  localized  false_alarm  traces_exposed
+persistent_record_ids record_ids_tokenised                                                                     
+False                 False                        36.0            41.9       99.9          0.0            40.2
+                      True                         36.0            41.9       99.9          0.0            40.2
+True                  False                        45.3            47.6       99.9          0.0            40.2
+                      True                         36.0            41.9       99.9          0.0            40.2
+
+--- cell 26
+Skipped. Set RUN_LLM = True to run 80 traces x 10 views = 800 calls.
+
+--- cell 28
+184 traces; median steps 10 ; median chars 11305
+
+--- cell 28
+traces with an email-like match: 15 | phone-like: 28 | URL: 122
+  full           characters kept: 100.0%
+
+--- cell 28
+  pseudo_trace   characters kept:  96.7%
+  truncate_200   characters kept:  18.0%
+  metadata_only  characters kept:   1.1%
+

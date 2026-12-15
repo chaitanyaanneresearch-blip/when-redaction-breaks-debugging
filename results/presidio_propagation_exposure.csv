@@ -1,0 +1,3 @@
+config,detector,traces,exposed_no_propagation,exposed_with_propagation,change_traces,change_points,fixed_by_propagation,newly_exposed
+A,Presidio stock,4000,4000,4000,0,0.0,0,0
+B,Presidio + customer-id pattern,4000,2435,2235,-200,-5.0,200,0

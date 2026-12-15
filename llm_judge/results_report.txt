@@ -1,0 +1,86 @@
+synthetic: 450 answers, 0 missing
+
+SYNTHETIC  (n faulty / n correct per view)
+view                     flagged  localized (95% CI)     type ok  false alarms   struct  conten  identi
+Full                     100.0    100.0 (94.8-100.0)       100.0    0/20          100.0  100.0  100.0
+Typed placeholder         74.3     74.3 (63.0-83.1)        74.3    0/20          100.0  100.0   10.0
+Numbered placeholder     100.0    100.0 (94.8-100.0)       100.0    0/20          100.0  100.0  100.0
+Field hash (trace key)    97.1     97.1 (90.2-99.2)        97.1    0/20          100.0  100.0   90.0
+Metadata only             42.9     42.9 (31.9-54.5)        42.9    0/20          100.0    0.0    0.0
+
+Per fault type, localized (n=10 each)
+fault                             Full  Typed placehol  Numbered place  Field hash (tr   Metadata only
+tool_error                       10/10           10/10           10/10           10/10           10/10
+loop                             10/10           10/10           10/10           10/10           10/10
+skipped_check                    10/10           10/10           10/10           10/10           10/10
+wrong_amount                     10/10           10/10           10/10           10/10            0/10
+ignored_tool_output              10/10           10/10           10/10           10/10            0/10
+wrong_entity                     10/10            1/10           10/10           10/10            0/10
+wrong_recipient                  10/10            1/10           10/10            8/10            0/10
+
+Paired comparisons on the same 70 faulty traces (localized), view vs full and numbered vs typed
+Typed placeholder minus Full                 diff  -25.7 pts  95% CI [ -35.7,  -15.7]  only-first 18  only-second  0  McNemar p=7.629e-06
+Numbered placeholder minus Full              diff   +0.0 pts  95% CI [  +0.0,   +0.0]  only-first  0  only-second  0  McNemar p=1
+Field hash (trace key) minus Full            diff   -2.9 pts  95% CI [  -7.1,   +0.0]  only-first  2  only-second  0  McNemar p=0.5
+Metadata only minus Full                     diff  -57.1 pts  95% CI [ -68.6,  -45.7]  only-first 40  only-second  0  McNemar p=1.819e-12
+Numbered minus Typed placeholder             diff  +25.7 pts  95% CI [ +15.7,  +35.7]  only-first  0  only-second 18  McNemar p=7.629e-06
+Field hash minus Numbered placeholder        diff   -2.9 pts  95% CI [  -7.1,   +0.0]  only-first  2  only-second  0  McNemar p=0.5
+
+Misses (faulty traces not localized), by view: fault -> what the judge said
+  Full {}
+  Typed placeholder {'wrong_entity -> not flagged': 9, 'wrong_recipient -> not flagged': 9}
+  Numbered placeholder {}
+  Field hash (trace key) {'wrong_recipient -> not flagged': 2}
+  Metadata only {'ignored_tool_output -> not flagged': 10, 'wrong_amount -> not flagged': 10, 'wrong_entity -> not flagged': 10, 'wrong_recipient -> not flagged': 10}
+
+real: 180 answers, 0 missing
+view                     n  agent acc (95% CI)     step acc (95% CI)     step within 1
+Full                    60   66.7 (54.1-77.3)     61.7 (49.0-72.9)     66.7
+Typed placeholder       60   68.3 (55.8-78.7)     58.3 (45.7-69.9)     63.3
+Numbered placeholder    60   66.7 (54.1-77.3)     63.3 (50.7-74.4)     68.3
+chance: agent 28.9%, step 11.6%
+
+Paired (same traces)
+agent Typed placeholder    minus Full               diff   +1.7  CI [  -8.3,  +11.7]  discordant 4/5  p=1
+agent Numbered placeholder minus Full               diff   +0.0  CI [  -5.0,   +5.0]  discordant 1/1  p=1
+agent Numbered placeholder minus Typed placeholder  diff   -1.7  CI [ -10.0,   +6.7]  discordant 4/3  p=1
+step  Typed placeholder    minus Full               diff   -3.3  CI [ -13.3,   +6.7]  discordant 6/4  p=0.754
+step  Numbered placeholder minus Full               diff   +1.7  CI [  -5.0,   +8.3]  discordant 2/3  p=1
+step  Numbered placeholder minus Typed placeholder  diff   +5.0  CI [  -6.7,  +15.0]  discordant 4/7  p=0.549
+
+entities replaced per trace: median 9, min 0, max 101, total 928
+Traces with fewer than 10 entities: 32
+  Full                   agent  75.0  step  68.8
+  Typed placeholder      agent  75.0  step  62.5
+  Numbered placeholder   agent  75.0  step  65.6
+Traces with 10 or more entities: 28
+  Full                   agent  57.1  step  53.6
+  Typed placeholder      agent  60.7  step  53.6
+  Numbered placeholder   agent  57.1  step  60.7
+Subset Algorithm-Generated: 53
+  Full                   agent  69.8  step  60.4
+  Typed placeholder      agent  67.9  step  56.6
+  Numbered placeholder   agent  67.9  step  60.4
+Subset Hand-Crafted: 7
+  Full                   agent  42.9  step  71.4
+  Typed placeholder      agent  71.4  step  71.4
+  Numbered placeholder   agent  57.1  step  85.7
+  same correctness pattern full vs typed: 47/60
+  same correctness pattern full vs numbered: 54/60
+
+Repeat run of the full view on the same 60 traces
+  run 1: agent  66.7  step  61.7
+  run 2: agent  65.0  step  55.0
+  agent: discordant 3/2 (correctness flips between two runs of the same input)
+  step: discordant 5/1 (correctness flips between two runs of the same input)
+  identical answer (agent and step) in both runs: 52/60
+
+Probe vs LLM judge on the same traces (70 faulty, 20 correct)
+view                     probe loc  LLM loc   both  probe only  LLM only  neither   probe FA  LLM FA   same verdict on all 90
+Full                     100.0     100.0     70     0          0         0       0/20      0/20     90/90
+Typed placeholder         74.3      74.3     52     0          0        18       0/20      0/20     90/90
+Numbered placeholder     100.0     100.0     70     0          0         0       0/20      0/20     90/90
+Field hash (trace key)   100.0      97.1     68     2          0         0       0/20      0/20     88/90
+      disagreements on: {'wrong_recipient': 2}
+Metadata only             47.1      42.9     30     3          0        37       1/20      0/20     86/90
+      disagreements on: {'wrong_amount': 1, 'wrong_entity': 1, 'wrong_recipient': 1}

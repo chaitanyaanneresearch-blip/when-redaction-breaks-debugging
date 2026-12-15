@@ -1,0 +1,28 @@
+judge,comparison,faults,n,only_second,only_first,both,neither,diff_pts,lo,hi,mcnemar_p
+anthropic_claude-haiku-5-5,Numbered placeholder minus Typed placeholder,identity (all),100,96,0,0,4,96.0,92.2,99.8,2.524354896707238e-29
+anthropic_claude-haiku-5-5,Numbered placeholder minus Typed placeholder,wrong_entity,50,46,0,0,4,92.0,84.5,99.5,2.842170943040401e-14
+anthropic_claude-haiku-5-5,Numbered placeholder minus Typed placeholder,wrong_recipient,50,50,0,0,0,100.0,100.0,100.0,1.7763568394002505e-15
+anthropic_claude-haiku-5-5,Typed placeholder minus Full,identity (all),100,0,100,0,0,-100.0,-100.0,-100.0,1.5777218104420236e-30
+anthropic_claude-haiku-5-5,Typed placeholder minus Full,wrong_entity,50,0,50,0,0,-100.0,-100.0,-100.0,1.7763568394002505e-15
+anthropic_claude-haiku-5-5,Typed placeholder minus Full,wrong_recipient,50,0,50,0,0,-100.0,-100.0,-100.0,1.7763568394002505e-15
+anthropic_claude-haiku-5-5,Numbered placeholder minus Full,identity (all),100,0,4,96,0,-4.0,-7.8,-0.2,0.125
+anthropic_claude-haiku-5-5,Numbered placeholder minus Full,wrong_entity,50,0,4,46,0,-8.0,-15.5,-0.5,0.125
+anthropic_claude-haiku-5-5,Numbered placeholder minus Full,wrong_recipient,50,0,0,50,0,0.0,0.0,0.0,1.0
+openai_gpt-6-luna,Numbered placeholder minus Typed placeholder,identity (all),100,94,0,6,0,94.0,89.3,98.7,1.0097419586828951e-28
+openai_gpt-6-luna,Numbered placeholder minus Typed placeholder,wrong_entity,50,44,0,6,0,88.0,79.0,97.0,1.1368683772161603e-13
+openai_gpt-6-luna,Numbered placeholder minus Typed placeholder,wrong_recipient,50,50,0,0,0,100.0,100.0,100.0,1.7763568394002505e-15
+openai_gpt-6-luna,Typed placeholder minus Full,identity (all),100,0,94,6,0,-94.0,-98.7,-89.3,1.0097419586828951e-28
+openai_gpt-6-luna,Typed placeholder minus Full,wrong_entity,50,0,44,6,0,-88.0,-97.0,-79.0,1.1368683772161603e-13
+openai_gpt-6-luna,Typed placeholder minus Full,wrong_recipient,50,0,50,0,0,-100.0,-100.0,-100.0,1.7763568394002505e-15
+openai_gpt-6-luna,Numbered placeholder minus Full,identity (all),100,0,0,100,0,0.0,0.0,0.0,1.0
+openai_gpt-6-luna,Numbered placeholder minus Full,wrong_entity,50,0,0,50,0,0.0,0.0,0.0,1.0
+openai_gpt-6-luna,Numbered placeholder minus Full,wrong_recipient,50,0,0,50,0,0.0,0.0,0.0,1.0
+openai_gpt-6.1-sol,Numbered placeholder minus Typed placeholder,identity (all),100,97,0,2,1,97.0,93.7,100.3,1.262177448353619e-29
+openai_gpt-6.1-sol,Numbered placeholder minus Typed placeholder,wrong_entity,50,47,0,2,1,94.0,87.4,100.6,1.4210854715202004e-14
+openai_gpt-6.1-sol,Numbered placeholder minus Typed placeholder,wrong_recipient,50,50,0,0,0,100.0,100.0,100.0,1.7763568394002505e-15
+openai_gpt-6.1-sol,Typed placeholder minus Full,identity (all),100,0,98,2,0,-98.0,-100.7,-95.3,6.310887241768095e-30
+openai_gpt-6.1-sol,Typed placeholder minus Full,wrong_entity,50,0,48,2,0,-96.0,-101.4,-90.6,7.105427357601002e-15
+openai_gpt-6.1-sol,Typed placeholder minus Full,wrong_recipient,50,0,50,0,0,-100.0,-100.0,-100.0,1.7763568394002505e-15
+openai_gpt-6.1-sol,Numbered placeholder minus Full,identity (all),100,0,1,99,0,-1.0,-3.0,1.0,1.0
+openai_gpt-6.1-sol,Numbered placeholder minus Full,wrong_entity,50,0,1,49,0,-2.0,-5.9,1.9,1.0
+openai_gpt-6.1-sol,Numbered placeholder minus Full,wrong_recipient,50,0,0,50,0,0.0,0.0,0.0,1.0
