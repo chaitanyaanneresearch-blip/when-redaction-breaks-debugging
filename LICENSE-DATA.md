@@ -1,6 +1,6 @@
 # Data and paper licence
 
-Copyright (c) 2026 Chaitanya Anne
+Copyright (c) 2026 Chaitanya Anne, Deepthi Sai Anantaneni and Satya Chalavadi
 
 The code in this repository is under the MIT licence (`LICENSE`).
 

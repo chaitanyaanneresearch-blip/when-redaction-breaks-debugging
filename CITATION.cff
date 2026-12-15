@@ -5,6 +5,12 @@ authors:
   - family-names: Anne
     given-names: Chaitanya
     affiliation: Independent researcher
+  - family-names: Anantaneni
+    given-names: Deepthi Sai
+    affiliation: Independent researcher
+  - family-names: Chalavadi
+    given-names: Satya
+    affiliation: Independent researcher
 version: "1.0"
 date-released: "2026-12-14"
 license: MIT

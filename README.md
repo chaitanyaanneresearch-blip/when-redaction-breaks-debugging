@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25220521.svg)](https://doi.org/10.5281/zenodo.25220521)
 
-Code and data for the paper **"When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces"**. The paper is at [`paper/final/when_redaction_breaks_debugging_v3.pdf`](paper/final/when_redaction_breaks_debugging_v3.pdf) and its source is in `paper/arxiv/`.
+Code and data for the paper by Chaitanya Anne, Deepthi Sai Anantaneni and Satya Chalavadi, **"When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces"**. The paper is at [`paper/final/when_redaction_breaks_debugging_v4.pdf`](paper/final/when_redaction_breaks_debugging_v4.pdf) and its source is in `paper/arxiv/`.
 
 The study compares ten redaction views of LLM-agent traces (full, typed placeholders, numbered placeholders, derived tokens, keyed pseudonyms and others). Each view is scored on how well a debugger can still diagnose faults and on how much personal data it leaks. The testbed is synthetic: the customers, emails, phones and ids are all generated, so no real personal data is included.
 

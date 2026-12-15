@@ -81,7 +81,7 @@ def main():
     flush()
     body = "\n".join(out).replace("<!--REFS-->", '<h2 class="unnum">References</h2><div class="refs">' + "".join(refs) + '</div><div class="pb"></div>')
     title = inline(L[0].lstrip("# "))
-    OUT.write_text(CSS.replace("@T@", title) + f'<div class="title">{title}</div><div class="author">Chaitanya Anne<br><span>Independent researcher</span></div><div class="date">December 2026</div>' + body + "</body></html>")
+    OUT.write_text(CSS.replace("@T@", title) + f'<div class="title">{title}</div><div class="author">Chaitanya Anne &nbsp;·&nbsp; Deepthi Sai Anantaneni &nbsp;·&nbsp; Satya Chalavadi<br><span>Independent researchers</span></div><div class="date">December 2026</div>' + body + "</body></html>")
     print(OUT)
 
 

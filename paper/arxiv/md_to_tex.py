@@ -190,7 +190,7 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \renewcommand{\arraystretch}{1.15}
 
 \title{@TITLE@}
-\author{Chaitanya Anne\\Independent researcher}
+\author{Chaitanya Anne \quad Deepthi Sai Anantaneni \quad Satya Chalavadi\\Independent researchers}
 \date{December 2026}
 
 \begin{document}
