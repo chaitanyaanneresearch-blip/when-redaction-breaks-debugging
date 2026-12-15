@@ -8,6 +8,7 @@ authors:
 version: "1.0"
 date-released: "2026-12-14"
 license: MIT
+doi: "10.5281/zenodo.25220521"
 repository-code: "https://github.com/chaitanyaanneresearch-blip/when-redaction-breaks-debugging"
 keywords:
   - LLM agents
