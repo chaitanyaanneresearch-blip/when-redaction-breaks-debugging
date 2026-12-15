@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces (code and data)"
+authors:
+  - family-names: Anne
+    given-names: Chaitanya
+    affiliation: Independent researcher
+version: "1.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/chaitanyaanneresearch-blip/when-redaction-breaks-debugging"
+keywords:
+  - LLM agents
+  - observability
+  - redaction
+  - privacy
+  - debugging

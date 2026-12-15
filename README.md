@@ -34,6 +34,10 @@ uv pip install -r requirements.txt anthropic openai langsmith
 
 Models used: `claude-haiku-5-5`, `claude-sonnet-5-5`, `claude-opus-5-5`, `gpt-6-luna`, `gpt-6.1-sol`, `gpt-6.1-terra`. The providers returned no dated snapshot ids, so later runs may differ.
 
+## Licence
+
+Code: MIT (`LICENSE`). Paper, data, results and figures: CC BY 4.0 (`LICENSE-DATA.md`). The Who&When dataset in `Agents_Failure_Attribution/` keeps its own MIT licence.
+
 ## Citation
 
 Please cite the paper; a DOI for this archive will be added here once it is deposited on Zenodo.
